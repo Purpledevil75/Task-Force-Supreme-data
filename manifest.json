@@ -9,11 +9,11 @@
    "license": "official public broadcasts"
   },
   "tss": {
-   "updated": "2026-11-24",
+   "updated": "2026-11-30",
    "count": 24947,
    "path": "tss/tss.json",
    "changes": "tss/changes.json",
-   "sha256": "f2b18a40462c31496207b3c6e2e8996519ee01394dddc605d0fdbc359475e0fa",
+   "sha256": "3831db10602b104995352822d52aebd4f1569e6881e247dba2a1fdda3e7ef2ef",
    "license": "ODbL-1.0"
   },
   "tz": {

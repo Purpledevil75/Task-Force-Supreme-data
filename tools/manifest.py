@@ -28,5 +28,10 @@ for ds in sys.argv[1:]:
         raw = open(os.path.join(ROOT, 'ice', 'miz.json'), encoding='utf-8').read(); d = json.loads(raw)
         man['datasets']['ice'] = {'updated': d['updated'], 'regions': {k: v.get('date') for k, v in d['regions'].items()}, 'path': 'ice/miz.json',
                                   'sha256': hashlib.sha256(raw.encode('utf-8')).hexdigest(), 'license': 'public domain (USNIC, US government work)'}
+        wp = os.path.join(ROOT, 'ice', 'sigrid.json')
+        if os.path.exists(wp):
+            raw = open(wp, encoding='utf-8').read(); d = json.loads(raw)
+            man['datasets']['ice_types'] = {'updated': d['updated'], 'regions': {k: v.get('date') for k, v in d['regions'].items()}, 'path': 'ice/sigrid.json',
+                                            'sha256': hashlib.sha256(raw.encode('utf-8')).hexdigest(), 'license': 'public domain (USNIC, US government work)'}
 json.dump(man, open(mp, 'w'), indent=1)
 print('manifest:', {k: v.get('updated') for k, v in man['datasets'].items()})

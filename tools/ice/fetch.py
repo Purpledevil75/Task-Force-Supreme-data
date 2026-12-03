@@ -96,6 +96,44 @@ def convert(pid, tol=0.015):
     print(f'   {b}: {raw} points -> {kept}')
     return {'date': d, 'file': b, 'polys': polys}
 
+WKEEP = ['CT', 'CA', 'SA', 'CB', 'SB', 'CC', 'SC']
+
+def convert_weekly(pid, tol=0.02):
+    """USNIC weekly SIGRID-3 analysis (polar stereographic) -> ice polygons with total / partial concentrations and stages of development"""
+    data, cd = get(pid)
+    names, b, prj, r = shp_from_zip(data)
+    tr = to_lonlat(prj)
+    fl = [f[0] for f in r.fields[1:]]
+    polys, raw, kept = [], 0, 0
+    for sr in r.iterShapeRecords():
+        a = dict(zip(fl, [str(v).strip() for v in sr.record]))
+        if a.get('POLY_TYPE', 'I') != 'I': continue          # water / land / no data
+        ct = a.get('CT', '-9')
+        if ct in ('00', '01', '02', '-9', ''): continue      # ice free, open water, bergy water
+        pts, parts = sr.shape.points, list(sr.shape.parts) + [len(sr.shape.points)]
+        rings = []
+        for i0, i1 in zip(parts[:-1], parts[1:]):
+            seg = pts[i0:i1]; raw += len(seg)
+            if len(seg) < 4: continue
+            if tr:
+                xs, ys = tr.transform([p[0] for p in seg], [p[1] for p in seg]); seg = list(zip(xs, ys))
+            seg = [(((x + 540) % 360) - 180, y) for x, y in seg]
+            # a ring that crosses the antimeridian: unwrap so it stays continuous
+            for j in range(1, len(seg)):
+                x, y = seg[j]; px = seg[j - 1][0]
+                while x - px > 180: x -= 360
+                while px - x > 180: x += 360
+                seg[j] = (x, y)
+            seg = dp(seg, tol)
+            if len(seg) < 4: continue
+            rings.append([v for x, y in seg for v in (round(x, 2), round(y, 2))]); kept += len(seg)
+        if rings: polys.append({'a': [a.get(k, '-9') for k in WKEEP], 'r': rings})
+    import re
+    m = re.search(r'(\d{2})(\d{2})(\d{2})\.zip', cd) or re.search(r'(\d{2})(\d{2})(\d{2})', b)
+    d = f'20{m.group(1)}-{m.group(2)}-{m.group(3)}' if m else None
+    print(f'   weekly {b}: {raw} points -> {kept}, {len(polys)} ice polygons')
+    return {'date': d, 'file': b, 'keys': WKEEP, 'polys': polys}
+
 def main():
     if PROBE:
         for n, p in list(DAILY.items()) + [('weekly-' + k, v) for k, v in WEEKLY.items()]:
@@ -112,10 +150,11 @@ def main():
     if old:   # keep the previous region when today's download failed
         for n in DAILY:
             if n not in regions and n in old.get('regions', {}): regions[n] = old['regions'][n]
+    weekly(errs)
     if not regions: print('nothing'); sys.exit(1)
     body = {'source': 'U.S. National Ice Center (USNIC) daily MIZ analysis — public domain', 'regions': regions}
     h = hashlib.sha1(json.dumps(body, sort_keys=True).encode()).hexdigest()
-    changed = not old or old.get('hash') != h
+    changed = not old or old.get('hash') != h or WCHANGED
     body['hash'] = h
     body['updated'] = datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ') if changed else old.get('updated')
     os.makedirs('ice', exist_ok=True)
@@ -124,5 +163,28 @@ def main():
     json.dump({'changed': changed, 'errors': errs, 'size': os.path.getsize(OUT)}, open('tools/ice/out/summary.json', 'w'))
     print('changed', changed, 'size', os.path.getsize(OUT), 'errors', errs)
 
+WOUT = 'ice/sigrid.json'
+def weekly(errs):
+    regions = {}
+    for n, p in WEEKLY.items():
+        try: regions[n] = convert_weekly(p)
+        except Exception as e: errs.append(f'weekly {n}: {e}'); print('!! weekly', n, e)
+    old = None
+    if os.path.exists(WOUT):
+        try: old = json.load(open(WOUT))
+        except Exception: old = None
+    if old:
+        for n in WEEKLY:
+            if n not in regions and n in old.get('regions', {}): regions[n] = old['regions'][n]
+    if not regions: return
+    body = {'source': 'U.S. National Ice Center (USNIC) weekly ice analysis, SIGRID-3 — public domain', 'regions': regions}
+    h = hashlib.sha1(json.dumps(body, sort_keys=True).encode()).hexdigest()
+    if old and old.get('hash') == h: return
+    body['hash'] = h; body['updated'] = datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ')
+    os.makedirs('ice', exist_ok=True); json.dump(body, open(WOUT, 'w'), separators=(',', ':'))
+    print('weekly written', os.path.getsize(WOUT))
+    global WCHANGED; WCHANGED = True
+
+WCHANGED = False
 if __name__ == '__main__':
     main()

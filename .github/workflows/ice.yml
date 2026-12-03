@@ -26,12 +26,12 @@ jobs:
         run: |
           if python -c "import json,sys; sys.exit(0 if json.load(open('tools/ice/out/summary.json'))['changed'] else 1)"; then
             git config user.name ice-bot; git config user.email ci@users.noreply.github.com
-            mkdir -p /tmp/keep && cp ice/miz.json /tmp/keep/
+            mkdir -p /tmp/keep && cp ice/miz.json /tmp/keep/; cp ice/sigrid.json /tmp/keep/ 2>/dev/null || true
             for a in 1 2 3; do
               git fetch -q origin main && git reset -q --hard origin/main
-              mkdir -p ice && cp /tmp/keep/miz.json ice/miz.json
+              mkdir -p ice && cp /tmp/keep/miz.json ice/miz.json; [ -f /tmp/keep/sigrid.json ] && cp /tmp/keep/sigrid.json ice/sigrid.json
               python tools/manifest.py ice
-              git add ice/miz.json manifest.json
+              git add ice/miz.json manifest.json; [ -f ice/sigrid.json ] && git add ice/sigrid.json
               git commit -qm "Sea-ice edge $(date -u +'%F %H:%M')" || break
               git push -q && break || sleep 15
             done

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Daily sea-ice edge and marginal ice zone from the U.S. National Ice Center (public, US government work).
 Downloads the current daily MIZ shapefiles (Arctic pId=5, Antarctic pId=19), converts the lines to lon/lat
-and writes ice/miz.json for the app:  {date, source, regions:{arctic:{date, lines:[{k, p:[[lon,lat],...]}]}, antarctic:{...}}}
-  k = attribute values of the line (kept as given; the app tells ice edge from pack-ice boundary by them).
+and writes ice/miz.json for the app:  {source, updated, regions:{arctic:{date, polys:[{c, r:[[lon,lat,lon,lat,...], ...]}]}, antarctic:{...}}}
+  c = 'm' marginal ice zone (1-8/10, USNIC code CT18) or 'p' pack ice (8-10/10, CT81); rings simplified to ~1.5 km, even-odd rule.
 ICE_PROBE=1 also prints the archive contents, projection, fields and a few records of every product (and the weekly ones)."""
 import io, json, os, sys, zipfile, urllib.request, datetime, hashlib
 import shapefile                      # pyshp
@@ -42,13 +42,20 @@ def to_lonlat(prj):
     if crs.is_geographic: return None
     return Transformer.from_crs(crs, CRS.from_epsg(4326), always_xy=True)
 
-def thin(pts, tol=0.004):
-    """drop points closer than tol degrees to the previous kept one (keeps shape, cuts size)"""
-    out = [pts[0]]
-    for p in pts[1:-1]:
-        if abs(p[0] - out[-1][0]) > tol or abs(p[1] - out[-1][1]) > tol: out.append(p)
-    if len(pts) > 1: out.append(pts[-1])
-    return out
+def dp(pts, tol):
+    """Douglas-Peucker in degrees (lon scaled by cos lat), iterative"""
+    if len(pts) < 3: return pts
+    import math
+    keep = [False] * len(pts); keep[0] = keep[-1] = True; st = [(0, len(pts) - 1)]
+    while st:
+        a, b = st.pop(); ax, ay = pts[a]; bx, by = pts[b]; c = math.cos(math.radians((ay + by) / 2))
+        dx, dy = (bx - ax) * c, by - ay; L = math.hypot(dx, dy); best, bi = -1, -1
+        for i in range(a + 1, b):
+            px, py = (pts[i][0] - ax) * c, pts[i][1] - ay
+            d = abs(px * dy - py * dx) / L if L > 0 else math.hypot(px, py)
+            if d > best: best, bi = d, i
+        if best > tol: keep[bi] = True; st += [(a, bi), (bi, b)]
+    return [p for p, k in zip(pts, keep) if k]
 
 def probe(name, pid):
     data, cd = get(pid)
@@ -62,27 +69,32 @@ def probe(name, pid):
         if i >= 6: break
         print('   rec', i, list(rec.record), 'parts', len(rec.shape.parts), 'pts', len(rec.shape.points), rec.shape.points[:2])
 
-def convert(pid):
+CODE = {'CT18': 'm', 'CT81': 'p'}   # m = marginal ice zone 1-8/10, p = pack ice 8-10/10
+
+def convert(pid, tol=0.015):
     data, cd = get(pid)
     names, b, prj, r = shp_from_zip(data)
     tr = to_lonlat(prj)
-    lines = []
+    polys, raw, kept = [], 0, 0
     for sr in r.iterShapeRecords():
         pts, parts = sr.shape.points, list(sr.shape.parts) + [len(sr.shape.points)]
-        k = [str(v).strip() for v in sr.record]
+        code = str(sr.record[0]).strip(); c = CODE.get(code, code)
+        rings = []
         for a, z in zip(parts[:-1], parts[1:]):
-            seg = pts[a:z]
-            if len(seg) < 2: continue
+            seg = pts[a:z]; raw += len(seg)
+            if len(seg) < 4: continue
             if tr:
-                xs, ys = tr.transform([p[0] for p in seg], [p[1] for p in seg])
-                seg = list(zip(xs, ys))
-            seg = [[round(((x + 540) % 360) - 180, 3), round(y, 3)] for x, y in seg]
-            lines.append({'k': k, 'p': thin(seg)})
-    # date from the archive name (…YYYYMMDD…) when present
+                xs, ys = tr.transform([p[0] for p in seg], [p[1] for p in seg]); seg = list(zip(xs, ys))
+            seg = dp([(x, y) for x, y in seg], tol)
+            if len(seg) < 4: continue          # ring smaller than the tolerance
+            ring = [v for x, y in seg for v in (round(x, 2), round(y, 2))]   # flat lon,lat,lon,lat...
+            rings.append(ring); kept += len(seg)
+        if rings: polys.append({'c': c, 'r': rings})
     import re
-    m = re.search(r'(20\d{6})', ' '.join(names) + ' ' + cd)
-    d = datetime.datetime.strptime(m.group(1), '%Y%m%d').strftime('%Y-%m-%d') if m else None
-    return {'date': d, 'fields': [f[0] for f in r.fields[1:]], 'file': b, 'lines': lines}
+    m = re.search(r'(20\d{2})(\d{3})', ' '.join(names) + ' ' + cd)   # nic_miz2026337nc: year + day of year
+    d = (datetime.date(int(m.group(1)), 1, 1) + datetime.timedelta(int(m.group(2)) - 1)).isoformat() if m else None
+    print(f'   {b}: {raw} points -> {kept}')
+    return {'date': d, 'file': b, 'polys': polys}
 
 def main():
     if PROBE:
@@ -91,7 +103,7 @@ def main():
             except Exception as e: print('!!', n, p, e)
     regions, errs = {}, []
     for n, p in DAILY.items():
-        try: regions[n] = convert(p); print(n, regions[n]['date'], len(regions[n]['lines']), 'lines')
+        try: regions[n] = convert(p); print(n, regions[n]['date'], len(regions[n]['polys']), 'polygons')
         except Exception as e: errs.append(f'{n}: {e}'); print('!!', n, e)
     old = None
     if os.path.exists(OUT):

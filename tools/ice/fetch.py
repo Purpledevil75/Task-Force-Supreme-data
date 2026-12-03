@@ -124,6 +124,10 @@ def convert_weekly(pid, tol=0.02):
                 while x - px > 180: x -= 360
                 while px - x > 180: x += 360
                 seg[j] = (x, y)
+            # a ring round the pole ends 360 degrees from where it started: close it over the pole
+            if abs(seg[-1][0] - seg[0][0]) > 180:
+                pole = 90.0 if sum(y for _, y in seg) > 0 else -90.0
+                seg = seg + [(seg[-1][0], pole), (seg[0][0], pole), seg[0]]
             seg = dp(seg, tol)
             if len(seg) < 4: continue
             rings.append([v for x, y in seg for v in (round(x, 2), round(y, 2))]); kept += len(seg)

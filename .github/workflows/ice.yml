@@ -1,0 +1,38 @@
+name: Update sea-ice edge (USNIC daily MIZ)
+on:
+  schedule:
+    - cron: '41 */12 * * *'    # twice a day; USNIC issues the daily analysis once a day
+  workflow_dispatch:
+    inputs:
+      probe: { description: 'print archive contents, projection and fields', default: '' }
+permissions:
+  contents: write
+concurrency: { group: ice, cancel-in-progress: false }
+jobs:
+  ice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pyshp pyproj
+      - name: Fetch and convert
+        env: { ICE_PROBE: "${{ inputs.probe }}" }
+        run: |
+          set -o pipefail
+          python tools/ice/fetch.py 2>&1 | tee tools/ice/out.log
+      - name: Commit if changed
+        run: |
+          if python -c "import json,sys; sys.exit(0 if json.load(open('tools/ice/out/summary.json'))['changed'] else 1)"; then
+            git config user.name ice-bot; git config user.email ci@users.noreply.github.com
+            mkdir -p /tmp/keep && cp ice/miz.json /tmp/keep/
+            for a in 1 2 3; do
+              git fetch -q origin main && git reset -q --hard origin/main
+              mkdir -p ice && cp /tmp/keep/miz.json ice/miz.json
+              python tools/manifest.py ice
+              git add ice/miz.json manifest.json
+              git commit -qm "Sea-ice edge $(date -u +'%F %H:%M')" || break
+              git push -q && break || sleep 15
+            done
+          else echo "no changes"; fi

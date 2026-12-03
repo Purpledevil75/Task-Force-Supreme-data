@@ -26,6 +26,16 @@
    "corrections_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
    "sha256": "6eb1af4247c2a3d3d52743bc282139b44ada6a2c7ec32e128145f50b4f3e2091",
    "license": "public domain (IANA tz database)"
+  },
+  "ice": {
+   "updated": "2026-12-03T22:37Z",
+   "regions": {
+    "arctic": null,
+    "antarctic": null
+   },
+   "path": "ice/miz.json",
+   "sha256": "5b44aac3fd230a0bfbbbd7854576ad8e540d10e6f5f33c9688ab358b1d7acbc4",
+   "license": "public domain (USNIC, US government work)"
   }
  }
 }

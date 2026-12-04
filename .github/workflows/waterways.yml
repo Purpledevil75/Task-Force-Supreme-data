@@ -31,6 +31,17 @@ jobs:
           echo "planet: $URL"; t0=$(date +%s)
           aria2c -q -x 16 -s 16 -k 64M --file-allocation=none -d /home/runner/w -o planet.osm.pbf "$URL"
           echo "downloaded in $(( $(date +%s) - t0 )) s"; ls -la /home/runner/w; df -h / | tail -1
+      - name: Inner-harbour water near ports (docks, basins, river and canal areas, locks)
+        run: |
+          cd /home/runner/w; t0=$(date +%s)
+          pip install -q shapely
+          osmium tags-filter --overwrite -o water_all.pbf planet.osm.pbf a/natural=water a/waterway=riverbank,dock,canal a/landuse=basin n/waterway=lock_gate n/lock=yes w/lock=yes
+          ls -la water_all.pbf; echo "filtered in $(( $(date +%s) - t0 )) s"
+          python $GITHUB_WORKSPACE/tools/approach/water.py boxes $GITHUB_WORKSPACE/tools/approach/harbour_ports.json boxes.geojson
+          osmium extract -p boxes.geojson -s smart --overwrite -o water.pbf water_all.pbf
+          rm -f water_all.pbf; ls -la water.pbf
+          python $GITHUB_WORKSPACE/tools/approach/water.py dump water.pbf $GITHUB_WORKSPACE/tools/approach/harbour_ports.json harbour
+          du -sh harbour; echo "done in $(( $(date +%s) - t0 )) s"
       - name: Navigable waterways near candidate ports
         run: |
           cd /home/runner/w; t0=$(date +%s)
@@ -43,3 +54,10 @@ jobs:
         run: |
           gh release view waterways >/dev/null 2>&1 || gh release create waterways --title "Navigable waterways near ports" --notes "OSM rivers, canals, fairways and recommended tracks near ports with a river / inner-harbour approach. (c) OpenStreetMap contributors, ODbL 1.0. Rebuilt weekly." --latest=false
           gh release upload waterways /home/runner/w/waterways.jsonl.gz --clobber
+      - name: Publish inner-harbour water (branch harbour-data, one file per port)
+        run: |
+          cd /home/runner/w/harbour
+          git init -q -b harbour-data && git config user.name harbour-bot && git config user.email ci@users.noreply.github.com
+          printf 'Inner-harbour water near ports from OpenStreetMap (docks, basins, rivers, canals, locks). (c) OpenStreetMap contributors, ODbL 1.0. Rebuilt weekly.\n' > README.md
+          git add -A && git commit -qm "Inner-harbour water $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" harbour-data

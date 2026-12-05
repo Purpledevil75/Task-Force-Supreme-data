@@ -1,0 +1,21 @@
+name: Areas to be avoided (OSM)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * 1'
+permissions:
+  contents: write
+jobs:
+  atba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch
+        run: python tools/atba/fetch.py
+      - name: Commit
+        run: |
+          git config user.name atba-bot; git config user.email ci@users.noreply.github.com
+          mkdir -p /tmp/keep && cp atba/atba.json /tmp/keep/
+          for a in 1 2 3; do git fetch -q origin main && git reset -q --hard origin/main; mkdir -p atba; cp /tmp/keep/atba.json atba/
+            git add atba/atba.json; git commit -qm "Areas to be avoided $(date -u +%F)" || break; git push -q && break || sleep 10; done

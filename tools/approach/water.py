@@ -10,6 +10,7 @@ import sys, json, os, math
 import osmium
 from shapely.geometry import Polygon, MultiPolygon, box
 from shapely import make_valid
+from shapely.ops import unary_union
 from shapely.strtree import STRtree
 
 SKIP = {'wastewater', 'pond', 'reflecting_pool', 'swimming_pool', 'fishpond', 'reservoir', 'basin_stormwater', 'stream_pool', 'moat', 'salt_pool', 'evaporator'}
@@ -79,13 +80,18 @@ def dump(pbf, ports_path, outdir):
     tree = STRtree([p for _, p in h.polys])
     os.makedirs(outdir, exist_ok=True); index = {}; total = 0
     for p in P:
-        bx = box(*p['b']); W = []
+        bx = box(*p['b']); W = []; byk = {}
         for i in tree.query(bx):
             k, g = h.polys[int(i)]
             try: c = g.intersection(bx)
             except Exception: continue
             if c.is_empty: continue
-            for rings in rings_of(c): W.append({'k': k, 'r': rings})
+            byk.setdefault('lake' if k == 'lake' else 'water', []).append(c)
+        # one dissolved geometry: OSM draws rivers and docks in pieces, and pieces simplified one by one leave slivers between them
+        for k, gs in byk.items():
+            try: u = unary_union(gs)
+            except Exception: u = None
+            for rings in (rings_of(u) if u is not None else [r for g in gs for r in rings_of(g)]): W.append({'k': k, 'r': rings})
         L = [[round(x, 5), round(y, 5)] for x, y in h.locks if p['b'][0] <= x <= p['b'][2] and p['b'][1] <= y <= p['b'][3]]
         if not W and not L: continue
         rec = {'c': p['c'], 'b': p['b'], 'w': W, 'l': L}

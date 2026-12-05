@@ -1,0 +1,16 @@
+name: Fairways (Kystverket, Väylävirasto) and EMODnet traffic density
+on:
+  workflow_dispatch:
+    inputs:
+      probe: { description: 'only list what the sources offer', default: '1' }
+permissions:
+  contents: write
+jobs:
+  fairways:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe
+        if: ${{ inputs.probe == '1' }}
+        run: bash tools/fairways/probe.sh

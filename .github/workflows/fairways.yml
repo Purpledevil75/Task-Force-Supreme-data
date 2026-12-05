@@ -14,3 +14,15 @@ jobs:
       - name: Probe
         if: ${{ inputs.probe == '1' }}
         run: bash tools/fairways/probe.sh
+      - name: Fetch fairways
+        if: ${{ inputs.probe != '1' }}
+        run: |
+          set -o pipefail
+          python tools/fairways/fetch.py 2>&1 | tee /tmp/fw.log
+      - name: Commit
+        if: ${{ inputs.probe != '1' }}
+        run: |
+          git config user.name fairway-bot; git config user.email ci@users.noreply.github.com
+          mkdir -p /tmp/keep && cp fairways/fairways.json /tmp/keep/
+          for a in 1 2 3; do git fetch -q origin main && git reset -q --hard origin/main; mkdir -p fairways; cp /tmp/keep/fairways.json fairways/
+            git add fairways/fairways.json; git commit -qm "Fairways $(date -u +%F)" || break; git push -q && break || sleep 10; done

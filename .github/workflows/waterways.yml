@@ -41,6 +41,7 @@ jobs:
           osmium extract -p boxes.geojson -s smart --overwrite -o water.pbf water_all.pbf
           rm -f water_all.pbf; ls -la water.pbf
           python $GITHUB_WORKSPACE/tools/approach/water.py dump water.pbf $GITHUB_WORKSPACE/tools/approach/harbour_ports.json harbour
+          python $GITHUB_WORKSPACE/tools/approach/pack_harbour.py harbour harbour/harbour.bin
           du -sh harbour; echo "done in $(( $(date +%s) - t0 )) s"
       - name: Navigable waterways near candidate ports
         run: |

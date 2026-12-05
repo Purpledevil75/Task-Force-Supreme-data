@@ -28,23 +28,23 @@
    "license": "public domain (IANA tz database)"
   },
   "ice": {
-   "updated": "2026-12-03T22:58Z",
+   "updated": "2026-12-05T08:25Z",
    "regions": {
-    "arctic": "2026-12-03",
-    "antarctic": "2026-12-03"
+    "arctic": "2026-12-04",
+    "antarctic": "2026-12-04"
    },
    "path": "ice/miz.json",
-   "sha256": "59f8440a59759336c1b262a9512e10942641658128a38ae4386ccedcf91d532c",
+   "sha256": "a4bc54f54d2ed48fc36ea13cb5fc3692d829f1151f8672c1b2bc2bbd70bff62d",
    "license": "public domain (USNIC, US government work)"
   },
   "ice_types": {
-   "updated": "2026-12-03T22:58Z",
+   "updated": "2026-12-05T08:25Z",
    "regions": {
-    "arctic": "2026-11-20",
+    "arctic": "2026-12-04",
     "antarctic": "2026-11-26"
    },
    "path": "ice/sigrid.json",
-   "sha256": "5b2ec77a1b96d7510ad9a4f2ee83739810bb37866ff6637f05224eba2b00318d",
+   "sha256": "c1ee7318288aa42bd72465f22bdc06c4c932850c8c2c164365db7feef1003829",
    "license": "public domain (USNIC, US government work)"
   }
  }

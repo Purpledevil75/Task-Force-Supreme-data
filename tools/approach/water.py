@@ -86,7 +86,7 @@ def dump(pbf, ports_path, outdir):
             try: c = g.intersection(bx)
             except Exception: continue
             if c.is_empty: continue
-            byk.setdefault('lake' if k == 'lake' else 'water', []).append(c)
+            byk.setdefault('lake' if k == 'lake' else 'dock' if k in ('dock', 'harbour', 'basin', 'lock') else 'river', []).append(c)   # river: open waterway (river, canal, unspecified water)
         # one dissolved geometry: OSM draws rivers and docks in pieces, and pieces simplified one by one leave slivers between them
         for k, gs in byk.items():
             try: u = unary_union(gs)

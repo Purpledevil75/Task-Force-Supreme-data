@@ -52,11 +52,11 @@
    "path": "routeing/routeing.json",
    "watch": "routeing/watch.json",
    "counts": {
-    "atba": 42,
+    "atba": 45,
     "srs": 20,
-    "eca": 3
+    "eca": 6
    },
-   "sha256": "c0aaf09becf66c2fd9fc2b39e08630b6e46f205d576c653dc80ceacffb315361",
+   "sha256": "f35f41ff1c79ef75bd00196090a3fb6dd377d08f42c2528d7e24074ebb119d62",
    "license": "official public texts (IMO, national notices)"
   }
  }

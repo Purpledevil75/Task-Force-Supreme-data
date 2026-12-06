@@ -1,14 +1,107 @@
-{"about": "Official public pages the routeing rules (routeing.json) were taken from. tools/routeing/watch.py fetches them weekly; when one changes, the entries it covers are flagged until they are checked again. 'covers': ids in routeing.json ('*srs', '*atba', '*eca' = all of that kind).",
+{
+ "about": "Official public pages the routeing rules (routeing.json) were taken from. tools/routeing/watch.py fetches them weekly; when one changes, the entries it covers are flagged until they are checked again. 'covers': ids in routeing.json ('*srs', '*atba', '*eca' = all of that kind).",
  "sources": [
-  {"id": "imo-routeing", "url": "https://www.imo.org/en/OurWork/Safety/Pages/ShipsRouteing.aspx", "covers": ["*atba", "*srs"], "note": "IMO ships' routeing page (new measures, circulars)"},
-  {"id": "imo-eca-news", "url": "https://www.imo.org/en/mediacentre/pages/whatsnew-2431.aspx", "covers": ["*eca"], "note": "IMO: Canadian Arctic and Norwegian Sea ECAs"},
-  {"id": "ts-srs", "url": "https://www.transportstyrelsen.se/globalassets/global/sjofart/dokument/sjotrafik_dok/imo-documents-srs.pdf", "covers": ["*srs"], "note": "Swedish Transport Agency: IMO ship reporting system resolutions"},
-  {"id": "ts-srs-list", "url": "https://transportstyrelsen.se/globalassets/global/sjofart/dokument/sjotrafik_dok/mandatory-and-recommended-srs.pdf", "covers": ["*srs"], "note": "Swedish Transport Agency: list of mandatory and recommended SRS"},
-  {"id": "ts-sn1", "url": "https://www.transportstyrelsen.se/globalassets/global/sjofart/dokument/sjotrafik_dok/imo_sn.1_cirkular.pdf", "covers": ["*atba"], "note": "Swedish Transport Agency: IMO SN.1 circulars (areas to be avoided)"},
-  {"id": "uscg-sn220", "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/SN_Circulars/SN_Circ220.pdf", "covers": ["florida-keys", "malpelo", "olympic-coast"], "note": "SN.1/Circ.220"},
-  {"id": "mgn364", "url": "https://www.gov.uk/government/publications/mgn-364-mf-amendment-1-navigation-traffic-separation-schemes-application-of-rule-10-and-navigation-in-the-dover-strait/mgn-364-amendment-1-navigation-traffic-separation-schemes-application-of-rule-10-and-navigation-in-the-dover-strait", "covers": ["caldovrep"], "note": "MGN 364 Amendment 1 (Dover Strait)"},
-  {"id": "cnis", "url": "https://www.gov.uk/government/publications/dover-strait-crossings-channel-navigation-information-service/dover-strait-crossings-channel-navigation-information-service-cnis", "covers": ["caldovrep"], "note": "Channel Navigation Information Service"},
-  {"id": "mpa-vtis", "url": "https://www.mpa.gov.sg/port-marine-ops/operations/vessel-traffic-information-system/operational-areas", "covers": ["straitrep"], "note": "MPA Singapore: STRAITREP sectors and channels"},
-  {"id": "mpa-ops", "url": "https://www.mpa.gov.sg/port-marine-ops/operations", "covers": ["straitrep"], "note": "MPA Singapore: VTIS / STRAITREP"},
-  {"id": "shetland-vts", "url": "https://www.shetland.gov.uk/sullom-voe/vessel-traffic-services/3", "covers": [], "note": "Shetland Islands Council: area to be avoided around Shetland (not yet drawn)"}
- ]}
+  {
+   "id": "imo-routeing",
+   "url": "https://www.imo.org/en/OurWork/Safety/Pages/ShipsRouteing.aspx",
+   "covers": [
+    "*atba",
+    "*srs"
+   ],
+   "note": "IMO ships' routeing page (new measures, circulars)"
+  },
+  {
+   "id": "imo-eca-news",
+   "url": "https://www.imo.org/en/mediacentre/pages/whatsnew-2431.aspx",
+   "covers": [
+    "*eca"
+   ],
+   "note": "IMO: Canadian Arctic and Norwegian Sea ECAs"
+  },
+  {
+   "id": "ts-srs",
+   "url": "https://www.transportstyrelsen.se/globalassets/global/sjofart/dokument/sjotrafik_dok/imo-documents-srs.pdf",
+   "covers": [
+    "*srs"
+   ],
+   "note": "Swedish Transport Agency: IMO ship reporting system resolutions"
+  },
+  {
+   "id": "ts-srs-list",
+   "url": "https://transportstyrelsen.se/globalassets/global/sjofart/dokument/sjotrafik_dok/mandatory-and-recommended-srs.pdf",
+   "covers": [
+    "*srs"
+   ],
+   "note": "Swedish Transport Agency: list of mandatory and recommended SRS"
+  },
+  {
+   "id": "ts-sn1",
+   "url": "https://www.transportstyrelsen.se/globalassets/global/sjofart/dokument/sjotrafik_dok/imo_sn.1_cirkular.pdf",
+   "covers": [
+    "*atba"
+   ],
+   "note": "Swedish Transport Agency: IMO SN.1 circulars (areas to be avoided)"
+  },
+  {
+   "id": "uscg-sn220",
+   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/SN_Circulars/SN_Circ220.pdf",
+   "covers": [
+    "florida-keys",
+    "malpelo",
+    "olympic-coast"
+   ],
+   "note": "SN.1/Circ.220"
+  },
+  {
+   "id": "mgn364",
+   "url": "https://www.gov.uk/government/publications/mgn-364-mf-amendment-1-navigation-traffic-separation-schemes-application-of-rule-10-and-navigation-in-the-dover-strait/mgn-364-amendment-1-navigation-traffic-separation-schemes-application-of-rule-10-and-navigation-in-the-dover-strait",
+   "covers": [
+    "caldovrep"
+   ],
+   "note": "MGN 364 Amendment 1 (Dover Strait)"
+  },
+  {
+   "id": "cnis",
+   "url": "https://www.gov.uk/government/publications/dover-strait-crossings-channel-navigation-information-service/dover-strait-crossings-channel-navigation-information-service-cnis",
+   "covers": [
+    "caldovrep"
+   ],
+   "note": "Channel Navigation Information Service"
+  },
+  {
+   "id": "mpa-vtis",
+   "url": "https://www.mpa.gov.sg/port-marine-ops/operations/vessel-traffic-information-system/operational-areas",
+   "covers": [
+    "straitrep"
+   ],
+   "note": "MPA Singapore: STRAITREP sectors and channels"
+  },
+  {
+   "id": "mpa-ops",
+   "url": "https://www.mpa.gov.sg/port-marine-ops/operations",
+   "covers": [
+    "straitrep"
+   ],
+   "note": "MPA Singapore: VTIS / STRAITREP"
+  },
+  {
+   "id": "shetland-vts",
+   "url": "https://www.shetland.gov.uk/sullom-voe/vessel-traffic-services/3",
+   "covers": [
+    "shetland-north",
+    "shetland-west"
+   ],
+   "note": "Shetland Islands Council: area to be avoided around Shetland"
+  },
+  {
+   "id": "epa-na-eca",
+   "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/designation-north-american-emission-control-area-marine",
+   "covers": [
+    "na-pacific",
+    "na-atlantic",
+    "na-hawaii"
+   ],
+   "note": "US EPA: North American ECA designation and coordinates"
+  }
+ ]
+}

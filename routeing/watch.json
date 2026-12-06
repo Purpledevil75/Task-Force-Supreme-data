@@ -1,0 +1,135 @@
+{
+ "sources": {
+  "imo-routeing": {
+   "url": "https://www.imo.org/en/OurWork/Safety/Pages/ShipsRouteing.aspx",
+   "covers": [
+    "*atba",
+    "*srs"
+   ],
+   "note": "IMO ships' routeing page (new measures, circulars)",
+   "tried": "2026-12-06",
+   "sha256": "33bf735d4eb77627fd8b22b65b60af7294343d7229a739be27e3b21d9c41e4be",
+   "ok": "2026-12-06",
+   "status": "ok",
+   "since": "2026-12-06"
+  },
+  "imo-eca-news": {
+   "url": "https://www.imo.org/en/mediacentre/pages/whatsnew-2431.aspx",
+   "covers": [
+    "*eca"
+   ],
+   "note": "IMO: Canadian Arctic and Norwegian Sea ECAs",
+   "tried": "2026-12-06",
+   "sha256": "bd5f73ec1bc63cf39ccebbb396522a17e9e05d66df598fdc91aeee5dfcad2a60",
+   "ok": "2026-12-06",
+   "status": "ok",
+   "since": "2026-12-06"
+  },
+  "ts-srs": {
+   "url": "https://www.transportstyrelsen.se/globalassets/global/sjofart/dokument/sjotrafik_dok/imo-documents-srs.pdf",
+   "covers": [
+    "*srs"
+   ],
+   "note": "Swedish Transport Agency: IMO ship reporting system resolutions",
+   "tried": "2026-12-06",
+   "sha256": "ebb872c9546e559f47544ceb540b333e81e4a4593a833e3ccddf7c2dd7980562",
+   "ok": "2026-12-06",
+   "status": "ok",
+   "since": "2026-12-06"
+  },
+  "ts-srs-list": {
+   "url": "https://transportstyrelsen.se/globalassets/global/sjofart/dokument/sjotrafik_dok/mandatory-and-recommended-srs.pdf",
+   "covers": [
+    "*srs"
+   ],
+   "note": "Swedish Transport Agency: list of mandatory and recommended SRS",
+   "tried": "2026-12-06",
+   "sha256": "309b663f7eda8765f0d3838cacdc2c8891cd694eeefe954eadbcbae6aa472f17",
+   "ok": "2026-12-06",
+   "status": "ok",
+   "since": "2026-12-06"
+  },
+  "ts-sn1": {
+   "url": "https://www.transportstyrelsen.se/globalassets/global/sjofart/dokument/sjotrafik_dok/imo_sn.1_cirkular.pdf",
+   "covers": [
+    "*atba"
+   ],
+   "note": "Swedish Transport Agency: IMO SN.1 circulars (areas to be avoided)",
+   "tried": "2026-12-06",
+   "sha256": "34e683e4ac8f8b846fe9a2f142717d54adaeef5ce3d113a8f54bdaa04303870b",
+   "ok": "2026-12-06",
+   "status": "ok",
+   "since": "2026-12-06"
+  },
+  "uscg-sn220": {
+   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/SN_Circulars/SN_Circ220.pdf",
+   "covers": [
+    "florida-keys",
+    "malpelo",
+    "olympic-coast"
+   ],
+   "note": "SN.1/Circ.220",
+   "tried": "2026-12-06",
+   "sha256": "f6889aa4c4de8ddfe4c90d917ecba8ab5b4b9dba736315e04ae853b2c598015e",
+   "ok": "2026-12-06",
+   "status": "ok",
+   "since": "2026-12-06"
+  },
+  "mgn364": {
+   "url": "https://www.gov.uk/government/publications/mgn-364-mf-amendment-1-navigation-traffic-separation-schemes-application-of-rule-10-and-navigation-in-the-dover-strait/mgn-364-amendment-1-navigation-traffic-separation-schemes-application-of-rule-10-and-navigation-in-the-dover-strait",
+   "covers": [
+    "caldovrep"
+   ],
+   "note": "MGN 364 Amendment 1 (Dover Strait)",
+   "tried": "2026-12-06",
+   "sha256": "627b05e7cc99d929faf851cb54fd402dc8e2c3ee608d03d4def998ac73198544",
+   "ok": "2026-12-06",
+   "status": "ok",
+   "since": "2026-12-06"
+  },
+  "cnis": {
+   "url": "https://www.gov.uk/government/publications/dover-strait-crossings-channel-navigation-information-service/dover-strait-crossings-channel-navigation-information-service-cnis",
+   "covers": [
+    "caldovrep"
+   ],
+   "note": "Channel Navigation Information Service",
+   "tried": "2026-12-06",
+   "sha256": "1ccb464c684f002cdca19666d5c44a5d81040adbfa2688b6176b1976b2cdf069",
+   "ok": "2026-12-06",
+   "status": "ok",
+   "since": "2026-12-06"
+  },
+  "mpa-vtis": {
+   "url": "https://www.mpa.gov.sg/port-marine-ops/operations/vessel-traffic-information-system/operational-areas",
+   "covers": [
+    "straitrep"
+   ],
+   "note": "MPA Singapore: STRAITREP sectors and channels",
+   "tried": "2026-12-06",
+   "sha256": "8682d5d479a622b87abbd4cbc848bd3fc35f56993f7d7463e2e5f6d59e02cb36",
+   "ok": "2026-12-06",
+   "status": "ok",
+   "since": "2026-12-06"
+  },
+  "mpa-ops": {
+   "url": "https://www.mpa.gov.sg/port-marine-ops/operations",
+   "covers": [
+    "straitrep"
+   ],
+   "note": "MPA Singapore: VTIS / STRAITREP",
+   "tried": "2026-12-06",
+   "sha256": "9964349ea90b30b6cdf86eefb4b3b17c7b34b81a74b60ed61a6b7a98a1a50579",
+   "ok": "2026-12-06",
+   "status": "ok",
+   "since": "2026-12-06"
+  },
+  "shetland-vts": {
+   "url": "https://www.shetland.gov.uk/sullom-voe/vessel-traffic-services/3",
+   "covers": [],
+   "note": "Shetland Islands Council: area to be avoided around Shetland (not yet drawn)",
+   "tried": "2026-12-06",
+   "status": "unreachable: HTTP Error 500: Internal Server Error"
+  }
+ },
+ "updated": "2026-12-06"
+}

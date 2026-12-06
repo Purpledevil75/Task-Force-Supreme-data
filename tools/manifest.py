@@ -33,5 +33,10 @@ for ds in sys.argv[1:]:
             raw = open(wp, encoding='utf-8').read(); d = json.loads(raw)
             man['datasets']['ice_types'] = {'updated': d['updated'], 'regions': {k: v.get('date') for k, v in d['regions'].items()}, 'path': 'ice/sigrid.json',
                                             'sha256': hashlib.sha256(raw.encode('utf-8')).hexdigest(), 'license': 'public domain (USNIC, US government work)'}
+    elif ds == 'routeing':
+        raw = open(os.path.join(ROOT, 'routeing', 'routeing.json'), encoding='utf-8').read(); d = json.loads(raw)
+        man['datasets']['routeing'] = {'updated': d['updated'], 'path': 'routeing/routeing.json', 'watch': 'routeing/watch.json',
+                                       'counts': {'atba': len(d['atba']['areas']), 'srs': len(d['srs']['systems']), 'eca': len(d['eca']['areas'])},
+                                       'sha256': hashlib.sha256(raw.encode('utf-8')).hexdigest(), 'license': 'official public texts (IMO, national notices)'}
 json.dump(man, open(mp, 'w'), indent=1)
 print('manifest:', {k: v.get('updated') for k, v in man['datasets'].items()})

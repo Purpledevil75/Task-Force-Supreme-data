@@ -1,0 +1,21 @@
+name: Routeing rules - watch sources
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 4 * * 2'
+permissions:
+  contents: write
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Watch
+        run: python tools/routeing/watch.py
+      - name: Commit
+        run: |
+          git config user.name routeing-bot; git config user.email ci@users.noreply.github.com
+          mkdir -p /tmp/keep && cp routeing/watch.json /tmp/keep/
+          for a in 1 2 3; do git fetch -q origin main && git reset -q --hard origin/main; cp /tmp/keep/watch.json routeing/
+            git add routeing/watch.json; git commit -qm "Routeing sources watch $(date -u +%F)" || break; git push -q && break || sleep 10; done

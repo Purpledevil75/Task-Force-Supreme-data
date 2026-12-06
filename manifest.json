@@ -46,6 +46,18 @@
    "path": "ice/sigrid.json",
    "sha256": "c1ee7318288aa42bd72465f22bdc06c4c932850c8c2c164365db7feef1003829",
    "license": "public domain (USNIC, US government work)"
+  },
+  "routeing": {
+   "updated": "2026-12-06",
+   "path": "routeing/routeing.json",
+   "watch": "routeing/watch.json",
+   "counts": {
+    "atba": 42,
+    "srs": 20,
+    "eca": 3
+   },
+   "sha256": "c0aaf09becf66c2fd9fc2b39e08630b6e46f205d576c653dc80ceacffb315361",
+   "license": "official public texts (IMO, national notices)"
   }
  }
 }

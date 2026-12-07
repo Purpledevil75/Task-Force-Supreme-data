@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """Fairway centre lines for the route network.
 Norway: Kystverket "Hovedled og biled" (main and secondary fairways, NLOD 2.0), the GML in EPSG:4258.
-Writes fairways/fairways.json: {source, license, lines:[{t:'H'|'B', c:[[lon,lat],...]}]} simplified to ~100 m."""
+USA (+ Canadian connecting waters): USACE / BTS National Waterway Network, inland and harbour channels (geo class I) of
+  commercial use with a controlling depth of 20 ft or more (public domain).
+Baltic: HELCOM deep water route and recommended route centre lines, digitised from the Mariners' Routeing Guide for the
+  Baltic Sea (free use, source cited).
+Writes fairways/fairways.json: {source, license, lines:[{s:'NO'|'US'|'HELCOM', t, d?, c:[[lon,lat],...]}]} simplified to ~100 m."""
 import io, json, os, re, sys, zipfile, urllib.request, math, datetime
-import xml.etree.ElementTree as ET
+import xml.etree.ElementTree as ET, subprocess, glob, tempfile, urllib.parse
 UA = 'TaskForceSupreme-data/1.0 (+https://github.com/Purpledevil75/Task-Force-Supreme-data)'
 NO_URL = 'https://nedlasting.geonorge.no/geonorge/Samferdsel/HovedledBiled/GML/Samferdsel_0000_Norge_4258_HovedledBiled_GML.zip'
 
@@ -47,13 +51,63 @@ def norway():
         if len(s) < 2: continue
         k = 'H' if t and t.lower().startswith('hoved') else 'B'
         kinds[k] = kinds.get(k, 0) + 1
-        out.append({'t': k, 'c': [[round(x, 5), round(y, 5)] for x, y in s]})
+        out.append({'s': 'NO', 't': k, 'c': [[round(x, 5), round(y, 5)] for x, y in s]})
     print('norway lines', len(out), kinds, 'points', sum(len(l['c']) for l in out))
+    return out
+
+NWN = 'https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Navigable_Waterway_Network_Lines/FeatureServer/0/query'
+NWN_MIN_FT = 20
+
+def usa():
+    where = "geo_class='I' AND ctrl_depth>=%d AND func_class IN ('S','B','D')" % NWN_MIN_FT
+    out, off = [], 0
+    while True:
+        q = urllib.parse.urlencode({'where': where, 'outFields': 'linkname,ctrl_depth,wtwy_type', 'outSR': 4326, 'f': 'geojson',
+                                    'resultOffset': off, 'resultRecordCount': 1000, 'orderByFields': 'objectid'})
+        F = json.loads(get(NWN + '?' + q)).get('features', [])
+        for f in F:
+            g = f.get('geometry') or {}; a = f['properties']
+            parts = g.get('coordinates', []) if g.get('type') == 'MultiLineString' else [g.get('coordinates', [])]
+            for pts in parts:
+                s = dp([tuple(p[:2]) for p in pts], 0.0009)
+                if len(s) >= 2:
+                    out.append({'s': 'US', 't': 'W%s' % a.get('wtwy_type'), 'd': round(a['ctrl_depth'] * 0.3048, 1), 'n': (a.get('linkname') or '').strip()[:40],
+                                'c': [[round(x, 5), round(y, 5)] for x, y in s]})
+        if len(F) < 1000: break
+        off += 1000
+    print('usa lines', len(out), 'points', sum(len(l['c']) for l in out))
+    return out
+
+HELCOM = 'https://maps.helcom.fi/website/MADS/download/?id=c10d49f9-142d-46af-bb65-0a5291d7939f'
+
+def helcom():
+    import shapefile
+    from pyproj import CRS, Transformer
+    z = zipfile.ZipFile(io.BytesIO(get(HELCOM))); d = tempfile.mkdtemp(); z.extractall(d)
+    out = []
+    for shp in glob.glob(d + '/**/*.shp', recursive=True):
+        prj = shp[:-4] + '.prj'
+        tr = Transformer.from_crs(CRS.from_wkt(open(prj).read()), 4326, always_xy=True) if os.path.exists(prj) else None
+        r = shapefile.Reader(shp); names = [f[0] for f in r.fields[1:]]; print('helcom', os.path.basename(shp), names, len(r))
+        for sr in r.iterShapeRecords():
+            a = dict(zip(names, sr.record)); zt = a.get('ZONE_TYPE', a.get('Zone_type'))
+            if zt not in (1, 4, '1', '4'): continue      # 1 deep water route centre line, 4 recommended route centre
+            pts = sr.shape.points; ps = list(sr.shape.parts) + [len(pts)]
+            for i in range(len(ps) - 1):
+                seg = pts[ps[i]:ps[i + 1]]
+                if tr: seg = [tr.transform(x, y) for x, y in seg]
+                s = dp(seg, 0.0009)
+                if len(s) >= 2: out.append({'s': 'HELCOM', 't': 'DW' if int(zt) == 1 else 'RR', 'c': [[round(x, 5), round(y, 5)] for x, y in s]})
+    print('helcom lines', len(out))
     return out
 
 if __name__ == '__main__':
     L = norway()
+    for f in (usa, helcom):
+        try: L += f()
+        except Exception as e: print('FAILED', f.__name__, repr(e))
     os.makedirs('fairways', exist_ok=True)
-    json.dump({'source': 'Kystverket, Hovedled og biled (Norway)', 'license': 'NLOD 2.0 (Norsk lisens for offentlige data)', 'built': datetime.date.today().isoformat(), 'lines': L},
+    json.dump({'source': 'NO: Kystverket, Hovedled og biled; US: USACE / BTS National Waterway Network (NTAD); HELCOM: deep water and recommended routes (Mariners Routeing Guide for the Baltic Sea)',
+               'license': 'NO: NLOD 2.0; US: public domain; HELCOM: free use with source cited', 'built': datetime.date.today().isoformat(), 'lines': L},
               open('fairways/fairways.json', 'w'), separators=(',', ':'))
     print('size', os.path.getsize('fairways/fairways.json'))

@@ -18,7 +18,7 @@ jobs:
         if: ${{ inputs.probe != '1' }}
         run: |
           set -o pipefail
-          python tools/fairways/fetch.py 2>&1 | tee /tmp/fw.log
+          pip install -q pyshp pyproj && python tools/fairways/fetch.py 2>&1 | tee /tmp/fw.log
       - name: Commit
         if: ${{ inputs.probe != '1' }}
         run: |

@@ -126,6 +126,15 @@
     "*risk"
    ],
    "note": "TT Club: Listed Areas as amended per the latest JWLA circular"
+  },
+  {
+   "id": "tr-kiyiemniyeti",
+   "url": "https://www.kiyiemniyeti.gov.tr/gemi_trafik_ve_kilavuzluk_hizmeti?lang=1",
+   "covers": [
+    "tubre-istanbul",
+    "tubre-canakkale"
+   ],
+   "note": "Directorate General of Coastal Safety: Turkish Straits VTS"
   }
  ]
 }

@@ -48,15 +48,15 @@
    "license": "public domain (USNIC, US government work)"
   },
   "routeing": {
-   "updated": "2026-12-07T06:58Z",
+   "updated": "2026-12-07T07:07Z",
    "path": "routeing/routeing.json",
    "watch": "routeing/watch.json",
    "counts": {
     "atba": 45,
-    "srs": 20,
+    "srs": 22,
     "eca": 8
    },
-   "sha256": "2095b9c237ad8bccfb9aa92bb9402ab6882a71d5ef76f63730b06a8e4d0afe33",
+   "sha256": "cb3d9a898f3b32ac8bcd0da8c6fae9feb92b1eaaa04c6c7ce135ed9acc00317d",
    "license": "official public texts (IMO, national notices)"
   }
  }

@@ -1,0 +1,425 @@
+{
+ "note": "Canakkale Strait (Dardanelles) traffic separation scheme from the official regulation (WGS 84); lanes drawn as their middles, in the direction of traffic. Merged into tss.json by tools/tss/merge_manual.py.",
+ "f": [
+  {
+   "id": "m-dardanelles-l",
+   "k": "l",
+   "n": "Canakkale Strait centre line",
+   "src": "Maritime Traffic Regulations for the Turkish Straits (Official Gazette 15.08.2019 No. 30859), Annex 1.4 / 1.5",
+   "g": [
+    [
+     26.75368,
+     40.43237
+    ],
+    [
+     26.68652,
+     40.39568
+    ],
+    [
+     26.636,
+     40.33885
+    ],
+    [
+     26.46283,
+     40.22235
+    ],
+    [
+     26.39117,
+     40.20085
+    ],
+    [
+     26.382,
+     40.19285
+    ],
+    [
+     26.38952,
+     40.14902
+    ],
+    [
+     26.38802,
+     40.14152
+    ],
+    [
+     26.38435,
+     40.13485
+    ],
+    [
+     26.30852,
+     40.06985
+    ],
+    [
+     26.257,
+     40.04218
+    ]
+   ]
+  },
+  {
+   "id": "m-dardanelles-z1",
+   "k": "z",
+   "n": "Canakkale Strait separation area (south end)",
+   "src": "Maritime Traffic Regulations for the Turkish Straits (Official Gazette 15.08.2019 No. 30859), Annex 1.4 / 1.5",
+   "g": [
+    [
+     26.257,
+     40.04218
+    ],
+    [
+     26.18583,
+     40.02433
+    ],
+    [
+     26.18967,
+     40.02033
+    ],
+    [
+     26.23817,
+     40.03067
+    ],
+    [
+     26.257,
+     40.04218
+    ]
+   ]
+  },
+  {
+   "id": "m-dardanelles-z2",
+   "k": "z",
+   "n": "Canakkale south-western approaches separation area",
+   "src": "Maritime Traffic Regulations for the Turkish Straits (Official Gazette 15.08.2019 No. 30859), Annex 1.4 / 1.5",
+   "g": [
+    [
+     26.18583,
+     40.02433
+    ],
+    [
+     25.99448,
+     40.00233
+    ],
+    [
+     25.96117,
+     39.979
+    ],
+    [
+     25.96117,
+     39.95233
+    ],
+    [
+     26.00615,
+     39.994
+    ],
+    [
+     26.18967,
+     40.02033
+    ],
+    [
+     26.18583,
+     40.02433
+    ]
+   ]
+  },
+  {
+   "id": "m-dardanelles-b-e",
+   "k": "b",
+   "src": "Maritime Traffic Regulations for the Turkish Straits (Official Gazette 15.08.2019 No. 30859), Annex 1.4 / 1.5",
+   "g": [
+    [
+     26.1945,
+     40.0155
+    ],
+    [
+     26.24967,
+     40.01733
+    ],
+    [
+     26.28652,
+     40.03067
+    ],
+    [
+     26.39085,
+     40.12735
+    ],
+    [
+     26.39452,
+     40.14735
+    ],
+    [
+     26.39868,
+     40.15735
+    ],
+    [
+     26.39318,
+     40.19635
+    ],
+    [
+     26.48117,
+     40.21735
+    ],
+    [
+     26.57202,
+     40.28068
+    ],
+    [
+     26.64383,
+     40.33485
+    ],
+    [
+     26.70018,
+     40.39318
+    ],
+    [
+     26.75368,
+     40.42402
+    ]
+   ]
+  },
+  {
+   "id": "m-dardanelles-b-w",
+   "k": "b",
+   "src": "Maritime Traffic Regulations for the Turkish Straits (Official Gazette 15.08.2019 No. 30859), Annex 1.4 / 1.5",
+   "g": [
+    [
+     26.75368,
+     40.44068
+    ],
+    [
+     26.67618,
+     40.39885
+    ],
+    [
+     26.62817,
+     40.34268
+    ],
+    [
+     26.59033,
+     40.31735
+    ],
+    [
+     26.46417,
+     40.24068
+    ],
+    [
+     26.42533,
+     40.21768
+    ],
+    [
+     26.38802,
+     40.20668
+    ],
+    [
+     26.3745,
+     40.19935
+    ],
+    [
+     26.36933,
+     40.18885
+    ],
+    [
+     26.38452,
+     40.14452
+    ],
+    [
+     26.38135,
+     40.13935
+    ],
+    [
+     26.31535,
+     40.09235
+    ],
+    [
+     26.22017,
+     40.04352
+    ],
+    [
+     26.18333,
+     40.03233
+    ]
+   ]
+  },
+  {
+   "id": "m-dardanelles-b-ne",
+   "k": "b",
+   "src": "Maritime Traffic Regulations for the Turkish Straits (Official Gazette 15.08.2019 No. 30859), Annex 1.4 / 1.5",
+   "g": [
+    [
+     26.18333,
+     40.03233
+    ],
+    [
+     25.96117,
+     40.02483
+    ]
+   ]
+  },
+  {
+   "id": "m-dardanelles-b-se",
+   "k": "b",
+   "src": "Maritime Traffic Regulations for the Turkish Straits (Official Gazette 15.08.2019 No. 30859), Annex 1.4 / 1.5",
+   "g": [
+    [
+     26.1945,
+     40.0155
+    ],
+    [
+     26.02617,
+     39.9705
+    ],
+    [
+     25.96118,
+     39.91567
+    ]
+   ]
+  },
+  {
+   "id": "m-dardanelles-n-ne",
+   "k": "n",
+   "n": "Lane towards the Sea of Marmara (middle of the lane)",
+   "src": "Maritime Traffic Regulations for the Turkish Straits (Official Gazette 15.08.2019 No. 30859), Annex 1.4 / 1.5",
+   "g": [
+    [
+     26.26262,
+     40.03312
+    ],
+    [
+     26.27415,
+     40.03826
+    ],
+    [
+     26.28076,
+     40.04225
+    ],
+    [
+     26.31456,
+     40.06605
+    ],
+    [
+     26.38299,
+     40.12703
+    ],
+    [
+     26.38821,
+     40.13444
+    ],
+    [
+     26.3921,
+     40.14839
+    ],
+    [
+     26.39305,
+     40.15957
+    ],
+    [
+     26.38777,
+     40.19332
+    ],
+    [
+     26.39218,
+     40.1986
+    ],
+    [
+     26.46458,
+     40.21808
+    ],
+    [
+     26.47845,
+     40.22422
+    ],
+    [
+     26.56701,
+     40.28488
+    ],
+    [
+     26.63924,
+     40.33634
+    ],
+    [
+     26.69172,
+     40.39275
+    ],
+    [
+     26.6948,
+     40.39505
+    ],
+    [
+     26.75368,
+     40.42819
+    ],
+    [
+     26.75368,
+     40.4282
+    ]
+   ]
+  },
+  {
+   "id": "m-dardanelles-n-sw",
+   "k": "n",
+   "n": "Lane towards the Aegean (middle of the lane)",
+   "src": "Maritime Traffic Regulations for the Turkish Straits (Official Gazette 15.08.2019 No. 30859), Annex 1.4 / 1.5",
+   "g": [
+    [
+     26.75368,
+     40.43653
+    ],
+    [
+     26.68382,
+     40.3986
+    ],
+    [
+     26.67951,
+     40.39517
+    ],
+    [
+     26.63211,
+     40.34079
+    ],
+    [
+     26.59192,
+     40.31385
+    ],
+    [
+     26.45727,
+     40.22783
+    ],
+    [
+     26.4277,
+     40.2151
+    ],
+    [
+     26.38884,
+     40.20336
+    ],
+    [
+     26.38042,
+     40.19753
+    ],
+    [
+     26.37731,
+     40.1942
+    ],
+    [
+     26.3767,
+     40.18656
+    ],
+    [
+     26.38664,
+     40.14489
+    ],
+    [
+     26.38218,
+     40.13663
+    ],
+    [
+     26.31995,
+     40.08798
+    ],
+    [
+     26.30276,
+     40.07639
+    ],
+    [
+     26.25087,
+     40.04915
+    ]
+   ]
+  }
+ ]
+}

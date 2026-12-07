@@ -78,12 +78,15 @@ def usa():
     print('usa lines', len(out), 'points', sum(len(l['c']) for l in out))
     return out
 
-HELCOM = 'https://maps.helcom.fi/website/MADS/download/?id=c10d49f9-142d-46af-bb65-0a5291d7939f'
+# downloaded by hand from https://maps.helcom.fi/website/MADS/download/?id=c10d49f9-142d-46af-bb65-0a5291d7939f
+# (the page asks to accept the conditions of use) and kept in the repository
+HELCOM_ZIP = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'inputs', 'helcom_deepwater.zip')
 
 def helcom():
     import shapefile
     from pyproj import CRS, Transformer
-    z = zipfile.ZipFile(io.BytesIO(get(HELCOM))); d = tempfile.mkdtemp(); z.extractall(d)
+    if not os.path.exists(HELCOM_ZIP): print('helcom: no', HELCOM_ZIP, '- skipped'); return []
+    z = zipfile.ZipFile(HELCOM_ZIP); d = tempfile.mkdtemp(); z.extractall(d)
     out = []
     for shp in glob.glob(d + '/**/*.shp', recursive=True):
         prj = shp[:-4] + '.prj'

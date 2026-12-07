@@ -110,6 +110,22 @@
     "*eca"
    ],
    "note": "IMO: ECAs designated under MARPOL Annex VI"
+  },
+  {
+   "id": "lma-jwc",
+   "url": "https://lmalloyds.com/committee/joint-war-committee/",
+   "covers": [
+    "*risk"
+   ],
+   "note": "LMA: Joint War Committee, current Listed Areas"
+  },
+  {
+   "id": "ttclub-listed",
+   "url": "https://www.ttclub.com/listed-area/",
+   "covers": [
+    "*risk"
+   ],
+   "note": "TT Club: Listed Areas as amended per the latest JWLA circular"
   }
  ]
 }

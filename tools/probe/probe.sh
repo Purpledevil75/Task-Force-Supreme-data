@@ -2,7 +2,7 @@
 # Kiel Canal centre line from OpenStreetMap (ODbL) through the public Overpass API
 cd /tmp; UA="TaskForceSupreme-data/1.0 (+https://github.com/Purpledevil75/Task-Force-Supreme-data)"
 Q='[out:json][timeout:120];way["waterway"="canal"]["name"~"Nord-Ostsee-Kanal|Kiel Canal"](53.8,9.0,54.45,10.25);out geom;'
-curl -sS -A "$UA" --data-urlencode "data=$Q" https://overpass-api.de/api/interpreter -o kc.json; ls -la kc.json
+curl -sS -A "$UA" --data-urlencode "data=$Q" https://overpass-api.de/api/interpreter -o kc.json; ls -la kc.json; head -c 700 kc.json; echo
 python3 - <<'PY'
 import json, math
 d=json.load(open('kc.json')); W=[e for e in d['elements'] if e['type']=='way']

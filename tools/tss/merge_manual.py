@@ -4,11 +4,21 @@ import json, os, sys, glob
 H = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 def manual_features():
     out = []
-    for p in sorted(glob.glob(os.path.join(H, 'tss', 'manual', '*.json'))):
+    for p in sorted([q for q in glob.glob(os.path.join(H, 'tss', 'manual', '*.json')) if not q.endswith('fixes.json')]):
         out += json.load(open(p, encoding='utf-8'))['f']
     return out
+def fixes():
+    p = os.path.join(H, 'tss', 'manual', 'fixes.json')
+    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
 def merge(data):
     keep = [f for f in data['f'] if not str(f.get('id', '')).startswith('m-')]
+    rev = {r['id']: r for r in fixes().get('reverse', [])}
+    for f in keep:   # lanes drawn the wrong way in OSM (both lanes beside one separation line in one direction): turned once
+        if f.get('id') in rev and f.get('k') == 'n' and not f.get('rev'):
+            f['g'] = f['g'][::-1]; f['rev'] = 1
+    kind = {r['id']: r['k'] for r in fixes().get('kind', [])}
+    for f in keep:   # corridor limits mapped as separation lines (Odesa): a limit, not a line between opposing lanes
+        if f.get('id') in kind and f.get('k') != kind[f['id']]: f['k0'] = f['k']; f['k'] = kind[f['id']]
     man = manual_features(); data['f'] = sorted(keep + man, key=lambda f: f['id'])
     cnt = {}
     for f in data['f']: cnt[f['k']] = cnt.get(f['k'], 0) + 1

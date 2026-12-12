@@ -1,0 +1,32 @@
+{
+ "note": "Corrections applied to OpenStreetMap routeing data by tools/tss/merge_manual.py. kind: features mapped with the wrong routeing type. reverse: traffic lanes whose drawn direction contradicts the scheme (two lanes on either side of one separation line both drawn in the same direction); the lane is turned so that traffic keeps the separation line to port, as in every scheme of the area (COLREG rule 10, right-hand traffic).",
+ "reverse": [
+  {
+   "id": "w1467180234",
+   "where": "Daya Bay (Huizhou) approach channel, 114.63-114.70 E 22.59-22.73 N",
+   "why": "w1467180234 (east of separation line w1467180236) and w1467180235 (west of it) were both drawn north to south; the eastern lane is the inbound (northbound) one"
+  }
+ ],
+ "kind": [
+  {
+   "id": "w1204708891",
+   "k": "b",
+   "why": "limit of the temporary vessel traffic routes to Chornomorsk, Odesa and Pivdennyi (2023-), mapped in OSM as a separation line; it is the outer limit of the corridor, whose ports lie beyond its northern end, so it is kept as a scheme boundary (routes may leave the corridor into the port approaches) instead of a barrier"
+  },
+  {
+   "id": "w1204708893",
+   "k": "b",
+   "why": "limit of the temporary vessel traffic routes to Chornomorsk, Odesa and Pivdennyi (2023-), mapped in OSM as a separation line; it is the outer limit of the corridor, whose ports lie beyond its northern end, so it is kept as a scheme boundary (routes may leave the corridor into the port approaches) instead of a barrier"
+  },
+  {
+   "id": "w1204708894",
+   "k": "b",
+   "why": "limit of the temporary vessel traffic routes to Chornomorsk, Odesa and Pivdennyi (2023-), mapped in OSM as a separation line; it is the outer limit of the corridor, whose ports lie beyond its northern end, so it is kept as a scheme boundary (routes may leave the corridor into the port approaches) instead of a barrier"
+  },
+  {
+   "id": "w1110599064",
+   "k": "b",
+   "why": "'Entrance to Ukrainian Territorial Seas' line across the corridor, mapped as a separation line; every ship bound for the ports crosses it"
+  }
+ ]
+}

@@ -28,13 +28,13 @@
    "license": "public domain (IANA tz database)"
   },
   "ice": {
-   "updated": "2026-12-12T06:08Z",
+   "updated": "2026-12-13T04:53Z",
    "regions": {
-    "arctic": "2026-12-11",
-    "antarctic": "2026-12-11"
+    "arctic": "2026-12-12",
+    "antarctic": "2026-12-12"
    },
    "path": "ice/miz.json",
-   "sha256": "d9ad48e0368dbb8032f0c9341527856d9d7e5c0895900d86c0a178ad6bab78f7",
+   "sha256": "89f905199c15d2d56882e7cdc240e55bfbb19e5503804aeb5af9c02ac08ada35",
    "license": "public domain (USNIC, US government work)"
   },
   "ice_types": {

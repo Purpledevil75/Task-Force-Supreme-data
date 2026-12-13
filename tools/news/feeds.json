@@ -1,0 +1,13 @@
+{
+ "_note": "Public RSS/Atom feeds that publishers offer for syndication. Only title, link, date and the feed's own short description are kept (cut to ~280 characters); full articles are never fetched. Readers open the publisher's page.",
+ "feeds": [
+  {"id": "gcaptain", "name": "gCaptain", "url": "https://gcaptain.com/feed/"},
+  {"id": "splash", "name": "Splash247", "url": "https://splash247.com/feed/"},
+  {"id": "safety4sea", "name": "SAFETY4SEA", "url": "https://safety4sea.com/feed/"},
+  {"id": "maritime-executive", "name": "The Maritime Executive", "url": "https://maritime-executive.com/articles.rss"},
+  {"id": "marinelink", "name": "MarineLink", "url": "https://www.marinelink.com/news/rss"},
+  {"id": "hellenic", "name": "Hellenic Shipping News", "url": "https://www.hellenicshippingnews.com/feed/"},
+  {"id": "offshore-energy", "name": "Offshore Energy", "url": "https://www.offshore-energy.biz/feed/"},
+  {"id": "maritime-bulletin", "name": "Maritime Bulletin", "url": "https://www.maritimebulletin.net/feed/"}
+ ]
+}

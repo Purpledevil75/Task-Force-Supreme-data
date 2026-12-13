@@ -38,5 +38,9 @@ for ds in sys.argv[1:]:
         man['datasets']['routeing'] = {'updated': d['updated'], 'path': 'routeing/routeing.json', 'watch': 'routeing/watch.json',
                                        'counts': {'atba': len(d['atba']['areas']), 'srs': len(d['srs']['systems']), 'eca': len(d['eca']['areas'])},
                                        'sha256': hashlib.sha256(raw.encode('utf-8')).hexdigest(), 'license': 'official public texts (IMO, national notices)'}
+    elif ds == 'news':
+        raw = open(os.path.join(ROOT, 'news', 'news.json'), encoding='utf-8').read(); d = json.loads(raw)
+        man['datasets']['news'] = {'updated': d['updated'], 'count': len(d['items']), 'path': 'news/news.json',
+                                   'sha256': hashlib.sha256(raw.encode('utf-8')).hexdigest(), 'license': 'headlines and feed descriptions © their publishers, linked'}
 json.dump(man, open(mp, 'w'), indent=1)
 print('manifest:', {k: v.get('updated') for k, v in man['datasets'].items()})

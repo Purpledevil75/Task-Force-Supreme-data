@@ -1,0 +1,37 @@
+name: Maritime news feed (public RSS, optional Gemini summaries)
+on:
+  schedule:
+    - cron: '23 */3 * * *'    # every 3 hours
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: news, cancel-in-progress: false }
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Fetch feeds
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # optional: without it the app shows the feeds' own descriptions
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          set -o pipefail
+          python tools/news/news.py 2>&1 | tee tools/news/out.log
+      - name: Commit if changed
+        run: |
+          if python -c "import json,sys; sys.exit(0 if json.load(open('/tmp/news_summary.json'))['changed'] else 1)"; then
+            git config user.name news-bot; git config user.email ci@users.noreply.github.com
+            mkdir -p /tmp/keep && cp news/news.json news/sum.json /tmp/keep/
+            for a in 1 2 3; do
+              git fetch -q origin main && git reset -q --hard origin/main
+              mkdir -p news && cp /tmp/keep/news.json /tmp/keep/sum.json news/
+              python tools/manifest.py news
+              git add news/news.json news/sum.json manifest.json
+              git commit -qm "News $(date -u +'%F %H:%M')" || break
+              git push -q && break || sleep 15
+            done
+          else echo "no changes"; fi

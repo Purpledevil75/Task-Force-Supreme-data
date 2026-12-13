@@ -58,6 +58,13 @@
    },
    "sha256": "f1cfe793fd3e918391408391e6406ce2946790b9261b266b40d9ca7f0f8996fe",
    "license": "official public texts (IMO, national notices)"
+  },
+  "news": {
+   "updated": "2026-12-13T22:15Z",
+   "count": 92,
+   "path": "news/news.json",
+   "sha256": "83b852ef6a964c1656d2f69cc471a590dfaaf942896fd5b19c60b9c9dc605c16",
+   "license": "headlines and feed descriptions \u00a9 their publishers, linked"
   }
  }
 }

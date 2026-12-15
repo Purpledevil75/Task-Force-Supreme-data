@@ -120,6 +120,9 @@ def ghash(f): return hashlib.md5(json.dumps([f.get('g'), f.get('m'), f.get('n'),
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import merge_manual   # official schemes missing from OSM (tss/manual/*.json, ids m-...)
 for _f in merge_manual.manual_features(): feats[_f['id']] = _f
+# and the corrections (tss/manual/fixes.json: lanes drawn the wrong way, corridor limits): every run, not only by hand -
+# the 2026-12-14 update had dropped them (Daya Bay inbound lane, Odesa limits)
+feats = {f['id']: f for f in merge_manual.merge({'f': list(feats.values())})['f']}
 def load_json(path):
     return json.load(open(path, encoding='utf-8')) if os.path.exists(path) else None
 prev = load_json(os.path.join(APP, 'tss.json'))

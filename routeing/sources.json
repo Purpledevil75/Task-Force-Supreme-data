@@ -135,6 +135,90 @@
     "tubre-canakkale"
    ],
    "note": "Directorate General of Coastal Safety: Turkish Straits VTS"
+  },
+  {
+   "id": "dma-kattegat",
+   "url": "https://www.dma.dk/safety-at-sea/navigational-information/new-shipping-routes-in-kattegat-and-skagerrak/dw-routes-between-laesoe-og-anholt-and-east-of-grenaa-",
+   "covers": [
+    "dwr-kattegat-n",
+    "dwr-kattegat-s"
+   ],
+   "note": "DMA: deep-water routes Kattegat North / South (Route T)"
+  },
+  {
+   "id": "dma-danish-waters",
+   "url": "https://cdn2.gopublic.dk/soefartsstyrelsen/Media/638743469510433298/Navigation%20through%20Danish%20Water%20version%2016.0%202025.pdf",
+   "covers": [
+    "dwr-gedser",
+    "dwr-hatter",
+    "dwr-langeland",
+    "dwr-kattegat-n",
+    "dwr-kattegat-s",
+    "beltrep",
+    "soundrep",
+    "draft-sound"
+   ],
+   "note": "Navigation through Danish Waters (Route T, DW routes, Drogden); a new version replaces the file name - a dead link is a change too"
+  },
+  {
+   "id": "imo-beltrep",
+   "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.332(90).pdf",
+   "covers": [
+    "beltrep",
+    "dwr-hatter",
+    "dwr-langeland"
+   ],
+   "note": "MSC.332(90): BELTREP, DW-T3 / DW-T4 / route H"
+  },
+  {
+   "id": "imo-gibrep",
+   "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.300(87).pdf",
+   "covers": [
+    "gibrep"
+   ],
+   "note": "MSC.300(87): GIBREP, Tarifa / Tangier by direction"
+  },
+  {
+   "id": "nerf-bonifrep",
+   "url": "https://puc.overheid.nl/doc/PUC_1564_14/1",
+   "covers": [
+    "bonifrep"
+   ],
+   "note": "MSC.73(69) annex 2 (BONIFREP) as kept by the Netherlands regulatory framework (shows amendments)"
+  },
+  {
+   "id": "imo-mancherep",
+   "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.110(73).pdf",
+   "covers": [
+    "mancherep"
+   ],
+   "note": "MSC.110(73): MANCHEREP, Jobourg Traffic channels"
+  },
+  {
+   "id": "nerf-aland-dwr",
+   "url": "https://puc.overheid.nl/nsi/doc/PUC_2041_14/1/",
+   "covers": [
+    "dwr-aland-n",
+    "dwr-aland-s"
+   ],
+   "note": "SN.1/Circ.272: Aland Sea deep-water routes (Add.3 2025 changes the datum note)"
+  },
+  {
+   "id": "sma-soundrep-card",
+   "url": "https://sjofartsverket.se/en/services/maritime-traffic-information/soundrep/soundrep-information/mariners-reference-card-for-soundrep/",
+   "covers": [
+    "soundrep",
+    "draft-sound"
+   ],
+   "note": "Sound VTS mariners reference card: Drogden / Flintrannan controlled depths"
+  },
+  {
+   "id": "sma-flint",
+   "url": "https://sjofartsverket.se/en/services/pilotage/malmoe-pilot-area/recommendations-and-restrictions/",
+   "covers": [
+    "draft-sound"
+   ],
+   "note": "Flintrannan maximum draught (pilots)"
   }
  ]
 }

@@ -219,6 +219,36 @@
     "draft-sound"
    ],
    "note": "Flintrannan maximum draught (pilots)"
+  },
+  {
+   "id": "nl-off-friesland",
+   "url": "https://puc.overheid.nl/doc/PUC_1455_14/1",
+   "covers": [
+    "dwr-friesland-nh",
+    "dwr-friesland-br",
+    "dwr-friesland-bg"
+   ],
+   "note": "Off Friesland deep-water routes (A.711(17), MSC 94 amendments)"
+  },
+  {
+   "id": "imo-a711",
+   "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.711(17).pdf",
+   "covers": [
+    "dwr-friesland-nh",
+    "dwr-friesland-br",
+    "dwr-friesland-bg"
+   ],
+   "note": "IMO A.711(17) routeing system Off Friesland"
+  },
+  {
+   "id": "imo-sn1-336",
+   "url": "https://assets.marinha.mil.br/dpc/sites/www.marinha.mil.br.dpc/files/SN.1-Circ.336.pdf",
+   "covers": [
+    "dwr-kattegat-n",
+    "dwr-kattegat-s",
+    "route-t"
+   ],
+   "note": "Kattegat DW routes and Route T"
   }
  ]
 }

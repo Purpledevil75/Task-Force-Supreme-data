@@ -249,6 +249,14 @@
     "route-t"
    ],
    "note": "Kattegat DW routes and Route T"
+  },
+  {
+   "id": "sasemar-gata",
+   "url": "https://www.salvamentomaritimo.es/conocenos/nuestra-actividad/controlamos-el-trafico-maritimo",
+   "covers": [
+    "gatrep"
+   ],
+   "note": "Gata Trafico VTS (SASEMAR Almeria)"
   }
  ]
 }

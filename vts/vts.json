@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17",
+ "version": "2026-12-18",
  "about": "Vessel Traffic Services: call sign, VHF, area where the source states one. Not for navigation.",
  "vts": [
   {
@@ -20,7 +20,7 @@
     ]
    },
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -38,7 +38,7 @@
     41.39133
    ],
    "note": "Buzzards Bay east and north of the line to Buzzards Bay Entrance Light and Cuttyhunk, incl. Cape Cod Canal",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "us-houston",
@@ -60,7 +60,7 @@
     ]
    },
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -83,7 +83,7 @@
    },
    "at": null,
    "note": "within 25 NM of Point Fermin Light",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "us-louisville",
@@ -97,7 +97,7 @@
    "area": null,
    "at": null,
    "note": "Ohio River, McAlpine Locks (mile 606) - Twelve Mile Island (mile 593), only at McAlpine upper pool 13.0 ft or higher",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "us-lmr",
@@ -121,7 +121,7 @@
    },
    "at": null,
    "note": "circle = the sea approach only; river sectors by mile",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "us-newyork",
@@ -140,7 +140,7 @@
     40.72833
    ],
    "note": "point = Holland Tunnel ventilator shaft (in the rule); Lower New York Bay and connected waters to Throgs Neck Bridge",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "us-portarthur",
@@ -156,7 +156,7 @@
    "area": null,
    "at": null,
    "note": "Sabine-Neches waterway and approaches",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "us-pws",
@@ -177,7 +177,7 @@
    },
    "at": null,
    "note": "plus all navigable waters of Port Valdez",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "us-pugetsound",
@@ -195,7 +195,7 @@
     48.298
    ],
    "note": "point = a boundary corner in the rule; with Victoria Traffic (Ch 11, Haro Strait, Boundary Pass, Strait of Georgia) and Prince Rupert Traffic (Ch 74, west of 124 40W)",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "us-sf",
@@ -217,7 +217,7 @@
     ]
    },
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -232,7 +232,7 @@
    "area": null,
    "at": null,
    "note": "De Tour Reef Light (45 57.0N) to Ile Parisienne Light (46 38.7N), not St. Marys Falls Canal",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "ca-victoria",
@@ -249,7 +249,7 @@
    "area": null,
    "at": null,
    "note": "Seattle Traffic Ch 5A in Juan de Fuca (Cooperative VTS)",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "ca-princerupert",
@@ -264,7 +264,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -279,7 +279,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -294,7 +294,7 @@
    "area": null,
    "at": null,
    "note": "Cape St. Francis to Bull Head, incl. the port of St. John's",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "ca-portauxbasques",
@@ -308,7 +308,7 @@
    "area": null,
    "at": null,
    "note": "Cape Ray to Rose Blanche Point",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "ca-halifax",
@@ -322,7 +322,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -337,7 +337,7 @@
    "area": null,
    "at": null,
    "note": "Canso Canal north lock to Cape Canso",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "ca-northumberland",
@@ -350,7 +350,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -366,7 +366,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -381,7 +381,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -397,7 +397,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -411,7 +411,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -429,7 +429,7 @@
    "area": null,
    "at": null,
    "note": "report on arrival from sea on Ch 1; English primary in the three sea sectors",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "nl-ijmuiden",
@@ -445,7 +445,7 @@
    "src": "https://www.portofamsterdam.com/en/shipping/vhf-channels",
    "area": null,
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -460,7 +460,7 @@
    "src": "https://www.rijkswaterstaat.nl/over-ons/onze-organisatie/organisatiestructuur/verkeer-en-watermanagement/verkeerscentrale-den-helder",
    "area": null,
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -478,7 +478,7 @@
    "area": null,
    "at": null,
    "note": "check against the Belgian Maritime Notices before use",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "no-horten",
@@ -493,7 +493,7 @@
    "area": null,
    "at": null,
    "note": "Faerder to Oslo",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "no-brevik",
@@ -506,7 +506,7 @@
    "src": "https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service",
    "area": null,
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -522,7 +522,7 @@
    "area": null,
    "at": null,
    "note": "Bomlafjord to the Jaeren shoal",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "no-fedje",
@@ -537,7 +537,7 @@
    "area": null,
    "at": null,
    "note": "Sognesjoen to Marstein",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "no-kinn",
@@ -550,7 +550,7 @@
    "src": "https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service",
    "area": null,
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -564,7 +564,65 @@
    "src": "https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service",
    "area": null,
    "at": null,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
+   "note": ""
+  },
+  {
+   "id": "se-goteborg",
+   "name": "VTS Goteborg",
+   "country": "SE",
+   "call": "VTS Goteborg",
+   "vhf": [
+    "Ch 13"
+   ],
+   "src": "https://www-n.sjofartsverket.se/globalassets/tjanster/lotsning/lo-goteborg/list-of-radiosignals-got.pdf",
+   "area": null,
+   "at": null,
+   "note": "mandatory, all ships over 300 GT; departure from berth or anchorage only with VTS permission; Gota alv north of the bridge Ch 9",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "se-sound",
+   "name": "Sound VTS (Oresund, SOUNDREP)",
+   "country": "SE",
+   "call": "Sound VTS",
+   "vhf": [
+    "Ch 73 sector 1 (north)",
+    "Ch 71 sector 2 (south)"
+   ],
+   "src": "https://sjofartsverket.se/en/services/maritime-traffic-information/soundrep/contact/",
+   "area": null,
+   "at": null,
+   "note": "joint Swedish / Danish VTS; area = SOUNDREP in the reporting systems",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "fi-helsinki",
+   "name": "Helsinki VTS",
+   "country": "FI",
+   "call": "Helsinki VTS",
+   "vhf": [
+    "Ch 71 sector 1 (Helsinki)",
+    "Ch 9 sector 2 (Porkkala, Inkoo, Kantvik)"
+   ],
+   "src": "https://mastersguide.fintraffic.fi/en/print/pdf/node/62",
+   "area": null,
+   "at": null,
+   "note": "Helsinki Traffic = GOFREP (international waters), see reporting systems",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "fi-archipelago",
+   "name": "Archipelago VTS (Turku, Naantali, Aland approaches)",
+   "country": "FI",
+   "call": "Archipelago VTS",
+   "vhf": [
+    "Ch 71"
+   ],
+   "src": "https://mastersguide.fintraffic.fi/en/print/pdf/node/65",
+   "area": null,
+   "at": null,
+   "checked": "2026-12-18",
    "note": ""
   },
   {
@@ -583,7 +641,7 @@
     36.71667
    ],
    "note": "voluntary GATREP for ships using the Cabo de Gata TSS; report 3 NM before entering",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   }
  ]
 }

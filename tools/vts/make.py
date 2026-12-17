@@ -69,6 +69,16 @@ V = [
  dict(id='no-fedje', name='Fedje VTS (Bergen approaches)', country='NO', call='Fedje VTS', vhf=['Ch 80 area north', 'Ch 71 area south'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None, note='Sognesjoen to Marstein'),
  dict(id='no-kinn', name='Kinn VTS area (Floro - Maloy)', country='NO', call='Kinn VTS', vhf=['Ch 18'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None),
  dict(id='no-nor', name='NOR VTS (Vardo; routeing outside the coast, tankers and risk ships)', country='NO', call='NOR VTS', vhf=['Ch 16'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None),
+ # Sweden: Sjofartsverket (Goteborg list of radio signals; Sound VTS contact page)
+ dict(id='se-goteborg', name='VTS Goteborg', country='SE', call='VTS Goteborg', vhf=['Ch 13'], src='https://www-n.sjofartsverket.se/globalassets/tjanster/lotsning/lo-goteborg/list-of-radiosignals-got.pdf',
+      area=None, at=None, note='mandatory, all ships over 300 GT; departure from berth or anchorage only with VTS permission; Gota alv north of the bridge Ch 9'),
+ dict(id='se-sound', name='Sound VTS (Oresund, SOUNDREP)', country='SE', call='Sound VTS', vhf=['Ch 73 sector 1 (north)', 'Ch 71 sector 2 (south)'], src='https://sjofartsverket.se/en/services/maritime-traffic-information/soundrep/contact/',
+      area=None, at=None, note='joint Swedish / Danish VTS; area = SOUNDREP in the reporting systems'),
+ # Finland: Fintraffic Masters' Guide
+ dict(id='fi-helsinki', name='Helsinki VTS', country='FI', call='Helsinki VTS', vhf=['Ch 71 sector 1 (Helsinki)', 'Ch 9 sector 2 (Porkkala, Inkoo, Kantvik)'], src='https://mastersguide.fintraffic.fi/en/print/pdf/node/62',
+      area=None, at=None, note='Helsinki Traffic = GOFREP (international waters), see reporting systems'),
+ dict(id='fi-archipelago', name='Archipelago VTS (Turku, Naantali, Aland approaches)', country='FI', call='Archipelago VTS', vhf=['Ch 71'], src='https://mastersguide.fintraffic.fi/en/print/pdf/node/65',
+      area=None, at=None),
  # Spain: ALRS entry sent by the user (17 Dec 2026)
  dict(id='es-gata', name='VTS Cabo de Gata (SASEMAR Almeria)', country='ES', call='Gata Trafico', vhf=['Ch 16', 'Ch 11'], src='ALRS; https://www.salvamentomaritimo.es/conocenos/nuestra-actividad/controlamos-el-trafico-maritimo',
       area=None, at=ll('36 43.00N 002 12.00W'), note='voluntary GATREP for ships using the Cabo de Gata TSS; report 3 NM before entering'),

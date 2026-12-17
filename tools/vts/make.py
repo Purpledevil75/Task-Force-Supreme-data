@@ -62,6 +62,13 @@ V = [
       area=None, at=None),
  dict(id='be-coast', name='VTS Belgian coast and Scheldt approaches', country='BE', call='Traffic Centre Wandelaar / Zeebrugge / Steenbank', vhf=['Ch 65 Wandelaar', 'Ch 69 Zeebrugge', 'Ch 64 Steenbank', 'WETREP Ch 16/67'], src='Netherlands Hydrographic Service, BaZ planning chart; OSM calling-in points',
       area=None, at=None, note='check against the Belgian Maritime Notices before use'),
+ # Norway: Kystverket, Contact the VTS service; areas defined in Kystverket's charts (Kystinfo), not copied here
+ dict(id='no-horten', name='Horten VTS (Oslofjord)', country='NO', call='Horten VTS', vhf=['Ch 19 inner Oslofjord', 'Ch 18 outer Oslofjord'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None, note='Faerder to Oslo'),
+ dict(id='no-brevik', name='Brevik VTS (Grenland)', country='NO', call='Brevik VTS', vhf=['Ch 80'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None),
+ dict(id='no-kvitsoy', name='Kvitsoy VTS (Rogaland)', country='NO', call='Kvitsoy VTS', vhf=['Ch 19 area north', 'Ch 18 area south'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None, note='Bomlafjord to the Jaeren shoal'),
+ dict(id='no-fedje', name='Fedje VTS (Bergen approaches)', country='NO', call='Fedje VTS', vhf=['Ch 80 area north', 'Ch 71 area south'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None, note='Sognesjoen to Marstein'),
+ dict(id='no-kinn', name='Kinn VTS area (Floro - Maloy)', country='NO', call='Kinn VTS', vhf=['Ch 18'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None),
+ dict(id='no-nor', name='NOR VTS (Vardo; routeing outside the coast, tankers and risk ships)', country='NO', call='NOR VTS', vhf=['Ch 16'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None),
  # Spain: ALRS entry sent by the user (17 Dec 2026)
  dict(id='es-gata', name='VTS Cabo de Gata (SASEMAR Almeria)', country='ES', call='Gata Trafico', vhf=['Ch 16', 'Ch 11'], src='ALRS; https://www.salvamentomaritimo.es/conocenos/nuestra-actividad/controlamos-el-trafico-maritimo',
       area=None, at=ll('36 43.00N 002 12.00W'), note='voluntary GATREP for ships using the Cabo de Gata TSS; report 3 NM before entering'),

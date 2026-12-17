@@ -481,6 +481,93 @@
    "checked": "2026-12-17"
   },
   {
+   "id": "no-horten",
+   "name": "Horten VTS (Oslofjord)",
+   "country": "NO",
+   "call": "Horten VTS",
+   "vhf": [
+    "Ch 19 inner Oslofjord",
+    "Ch 18 outer Oslofjord"
+   ],
+   "src": "https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service",
+   "area": null,
+   "at": null,
+   "note": "Faerder to Oslo",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "no-brevik",
+   "name": "Brevik VTS (Grenland)",
+   "country": "NO",
+   "call": "Brevik VTS",
+   "vhf": [
+    "Ch 80"
+   ],
+   "src": "https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service",
+   "area": null,
+   "at": null,
+   "checked": "2026-12-17",
+   "note": ""
+  },
+  {
+   "id": "no-kvitsoy",
+   "name": "Kvitsoy VTS (Rogaland)",
+   "country": "NO",
+   "call": "Kvitsoy VTS",
+   "vhf": [
+    "Ch 19 area north",
+    "Ch 18 area south"
+   ],
+   "src": "https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service",
+   "area": null,
+   "at": null,
+   "note": "Bomlafjord to the Jaeren shoal",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "no-fedje",
+   "name": "Fedje VTS (Bergen approaches)",
+   "country": "NO",
+   "call": "Fedje VTS",
+   "vhf": [
+    "Ch 80 area north",
+    "Ch 71 area south"
+   ],
+   "src": "https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service",
+   "area": null,
+   "at": null,
+   "note": "Sognesjoen to Marstein",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "no-kinn",
+   "name": "Kinn VTS area (Floro - Maloy)",
+   "country": "NO",
+   "call": "Kinn VTS",
+   "vhf": [
+    "Ch 18"
+   ],
+   "src": "https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service",
+   "area": null,
+   "at": null,
+   "checked": "2026-12-17",
+   "note": ""
+  },
+  {
+   "id": "no-nor",
+   "name": "NOR VTS (Vardo; routeing outside the coast, tankers and risk ships)",
+   "country": "NO",
+   "call": "NOR VTS",
+   "vhf": [
+    "Ch 16"
+   ],
+   "src": "https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service",
+   "area": null,
+   "at": null,
+   "checked": "2026-12-17",
+   "note": ""
+  },
+  {
    "id": "es-gata",
    "name": "VTS Cabo de Gata (SASEMAR Almeria)",
    "country": "ES",

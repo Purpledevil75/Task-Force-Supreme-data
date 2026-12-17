@@ -52,6 +52,16 @@ V = [
  dict(id='ca-escoumins', name='MCTS Les Escoumins (St. Lawrence)', country='CA', call='Escoumins Traffic', vhf=['Ch 14 66 00W to Pointe Manicouagan (sector 1)', 'Ch 9 Pointe Manicouagan to Ile Blanche, Saguenay (sector 2)'], src='https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html', area=None, at=None),
  dict(id='ca-quebec', name='MCTS Quebec (St. Lawrence)', country='CA', call='Quebec Traffic', vhf=['Ch 12 Ile Blanche to St-Nicolas (sector 3)', 'Ch 13 St-Nicolas to Tracy (sector 4)', 'Ch 10 Tracy to the port of Montreal (sector 5)'], src='https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html', area=None, at=None),
  dict(id='ca-belleisle', name='VTS Strait of Belle Isle (voluntary, AIS only)', country='CA', call='Belle Isle Traffic', vhf=['Ch 14'], src='https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html', area=None, at=None),
+ # Netherlands / Belgium: Staatscourant 2026-8272 (Rotterdam VHF procedure, 18 May 2026), Rijkswaterstaat, Port of Amsterdam
+ # VTS directive 2.0 (2025), Netherlands Hydrographic Service BaZ planning chart (Belgian coast)
+ dict(id='nl-rotterdam', name='VTS Rotterdam (Hoek van Holland)', country='NL', call='Maas Approach / Pilot Maas / Maas Entrance', vhf=['Ch 1 Maas Approach (from sea, TSS Maas West Outer, Eurogeul, Maas Northwest)', 'Ch 2 Pilot Maas', 'Ch 3 Maas Entrance', 'Ch 11 Harbour Coordination Centre'], src='https://zoek.officielebekendmakingen.nl/stcrt-2026-8272-n1.odt',
+      area=None, at=None, note='report on arrival from sea on Ch 1; English primary in the three sea sectors'),
+ dict(id='nl-ijmuiden', name='VTS IJmuiden / North Sea Canal', country='NL', call='IJmuiden Approach', vhf=['Ch 7 IJmuiden Approaches', 'Ch 22 IJmuiden locks', 'Ch 68 traffic information', 'Ch 4 Westhaven, Ch 5 Stad (Amsterdam)'], src='https://www.portofamsterdam.com/en/shipping/vhf-channels',
+      area=None, at=None),
+ dict(id='nl-denhelder', name='VTS Den Helder / Off Texel', country='NL', call='Den Helder Traffic / Off Texel', vhf=['Ch 62 VTS Den Helder', 'Ch 63 VTS Off Texel'], src='https://www.rijkswaterstaat.nl/over-ons/onze-organisatie/organisatiestructuur/verkeer-en-watermanagement/verkeerscentrale-den-helder',
+      area=None, at=None),
+ dict(id='be-coast', name='VTS Belgian coast and Scheldt approaches', country='BE', call='Traffic Centre Wandelaar / Zeebrugge / Steenbank', vhf=['Ch 65 Wandelaar', 'Ch 69 Zeebrugge', 'Ch 64 Steenbank', 'WETREP Ch 16/67'], src='Netherlands Hydrographic Service, BaZ planning chart; OSM calling-in points',
+      area=None, at=None, note='check against the Belgian Maritime Notices before use'),
  # Spain: ALRS entry sent by the user (17 Dec 2026)
  dict(id='es-gata', name='VTS Cabo de Gata (SASEMAR Almeria)', country='ES', call='Gata Trafico', vhf=['Ch 16', 'Ch 11'], src='ALRS; https://www.salvamentomaritimo.es/conocenos/nuestra-actividad/controlamos-el-trafico-maritimo',
       area=None, at=ll('36 43.00N 002 12.00W'), note='voluntary GATREP for ships using the Cabo de Gata TSS; report 3 NM before entering'),

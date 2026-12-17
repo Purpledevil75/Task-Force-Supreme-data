@@ -1,0 +1,256 @@
+{
+ "version": "2026-12-17",
+ "about": "Vessel Traffic Services: call sign, VHF, area where the source states one. Not for navigation.",
+ "vts": [
+  {
+   "id": "us-berwick",
+   "name": "VTS Berwick Bay",
+   "country": "US",
+   "call": "Berwick Traffic",
+   "vhf": [
+    "Ch 11"
+   ],
+   "src": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12",
+   "area": {
+    "box": [
+     -91.3,
+     29.61667,
+     -91.16667,
+     29.75
+    ]
+   },
+   "at": null,
+   "checked": "2026-12-17",
+   "note": ""
+  },
+  {
+   "id": "us-buzzards",
+   "name": "VTS Buzzards Bay (VMRS)",
+   "country": "US",
+   "call": "Buzzards Bay Control",
+   "vhf": [
+    "Ch 11"
+   ],
+   "src": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12",
+   "area": null,
+   "at": [
+    -71.04167,
+    41.39133
+   ],
+   "note": "Buzzards Bay east and north of the line to Buzzards Bay Entrance Light and Cuttyhunk, incl. Cape Cod Canal",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "us-houston",
+   "name": "VTS Houston-Galveston",
+   "country": "US",
+   "call": "Houston Traffic",
+   "vhf": [
+    "Ch 11 north of Exxon Dock 1",
+    "Ch 12 south of it",
+    "Ch 5A sailing plans"
+   ],
+   "src": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12",
+   "area": {
+    "box": [
+     -95.33333,
+     29.0,
+     -94.33333,
+     29.81667
+    ]
+   },
+   "at": null,
+   "checked": "2026-12-17",
+   "note": ""
+  },
+  {
+   "id": "us-lalb",
+   "name": "VTS Los Angeles-Long Beach (VMRS)",
+   "country": "US",
+   "call": "San Pedro Traffic",
+   "vhf": [
+    "Ch 14"
+   ],
+   "src": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12",
+   "area": {
+    "circle": [
+     [
+      -118.29333,
+      33.705
+     ],
+     25
+    ]
+   },
+   "at": null,
+   "note": "within 25 NM of Point Fermin Light",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "us-louisville",
+   "name": "VTS Louisville",
+   "country": "US",
+   "call": "Louisville Traffic",
+   "vhf": [
+    "Ch 13"
+   ],
+   "src": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12",
+   "area": null,
+   "at": null,
+   "note": "Ohio River, McAlpine Locks (mile 606) - Twelve Mile Island (mile 593), only at McAlpine upper pool 13.0 ft or higher",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "us-lmr",
+   "name": "VTS Lower Mississippi River",
+   "country": "US",
+   "call": "New Orleans Traffic",
+   "vhf": [
+    "Ch 11 below Saxonholm Light (86.0 AHP) to SW Pass + 12 NM round SW Pass Entrance Light",
+    "Ch 12 between 86.0 and 109.0 AHP",
+    "Ch 5A 109.0 to 254.5 AHP"
+   ],
+   "src": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12",
+   "area": {
+    "circle": [
+     [
+      -89.42833,
+      28.905
+     ],
+     12
+    ]
+   },
+   "at": null,
+   "note": "circle = the sea approach only; river sectors by mile",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "us-newyork",
+   "name": "VTS New York",
+   "country": "US",
+   "call": "New York Traffic",
+   "vhf": [
+    "Ch 14 Lower/Upper Bay, Hudson to Holland Tunnel, Kill Van Kull",
+    "Ch 12 Raritan Bay, Arthur Kill, East River above Brooklyn Bridge; at anchor",
+    "Ch 11 sailing plans"
+   ],
+   "src": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12",
+   "area": null,
+   "at": [
+    -74.02667,
+    40.72833
+   ],
+   "note": "point = Holland Tunnel ventilator shaft (in the rule); Lower New York Bay and connected waters to Throgs Neck Bridge",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "us-portarthur",
+   "name": "VTS Port Arthur",
+   "country": "US",
+   "call": "Port Arthur Traffic",
+   "vhf": [
+    "Ch 1A Sabine Pass, Sabine Bank and Outer Bar channels, offshore fairway",
+    "Ch 65A Neches / Sabine rivers",
+    "Ch 73 Calcasieu (monitoring not required)"
+   ],
+   "src": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12",
+   "area": null,
+   "at": null,
+   "note": "Sabine-Neches waterway and approaches",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "us-pws",
+   "name": "VTS Prince William Sound",
+   "country": "US",
+   "call": "Valdez Traffic",
+   "vhf": [
+    "Ch 13"
+   ],
+   "src": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12",
+   "area": {
+    "box": [
+     -147.33333,
+     60.0,
+     -146.5,
+     61.08333
+    ]
+   },
+   "at": null,
+   "note": "plus all navigable waters of Port Valdez",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "us-pugetsound",
+   "name": "VTS Puget Sound (Cooperative VTS)",
+   "country": "US",
+   "call": "Seattle Traffic",
+   "vhf": [
+    "Ch 14 Puget Sound south of Admiralty Inlet",
+    "Ch 5A Strait of Juan de Fuca east of 124 40W, San Juan Islands"
+   ],
+   "src": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12",
+   "area": null,
+   "at": [
+    -123.235,
+    48.298
+   ],
+   "note": "point = a boundary corner in the rule; with Victoria Traffic (Ch 11, Haro Strait, Boundary Pass, Strait of Georgia) and Prince Rupert Traffic (Ch 74, west of 124 40W)",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "us-sf",
+   "name": "VTS San Francisco",
+   "country": "US",
+   "call": "San Francisco Traffic",
+   "vhf": [
+    "Ch 14 Offshore Precautionary Area, Golden Gate, the Bay",
+    "Ch 12 within 38 NM of Mt Tamalpais outside it"
+   ],
+   "src": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12",
+   "area": {
+    "circle": [
+     [
+      -122.57667,
+      37.93
+     ],
+     38
+    ]
+   },
+   "at": null,
+   "checked": "2026-12-17",
+   "note": ""
+  },
+  {
+   "id": "us-stmarys",
+   "name": "VTS St. Marys River",
+   "country": "US",
+   "call": "Soo Traffic",
+   "vhf": [
+    "Ch 12"
+   ],
+   "src": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12",
+   "area": null,
+   "at": null,
+   "note": "De Tour Reef Light (45 57.0N) to Ile Parisienne Light (46 38.7N), not St. Marys Falls Canal",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "es-gata",
+   "name": "VTS Cabo de Gata (SASEMAR Almeria)",
+   "country": "ES",
+   "call": "Gata Trafico",
+   "vhf": [
+    "Ch 16",
+    "Ch 11"
+   ],
+   "src": "ALRS; https://www.salvamentomaritimo.es/conocenos/nuestra-actividad/controlamos-el-trafico-maritimo",
+   "area": null,
+   "at": [
+    -2.2,
+    36.71667
+   ],
+   "note": "voluntary GATREP for ships using the Cabo de Gata TSS; report 3 NM before entering",
+   "checked": "2026-12-17"
+  }
+ ]
+}

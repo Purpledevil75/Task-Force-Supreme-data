@@ -257,6 +257,14 @@
     "gatrep"
    ],
    "note": "Gata Trafico VTS (SASEMAR Almeria)"
+  },
+  {
+   "id": "us-cfr-161-12",
+   "url": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12",
+   "covers": [
+    "vts-us"
+   ],
+   "note": "US VTS call signs, frequencies, monitoring areas (33 CFR 161.12)"
   }
  ]
 }

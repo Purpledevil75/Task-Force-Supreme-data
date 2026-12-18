@@ -60,10 +60,10 @@
    "license": "official public texts (IMO, national notices)"
   },
   "news": {
-   "updated": "2026-12-18T00:47Z",
+   "updated": "2026-12-18T09:51Z",
    "count": 92,
    "path": "news/news.json",
-   "sha256": "ee33eb8cbcde078b59044838da76bc6fc05d1246bbc5a64a0299295d19f0eb0b",
+   "sha256": "3f0b8cfb0e1f5d70b09b9b9120213bf862f3c8595390376086a90cc257005100",
    "license": "headlines and feed descriptions \u00a9 their publishers, linked"
   }
  }

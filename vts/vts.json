@@ -24,6 +24,9 @@
   },
   {
    "id": "us-buzzards",
+   "ports": [
+    "USNBD"
+   ],
    "name": "VTS Buzzards Bay (VMRS)",
    "country": "US",
    "call": "Buzzards Bay Control",
@@ -123,6 +126,10 @@
   },
   {
    "id": "us-newyork",
+   "ports": [
+    "USNYC",
+    "USEWR"
+   ],
    "name": "VTS New York",
    "country": "US",
    "call": "New York Traffic",
@@ -142,6 +149,13 @@
   },
   {
    "id": "us-portarthur",
+   "ports": [
+    "USPOA",
+    "USBPT",
+    "USORG",
+    "USSAB",
+    "USLCH"
+   ],
    "name": "VTS Port Arthur",
    "country": "US",
    "call": "Port Arthur Traffic",
@@ -179,6 +193,10 @@
   },
   {
    "id": "us-pugetsound",
+   "ports": [
+    "USSEA",
+    "USTIW"
+   ],
    "name": "VTS Puget Sound (Cooperative VTS)",
    "country": "US",
    "call": "Seattle Traffic",
@@ -233,6 +251,11 @@
   },
   {
    "id": "ca-victoria",
+   "ports": [
+    "CAVAN",
+    "CAVIC",
+    "CANWE"
+   ],
    "name": "MCTS Victoria (VTS zones)",
    "country": "CA",
    "call": "Victoria Traffic",
@@ -250,6 +273,9 @@
   },
   {
    "id": "ca-princerupert",
+   "ports": [
+    "CAPRR"
+   ],
    "name": "MCTS Prince Rupert (VTS zones)",
    "country": "CA",
    "call": "Prince Rupert Traffic",
@@ -265,6 +291,9 @@
   },
   {
    "id": "ca-placentia",
+   "ports": [
+    "CACBC"
+   ],
    "name": "VTS Placentia Bay",
    "country": "CA",
    "call": "Placentia Traffic",
@@ -279,6 +308,9 @@
   },
   {
    "id": "ca-stjohns",
+   "ports": [
+    "CASJF"
+   ],
    "name": "VTS St. John's",
    "country": "CA",
    "call": "St. John's Traffic",
@@ -293,6 +325,9 @@
   },
   {
    "id": "ca-portauxbasques",
+   "ports": [
+    "CAPBQ"
+   ],
    "name": "VTS Port aux Basques",
    "country": "CA",
    "call": "Port aux Basques Traffic",
@@ -307,6 +342,9 @@
   },
   {
    "id": "ca-halifax",
+   "ports": [
+    "CAHAL"
+   ],
    "name": "VTS Halifax Harbour and Approaches",
    "country": "CA",
    "call": "Halifax Traffic",
@@ -321,6 +359,10 @@
   },
   {
    "id": "ca-canso",
+   "ports": [
+    "CAPTU",
+    "CAPHW"
+   ],
    "name": "VTS Strait of Canso and Eastern Approaches",
    "country": "CA",
    "call": "Canso Traffic",
@@ -335,6 +377,9 @@
   },
   {
    "id": "ca-northumberland",
+   "ports": [
+    "CACHA"
+   ],
    "name": "VTS Northumberland Strait (AIS only)",
    "country": "CA",
    "call": "Northumberland Traffic",
@@ -348,6 +393,9 @@
   },
   {
    "id": "ca-fundy",
+   "ports": [
+    "CASJB"
+   ],
    "name": "VTS Bay of Fundy",
    "country": "CA",
    "call": "Fundy Traffic",
@@ -363,6 +411,10 @@
   },
   {
    "id": "ca-escoumins",
+   "ports": [
+    "CABCO",
+    "CASAG"
+   ],
    "name": "MCTS Les Escoumins (St. Lawrence)",
    "country": "CA",
    "call": "Escoumins Traffic",
@@ -377,6 +429,12 @@
   },
   {
    "id": "ca-quebec",
+   "ports": [
+    "CAQUE",
+    "CATRR",
+    "CASOR",
+    "CAMTR"
+   ],
    "name": "MCTS Quebec (St. Lawrence)",
    "country": "CA",
    "call": "Quebec Traffic",

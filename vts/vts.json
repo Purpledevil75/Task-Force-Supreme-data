@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18",
+ "version": "2026-12-19",
  "about": "Vessel Traffic Services: call sign, VHF, area where the source states one. Not for navigation.",
  "vts": [
   {
@@ -20,8 +20,7 @@
     ]
    },
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "us-buzzards",
@@ -60,8 +59,7 @@
     ]
    },
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "us-lalb",
@@ -217,8 +215,7 @@
     ]
    },
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "us-stmarys",
@@ -264,8 +261,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "ca-placentia",
@@ -279,8 +275,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "ca-stjohns",
@@ -322,8 +317,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "ca-canso",
@@ -350,8 +344,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "ca-fundy",
@@ -366,8 +359,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "ca-escoumins",
@@ -381,8 +373,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "ca-quebec",
@@ -397,8 +388,7 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "ca-belleisle",
@@ -411,11 +401,13 @@
    "src": "https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html",
    "area": null,
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "nl-rotterdam",
+   "ports": [
+    "NLRTM"
+   ],
    "name": "VTS Rotterdam (Hoek van Holland)",
    "country": "NL",
    "call": "Maas Approach / Pilot Maas / Maas Entrance",
@@ -433,6 +425,10 @@
   },
   {
    "id": "nl-ijmuiden",
+   "ports": [
+    "NLIJM",
+    "NLAMS"
+   ],
    "name": "VTS IJmuiden / North Sea Canal",
    "country": "NL",
    "call": "IJmuiden Approach",
@@ -445,11 +441,13 @@
    "src": "https://www.portofamsterdam.com/en/shipping/vhf-channels",
    "area": null,
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "nl-denhelder",
+   "ports": [
+    "NLDHR"
+   ],
    "name": "VTS Den Helder / Off Texel",
    "country": "NL",
    "call": "Den Helder Traffic / Off Texel",
@@ -460,11 +458,14 @@
    "src": "https://www.rijkswaterstaat.nl/over-ons/onze-organisatie/organisatiestructuur/verkeer-en-watermanagement/verkeerscentrale-den-helder",
    "area": null,
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "be-coast",
+   "ports": [
+    "BEZEE",
+    "BEOST"
+   ],
    "name": "VTS Belgian coast and Scheldt approaches",
    "country": "BE",
    "call": "Traffic Centre Wandelaar / Zeebrugge / Steenbank",
@@ -482,6 +483,9 @@
   },
   {
    "id": "no-horten",
+   "ports": [
+    "NOOSL"
+   ],
    "name": "Horten VTS (Oslofjord)",
    "country": "NO",
    "call": "Horten VTS",
@@ -497,6 +501,10 @@
   },
   {
    "id": "no-brevik",
+   "ports": [
+    "NOBVK",
+    "NOPOR"
+   ],
    "name": "Brevik VTS (Grenland)",
    "country": "NO",
    "call": "Brevik VTS",
@@ -506,11 +514,13 @@
    "src": "https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service",
    "area": null,
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "no-kvitsoy",
+   "ports": [
+    "NOSVG"
+   ],
    "name": "Kvitsoy VTS (Rogaland)",
    "country": "NO",
    "call": "Kvitsoy VTS",
@@ -526,6 +536,10 @@
   },
   {
    "id": "no-fedje",
+   "ports": [
+    "NOBGO",
+    "NOMON"
+   ],
    "name": "Fedje VTS (Bergen approaches)",
    "country": "NO",
    "call": "Fedje VTS",
@@ -541,6 +555,10 @@
   },
   {
    "id": "no-kinn",
+   "ports": [
+    "NOFRO",
+    "NOMAY"
+   ],
    "name": "Kinn VTS area (Floro - Maloy)",
    "country": "NO",
    "call": "Kinn VTS",
@@ -550,8 +568,7 @@
    "src": "https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service",
    "area": null,
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "no-nor",
@@ -564,11 +581,13 @@
    "src": "https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service",
    "area": null,
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "se-goteborg",
+   "ports": [
+    "SEGOT"
+   ],
    "name": "VTS Goteborg",
    "country": "SE",
    "call": "VTS Goteborg",
@@ -583,6 +602,7 @@
   },
   {
    "id": "se-sound",
+   "srs": "soundrep",
    "name": "Sound VTS (Oresund, SOUNDREP)",
    "country": "SE",
    "call": "Sound VTS",
@@ -598,6 +618,10 @@
   },
   {
    "id": "fi-helsinki",
+   "ports": [
+    "FIHEL",
+    "FIINK"
+   ],
    "name": "Helsinki VTS",
    "country": "FI",
    "call": "Helsinki VTS",
@@ -613,6 +637,11 @@
   },
   {
    "id": "fi-archipelago",
+   "ports": [
+    "FITKU",
+    "FINLI",
+    "FIMHQ"
+   ],
    "name": "Archipelago VTS (Turku, Naantali, Aland approaches)",
    "country": "FI",
    "call": "Archipelago VTS",
@@ -622,11 +651,11 @@
    "src": "https://mastersguide.fintraffic.fi/en/print/pdf/node/65",
    "area": null,
    "at": null,
-   "checked": "2026-12-18",
-   "note": ""
+   "checked": "2026-12-18"
   },
   {
    "id": "es-gata",
+   "srs": "gatrep",
    "name": "VTS Cabo de Gata (SASEMAR Almeria)",
    "country": "ES",
    "call": "Gata Trafico",

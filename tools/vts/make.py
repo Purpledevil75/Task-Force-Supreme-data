@@ -54,36 +54,36 @@ V = [
  dict(id='ca-belleisle', name='VTS Strait of Belle Isle (voluntary, AIS only)', country='CA', call='Belle Isle Traffic', vhf=['Ch 14'], src='https://www.canada.ca/en/canadian-coast-guard/corporate/publications/radio-aids-marine-navigation/vessel-traffic-services.html', area=None, at=None),
  # Netherlands / Belgium: Staatscourant 2026-8272 (Rotterdam VHF procedure, 18 May 2026), Rijkswaterstaat, Port of Amsterdam
  # VTS directive 2.0 (2025), Netherlands Hydrographic Service BaZ planning chart (Belgian coast)
- dict(id='nl-rotterdam', name='VTS Rotterdam (Hoek van Holland)', country='NL', call='Maas Approach / Pilot Maas / Maas Entrance', vhf=['Ch 1 Maas Approach (from sea, TSS Maas West Outer, Eurogeul, Maas Northwest)', 'Ch 2 Pilot Maas', 'Ch 3 Maas Entrance', 'Ch 11 Harbour Coordination Centre'], src='https://zoek.officielebekendmakingen.nl/stcrt-2026-8272-n1.odt',
+ dict(id='nl-rotterdam', ports=['NLRTM'], name='VTS Rotterdam (Hoek van Holland)', country='NL', call='Maas Approach / Pilot Maas / Maas Entrance', vhf=['Ch 1 Maas Approach (from sea, TSS Maas West Outer, Eurogeul, Maas Northwest)', 'Ch 2 Pilot Maas', 'Ch 3 Maas Entrance', 'Ch 11 Harbour Coordination Centre'], src='https://zoek.officielebekendmakingen.nl/stcrt-2026-8272-n1.odt',
       area=None, at=None, note='report on arrival from sea on Ch 1; English primary in the three sea sectors'),
- dict(id='nl-ijmuiden', name='VTS IJmuiden / North Sea Canal', country='NL', call='IJmuiden Approach', vhf=['Ch 7 IJmuiden Approaches', 'Ch 22 IJmuiden locks', 'Ch 68 traffic information', 'Ch 4 Westhaven, Ch 5 Stad (Amsterdam)'], src='https://www.portofamsterdam.com/en/shipping/vhf-channels',
+ dict(id='nl-ijmuiden', ports=['NLIJM','NLAMS'], name='VTS IJmuiden / North Sea Canal', country='NL', call='IJmuiden Approach', vhf=['Ch 7 IJmuiden Approaches', 'Ch 22 IJmuiden locks', 'Ch 68 traffic information', 'Ch 4 Westhaven, Ch 5 Stad (Amsterdam)'], src='https://www.portofamsterdam.com/en/shipping/vhf-channels',
       area=None, at=None),
- dict(id='nl-denhelder', name='VTS Den Helder / Off Texel', country='NL', call='Den Helder Traffic / Off Texel', vhf=['Ch 62 VTS Den Helder', 'Ch 63 VTS Off Texel'], src='https://www.rijkswaterstaat.nl/over-ons/onze-organisatie/organisatiestructuur/verkeer-en-watermanagement/verkeerscentrale-den-helder',
+ dict(id='nl-denhelder', ports=['NLDHR'], name='VTS Den Helder / Off Texel', country='NL', call='Den Helder Traffic / Off Texel', vhf=['Ch 62 VTS Den Helder', 'Ch 63 VTS Off Texel'], src='https://www.rijkswaterstaat.nl/over-ons/onze-organisatie/organisatiestructuur/verkeer-en-watermanagement/verkeerscentrale-den-helder',
       area=None, at=None),
- dict(id='be-coast', name='VTS Belgian coast and Scheldt approaches', country='BE', call='Traffic Centre Wandelaar / Zeebrugge / Steenbank', vhf=['Ch 65 Wandelaar', 'Ch 69 Zeebrugge', 'Ch 64 Steenbank', 'WETREP Ch 16/67'], src='Netherlands Hydrographic Service, BaZ planning chart; OSM calling-in points',
+ dict(id='be-coast', ports=['BEZEE','BEOST'], name='VTS Belgian coast and Scheldt approaches', country='BE', call='Traffic Centre Wandelaar / Zeebrugge / Steenbank', vhf=['Ch 65 Wandelaar', 'Ch 69 Zeebrugge', 'Ch 64 Steenbank', 'WETREP Ch 16/67'], src='Netherlands Hydrographic Service, BaZ planning chart; OSM calling-in points',
       area=None, at=None, note='check against the Belgian Maritime Notices before use'),
  # Norway: Kystverket, Contact the VTS service; areas defined in Kystverket's charts (Kystinfo), not copied here
- dict(id='no-horten', name='Horten VTS (Oslofjord)', country='NO', call='Horten VTS', vhf=['Ch 19 inner Oslofjord', 'Ch 18 outer Oslofjord'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None, note='Faerder to Oslo'),
- dict(id='no-brevik', name='Brevik VTS (Grenland)', country='NO', call='Brevik VTS', vhf=['Ch 80'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None),
- dict(id='no-kvitsoy', name='Kvitsoy VTS (Rogaland)', country='NO', call='Kvitsoy VTS', vhf=['Ch 19 area north', 'Ch 18 area south'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None, note='Bomlafjord to the Jaeren shoal'),
- dict(id='no-fedje', name='Fedje VTS (Bergen approaches)', country='NO', call='Fedje VTS', vhf=['Ch 80 area north', 'Ch 71 area south'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None, note='Sognesjoen to Marstein'),
- dict(id='no-kinn', name='Kinn VTS area (Floro - Maloy)', country='NO', call='Kinn VTS', vhf=['Ch 18'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None),
+ dict(id='no-horten', ports=['NOOSL'], name='Horten VTS (Oslofjord)', country='NO', call='Horten VTS', vhf=['Ch 19 inner Oslofjord', 'Ch 18 outer Oslofjord'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None, note='Faerder to Oslo'),
+ dict(id='no-brevik', ports=['NOBVK','NOPOR'], name='Brevik VTS (Grenland)', country='NO', call='Brevik VTS', vhf=['Ch 80'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None),
+ dict(id='no-kvitsoy', ports=['NOSVG'], name='Kvitsoy VTS (Rogaland)', country='NO', call='Kvitsoy VTS', vhf=['Ch 19 area north', 'Ch 18 area south'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None, note='Bomlafjord to the Jaeren shoal'),
+ dict(id='no-fedje', ports=['NOBGO','NOMON'], name='Fedje VTS (Bergen approaches)', country='NO', call='Fedje VTS', vhf=['Ch 80 area north', 'Ch 71 area south'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None, note='Sognesjoen to Marstein'),
+ dict(id='no-kinn', ports=['NOFRO','NOMAY'], name='Kinn VTS area (Floro - Maloy)', country='NO', call='Kinn VTS', vhf=['Ch 18'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None),
  dict(id='no-nor', name='NOR VTS (Vardo; routeing outside the coast, tankers and risk ships)', country='NO', call='NOR VTS', vhf=['Ch 16'], src='https://kystverket.no/en/navigation-and-monitoring/vts---vessel-traffic-service/contact-the-vts-service', area=None, at=None),
  # Sweden: Sjofartsverket (Goteborg list of radio signals; Sound VTS contact page)
- dict(id='se-goteborg', name='VTS Goteborg', country='SE', call='VTS Goteborg', vhf=['Ch 13'], src='https://www-n.sjofartsverket.se/globalassets/tjanster/lotsning/lo-goteborg/list-of-radiosignals-got.pdf',
+ dict(id='se-goteborg', ports=['SEGOT'], name='VTS Goteborg', country='SE', call='VTS Goteborg', vhf=['Ch 13'], src='https://www-n.sjofartsverket.se/globalassets/tjanster/lotsning/lo-goteborg/list-of-radiosignals-got.pdf',
       area=None, at=None, note='mandatory, all ships over 300 GT; departure from berth or anchorage only with VTS permission; Gota alv north of the bridge Ch 9'),
- dict(id='se-sound', name='Sound VTS (Oresund, SOUNDREP)', country='SE', call='Sound VTS', vhf=['Ch 73 sector 1 (north)', 'Ch 71 sector 2 (south)'], src='https://sjofartsverket.se/en/services/maritime-traffic-information/soundrep/contact/',
+ dict(id='se-sound', srs='soundrep', name='Sound VTS (Oresund, SOUNDREP)', country='SE', call='Sound VTS', vhf=['Ch 73 sector 1 (north)', 'Ch 71 sector 2 (south)'], src='https://sjofartsverket.se/en/services/maritime-traffic-information/soundrep/contact/',
       area=None, at=None, note='joint Swedish / Danish VTS; area = SOUNDREP in the reporting systems'),
  # Finland: Fintraffic Masters' Guide
- dict(id='fi-helsinki', name='Helsinki VTS', country='FI', call='Helsinki VTS', vhf=['Ch 71 sector 1 (Helsinki)', 'Ch 9 sector 2 (Porkkala, Inkoo, Kantvik)'], src='https://mastersguide.fintraffic.fi/en/print/pdf/node/62',
+ dict(id='fi-helsinki', ports=['FIHEL','FIINK'], name='Helsinki VTS', country='FI', call='Helsinki VTS', vhf=['Ch 71 sector 1 (Helsinki)', 'Ch 9 sector 2 (Porkkala, Inkoo, Kantvik)'], src='https://mastersguide.fintraffic.fi/en/print/pdf/node/62',
       area=None, at=None, note='Helsinki Traffic = GOFREP (international waters), see reporting systems'),
- dict(id='fi-archipelago', name='Archipelago VTS (Turku, Naantali, Aland approaches)', country='FI', call='Archipelago VTS', vhf=['Ch 71'], src='https://mastersguide.fintraffic.fi/en/print/pdf/node/65',
+ dict(id='fi-archipelago', ports=['FITKU','FINLI','FIMHQ'], name='Archipelago VTS (Turku, Naantali, Aland approaches)', country='FI', call='Archipelago VTS', vhf=['Ch 71'], src='https://mastersguide.fintraffic.fi/en/print/pdf/node/65',
       area=None, at=None),
  # Spain: ALRS entry sent by the user (17 Dec 2026)
- dict(id='es-gata', name='VTS Cabo de Gata (SASEMAR Almeria)', country='ES', call='Gata Trafico', vhf=['Ch 16', 'Ch 11'], src='ALRS; https://www.salvamentomaritimo.es/conocenos/nuestra-actividad/controlamos-el-trafico-maritimo',
+ dict(id='es-gata', srs='gatrep', name='VTS Cabo de Gata (SASEMAR Almeria)', country='ES', call='Gata Trafico', vhf=['Ch 16', 'Ch 11'], src='ALRS; https://www.salvamentomaritimo.es/conocenos/nuestra-actividad/controlamos-el-trafico-maritimo',
       area=None, at=ll('36 43.00N 002 12.00W'), note='voluntary GATREP for ships using the Cabo de Gata TSS; report 3 NM before entering'),
 ]
-for v in V: v.setdefault('checked', time.strftime('%Y-%m-%d')); v.setdefault('note', '')
+for v in V: v.setdefault('checked', '2026-12-18')   # date the entries were checked against their sources; v.setdefault('note', '')
 json.dump({'version': time.strftime('%Y-%m-%d'), 'about': 'Vessel Traffic Services: call sign, VHF, area where the source states one. Not for navigation.', 'vts': V},
           open(OUT, 'w'), indent=1, ensure_ascii=False)
 print(len(V), 'VTS')

@@ -265,6 +265,46 @@
     "vts-us"
    ],
    "note": "US VTS call signs, frequencies, monitoring areas (33 CFR 161.12)"
+  },
+  {
+   "id": "se-tsfs-2026-60",
+   "url": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
+   "covers": [
+    "vts-se"
+   ],
+   "note": "Swedish VTS areas, call signs, VHF (TSFS 2026:60)"
+  },
+  {
+   "id": "fi-mastersguide-bothnia",
+   "url": "https://mastersguide.fintraffic.fi/en/print/pdf/node/55",
+   "covers": [
+    "vts-fi"
+   ],
+   "note": "Bothnia VTS"
+  },
+  {
+   "id": "fi-mastersguide-westcoast",
+   "url": "https://mastersguide.fintraffic.fi/en/print/pdf/node/59",
+   "covers": [
+    "vts-fi"
+   ],
+   "note": "West Coast VTS"
+  },
+  {
+   "id": "fi-mastersguide-hanko",
+   "url": "https://mastersguide.fintraffic.fi/en/print/pdf/node/64",
+   "covers": [
+    "vts-fi"
+   ],
+   "note": "Hanko VTS (area corner points)"
+  },
+  {
+   "id": "fi-mastersguide-kotka",
+   "url": "https://mastersguide.fintraffic.fi/en/print/pdf/node/61",
+   "covers": [
+    "vts-fi"
+   ],
+   "note": "Kotka VTS"
   }
  ]
 }

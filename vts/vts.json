@@ -678,7 +678,9 @@
    "id": "fi-helsinki",
    "ports": [
     "FIHEL",
-    "FIINK"
+    "FIINK",
+    "FIKNT",
+    "FISKV"
    ],
    "name": "Helsinki VTS",
    "country": "FI",
@@ -698,7 +700,8 @@
    "ports": [
     "FITKU",
     "FINLI",
-    "FIMHQ"
+    "FIMHQ",
+    "FIUKI"
    ],
    "name": "Archipelago VTS (Turku, Naantali, Aland approaches)",
    "country": "FI",
@@ -707,6 +710,254 @@
     "Ch 71"
    ],
    "src": "https://mastersguide.fintraffic.fi/en/print/pdf/node/65",
+   "area": null,
+   "at": null,
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "se-lulea",
+   "ports": [
+    "SELLA"
+   ],
+   "name": "VTS Lulea",
+   "country": "SE",
+   "call": "VTS Lulea",
+   "vhf": [
+    "Ch 14"
+   ],
+   "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
+   "area": null,
+   "at": [
+    22.515,
+    65.378
+   ],
+   "note": "point = racon Grillklippan (arc centre in the regulation); Lulea approaches",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "se-oregrund",
+   "ports": [
+    "SEFOR"
+   ],
+   "name": "VTS area Oregrund",
+   "country": "SE",
+   "call": "VTS Stockholm",
+   "vhf": [
+    "Ch 73"
+   ],
+   "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
+   "area": null,
+   "at": null,
+   "note": "Oregrundsgrepen; Forsmark is a boundary point in the regulation",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "se-stockholm",
+   "ports": [
+    "SESTO"
+   ],
+   "name": "VTS area Stockholm",
+   "country": "SE",
+   "call": "VTS Stockholm",
+   "vhf": [
+    "Ch 73"
+   ],
+   "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
+   "area": null,
+   "at": null,
+   "note": "Stockholm archipelago fairways to Hammarbyslussen / Strommen",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "se-landsort",
+   "ports": [
+    "SENYN"
+   ],
+   "name": "VTS area Landsort",
+   "country": "SE",
+   "call": "VTS Sodertalje",
+   "vhf": [
+    "Ch 68"
+   ],
+   "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
+   "area": null,
+   "at": null,
+   "note": "Landsort approach and Nynashamn",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "se-malaren",
+   "ports": [
+    "SESOE",
+    "SEVST",
+    "SEKOG"
+   ],
+   "name": "VTS area Malaren (Sodertalje canal and Lake Malaren)",
+   "country": "SE",
+   "call": "VTS Sodertalje",
+   "vhf": [
+    "Ch 68"
+   ],
+   "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
+   "area": null,
+   "at": null,
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "se-braviken",
+   "ports": [
+    "SENRK",
+    "SEOXE"
+   ],
+   "name": "VTS area Braviken (Oxelosund, Norrkoping)",
+   "country": "SE",
+   "call": "VTS Oxelosund",
+   "vhf": [
+    "Ch 9"
+   ],
+   "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
+   "area": null,
+   "at": null,
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "se-marstrand",
+   "ports": [
+    "SEUDD"
+   ],
+   "name": "VTS area Marstrand",
+   "country": "SE",
+   "call": "VTS Marstrand",
+   "vhf": [
+    "Ch 14"
+   ],
+   "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
+   "area": null,
+   "at": null,
+   "note": "Marstrand, Hakefjorden / Askerofjorden to Uddevalla",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "se-lysekil",
+   "ports": [
+    "SELYS",
+    "SEBRO"
+   ],
+   "name": "VTS area Lysekil",
+   "country": "SE",
+   "call": "VTS Lysekil",
+   "vhf": [
+    "Ch 14"
+   ],
+   "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
+   "area": null,
+   "at": null,
+   "note": "Lysekil, Brofjorden approach",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "fi-bothnia",
+   "ports": [
+    "FITOR",
+    "FIKEM",
+    "FIOUL",
+    "FIRAA",
+    "FIKOK",
+    "FIPRS",
+    "FIKJO"
+   ],
+   "name": "Bothnia VTS (Bay of Bothnia, Ritgrund - Tornio)",
+   "country": "FI",
+   "call": "Bothnia VTS",
+   "vhf": [
+    "Ch 67"
+   ],
+   "src": "https://mastersguide.fintraffic.fi/en/print/pdf/node/55",
+   "area": null,
+   "at": null,
+   "note": "coast from Ritgrund lighthouse to Tornio incl. the merchant shipping lanes",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "fi-westcoast",
+   "ports": [
+    "FIKAS",
+    "FIOLK",
+    "FIPOR",
+    "FIRAU",
+    "FIVAA"
+   ],
+   "name": "West Coast VTS (Sea of Bothnia, Hylkkari - Vaasa)",
+   "country": "FI",
+   "call": "West Coast VTS",
+   "vhf": [
+    "Ch 9"
+   ],
+   "src": "https://mastersguide.fintraffic.fi/en/print/pdf/node/59",
+   "area": null,
+   "at": null,
+   "note": "northbound ships report 20 min before Hylkkari to West Coast VTS Ch 9",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "fi-hanko",
+   "ports": [
+    "FIHKO"
+   ],
+   "name": "Hanko VTS (Flackgrund - Jussaro)",
+   "country": "FI",
+   "call": "Hanko VTS",
+   "vhf": [
+    "Ch 67"
+   ],
+   "src": "https://mastersguide.fintraffic.fi/en/print/pdf/node/64",
+   "area": {
+    "poly": [
+     [
+      22.88333,
+      59.91667
+     ],
+     [
+      22.83667,
+      59.87333
+     ],
+     [
+      22.83667,
+      59.675
+     ],
+     [
+      23.37167,
+      59.675
+     ],
+     [
+      23.55,
+      59.7
+     ],
+     [
+      23.55,
+      59.86833
+     ]
+    ]
+   },
+   "at": null,
+   "note": "area = corner points 1-6 of the source, closed along the coast; eastbound ships report 20 min before Flackgrund to Hanko VTS Ch 67",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "fi-kotka",
+   "ports": [
+    "FIKTK",
+    "FIHMN",
+    "FILOV",
+    "FIVKO"
+   ],
+   "name": "Kotka VTS (Emasalo - Santio)",
+   "country": "FI",
+   "call": "Kotka VTS",
+   "vhf": [
+    "Ch 67"
+   ],
+   "src": "https://mastersguide.fintraffic.fi/en/print/pdf/node/61",
    "area": null,
    "at": null,
    "checked": "2026-12-18"

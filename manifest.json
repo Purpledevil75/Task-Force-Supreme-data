@@ -2,10 +2,10 @@
  "schema": 1,
  "datasets": {
   "navwarn": {
-   "updated": "2026-12-21T10:46Z",
-   "count": 839,
+   "updated": "2026-12-21T21:07Z",
+   "count": 845,
    "path": "navwarn/navwarn.json",
-   "sha256": "89973d0f1367460179e4adb49def30f9fea996e1d3f590d93c7e6b521d6379a5",
+   "sha256": "6f02dff2794549d3209b90d364d13190c1f37fa5295963c2c38e37b0fc501974",
    "license": "official public broadcasts"
   },
   "tss": {

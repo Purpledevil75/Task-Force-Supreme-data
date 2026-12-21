@@ -11,6 +11,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 FEEDS = json.load(open(os.path.join(ROOT, 'tools', 'news', 'feeds.json')))['feeds']
 OUT, SUM = os.path.join(ROOT, 'news', 'news.json'), os.path.join(ROOT, 'news', 'sum.json')
 DAYS, PER_FEED, TOTAL, ANN = 14, 40, 300, 280
+TOTAL_SPORT, DAYS_SPORT = 150, 4   # sport: the latest only (feeds with "cat": "sport")
 UA = 'TaskForceSupreme-news/1.0 (+https://github.com/Purpledevil75/Task-Force-Supreme-data)'
 TAGS = [  # topic: keywords (lower case, matched on word starts in title + description)
     ('regulation', ['imo adopt', 'imo council', 'imo sub-committee', 'marpol', 'solas', 'stcw', 'regulation', 'mepc', 'msc ', 'amendment', 'entry into force', 'cii', 'eexi', 'eu ets', 'fueleu', 'ism code', 'imdg', 'ballast water']),
@@ -21,6 +22,14 @@ TAGS = [  # topic: keywords (lower case, matched on word starts in title + descr
     ('weather', ['typhoon', 'hurricane', 'cyclone', 'storm', 'ice ', 'fog', 'heavy weather']),
     ('ports', ['port of', 'terminal', 'congestion', 'canal', 'suez', 'panama canal', 'bosphorus', 'strike']),
     ('market', ['freight rate', 'charter', 'baltic dry', 'bdi', 'newbuild', 'orderbook', 'scrapping', 'demolition', 'tanker market', 'container rates']),
+]
+SPORT_TAGS = [
+    ('football', ['football', 'soccer', 'premier league', 'champions league', 'la liga', 'serie a', 'bundesliga', 'uefa', 'fifa', 'world cup', ' fc ', 'goal']),
+    ('tennis', ['tennis', 'atp', 'wta', 'wimbledon', 'grand slam', 'australian open', 'us open', 'roland']),
+    ('motorsport', ['formula 1', 'formula one', ' f1 ', 'grand prix', 'motogp', 'nascar', 'rally']),
+    ('basketball', ['nba', 'basketball', 'euroleague']),
+    ('fight', ['boxing', 'ufc', 'mma', 'heavyweight', 'fight']),
+    ('other', ['cricket', 'rugby', 'golf', 'cycling', 'nfl', 'nhl', 'mlb', 'athletics', 'olympic', 'biathlon', 'ski']),
 ]
 strip = lambda s: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s or ''))).strip()
 
@@ -40,9 +49,9 @@ def cut(s, n=ANN):
     if len(s) <= n: return s
     s = s[:n].rsplit(' ', 1)[0].rstrip(' ,.;:—-'); return s + '…'
 
-def tags_of(text):
+def tags_of(text, sport=False):
     t = ' ' + text.lower() + ' '
-    return [k for k, words in TAGS if any(w in t for w in words)]
+    return [k for k, words in (SPORT_TAGS if sport else TAGS) if any(w in t for w in words)]
 
 def parse(raw, feed):
     root = ET.fromstring(raw); out = []
@@ -61,13 +70,14 @@ def parse(raw, feed):
         desc = strip(f.get('description') or f.get('summary'))
         if desc.lower().startswith(title.lower()): desc = desc[len(title):].lstrip(' :-—')
         desc = re.sub(r'\s*(The post .*? appeared first on .*|Read more.*|Continue reading.*)$', '', desc)
-        out.append({'t': cut(title, 200), 'u': link, 's': feed['id'], 'd': d.strftime('%Y-%m-%dT%H:%MZ'), 'a': cut(desc), 'g': tags_of(title + ' ' + desc)})
+        sp = feed.get('cat') == 'sport'
+        out.append({'t': cut(title, 200), 'u': link, 's': feed['id'], 'd': d.strftime('%Y-%m-%dT%H:%MZ'), 'a': cut(desc), 'g': tags_of(title + ' ' + desc, sp), **({'c': 'sport'} if sp else {})})
     return out
 
 def gemini(items, cache):
     key, model = os.environ.get('GEMINI_API_KEY', '').strip(), (os.environ.get('GEMINI_MODEL') or 'gemini-2.5-flash').strip()
     if not key: return 0
-    todo = [it for it in items if hashlib.sha1(it['u'].encode()).hexdigest()[:16] not in cache][:120]
+    todo = [it for it in items if it.get('c') != 'sport' and hashlib.sha1(it['u'].encode()).hexdigest()[:16] not in cache][:120]
     done = 0
     for i in range(0, len(todo), 20):
         batch = todo[i:i + 20]
@@ -99,12 +109,13 @@ def main():
         except Exception as e:
             report[f['id']] = 'error: ' + type(e).__name__ + ' ' + str(e)[:120]
         print(f['id'], report[f['id']])
-    seen, keep = set(), []
+    seen, keep, sport = set(), [], []
     for it in sorted(items, key=lambda x: x['d'], reverse=True):
-        k = re.sub(r'[?#].*$', '', it['u']).rstrip('/')
-        if k in seen or it['d'] < since.strftime('%Y-%m-%dT%H:%MZ') or it['d'] > (now + timedelta(hours=6)).strftime('%Y-%m-%dT%H:%MZ'): continue
-        seen.add(k); keep.append(it)
-    keep = keep[:TOTAL]
+        k = re.sub(r'[?#].*$', '', it['u']).rstrip('/'); sp = it.get('c') == 'sport'
+        lo = (now - timedelta(days=DAYS_SPORT) if sp else since).strftime('%Y-%m-%dT%H:%MZ')
+        if k in seen or it['d'] < lo or it['d'] > (now + timedelta(hours=6)).strftime('%Y-%m-%dT%H:%MZ'): continue
+        seen.add(k); (sport if sp else keep).append(it)
+    keep = keep[:TOTAL] + sport[:TOTAL_SPORT]
     cache = json.load(open(SUM)) if os.path.exists(SUM) else {}
     n = gemini(keep, cache)
     live = {hashlib.sha1(it['u'].encode()).hexdigest()[:16] for it in keep}

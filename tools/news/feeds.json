@@ -1,5 +1,5 @@
 {
- "_note": "Public RSS/Atom feeds that publishers offer for syndication. Only title, link, date and the feed's own short description are kept (cut to ~280 characters); full articles are never fetched. Readers open the publisher's page.",
+ "_note": "Public RSS/Atom feeds that publishers offer for syndication. Only title, link, date and the feed's own short description are kept (cut to ~280 characters); full articles are never fetched. Readers open the publisher's page. Sport (cat \"sport\"): headlines and the feed description only, no summaries.",
  "feeds": [
   {
    "id": "gcaptain",
@@ -30,6 +30,30 @@
    "id": "offshore-energy",
    "name": "Offshore Energy",
    "url": "https://www.offshore-energy.biz/feed/"
+  },
+  {
+   "id": "bbc-sport",
+   "name": "BBC Sport",
+   "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+   "cat": "sport"
+  },
+  {
+   "id": "espn",
+   "name": "ESPN",
+   "url": "https://www.espn.com/espn/rss/news",
+   "cat": "sport"
+  },
+  {
+   "id": "guardian-sport",
+   "name": "The Guardian — Sport",
+   "url": "https://www.theguardian.com/uk/sport/rss",
+   "cat": "sport"
+  },
+  {
+   "id": "skysports",
+   "name": "Sky Sports",
+   "url": "https://www.skysports.com/rss/12040",
+   "cat": "sport"
   }
  ],
  "_dropped": "safety4sea (answers with a non-feed page to automated readers), maritime-bulletin (403 to automated readers) — not worked around"

@@ -7,9 +7,9 @@
     "*srs"
    ],
    "note": "IMO ships' routeing page (new measures, circulars)",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "33bf735d4eb77627fd8b22b65b60af7294343d7229a739be27e3b21d9c41e4be",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-06"
   },
@@ -19,9 +19,9 @@
     "*eca"
    ],
    "note": "IMO: Canadian Arctic and Norwegian Sea ECAs",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "bd5f73ec1bc63cf39ccebbb396522a17e9e05d66df598fdc91aeee5dfcad2a60",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-06"
   },
@@ -31,9 +31,9 @@
     "*srs"
    ],
    "note": "Swedish Transport Agency: IMO ship reporting system resolutions",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "ebb872c9546e559f47544ceb540b333e81e4a4593a833e3ccddf7c2dd7980562",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-06"
   },
@@ -43,9 +43,9 @@
     "*srs"
    ],
    "note": "Swedish Transport Agency: list of mandatory and recommended SRS",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "309b663f7eda8765f0d3838cacdc2c8891cd694eeefe954eadbcbae6aa472f17",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-06"
   },
@@ -55,9 +55,9 @@
     "*atba"
    ],
    "note": "Swedish Transport Agency: IMO SN.1 circulars (areas to be avoided)",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "34e683e4ac8f8b846fe9a2f142717d54adaeef5ce3d113a8f54bdaa04303870b",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-06"
   },
@@ -69,9 +69,9 @@
     "olympic-coast"
    ],
    "note": "SN.1/Circ.220",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "f6889aa4c4de8ddfe4c90d917ecba8ab5b4b9dba736315e04ae853b2c598015e",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-06"
   },
@@ -81,9 +81,9 @@
     "caldovrep"
    ],
    "note": "MGN 364 Amendment 1 (Dover Strait)",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "627b05e7cc99d929faf851cb54fd402dc8e2c3ee608d03d4def998ac73198544",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-06"
   },
@@ -93,9 +93,9 @@
     "caldovrep"
    ],
    "note": "Channel Navigation Information Service",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "1ccb464c684f002cdca19666d5c44a5d81040adbfa2688b6176b1976b2cdf069",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-06"
   },
@@ -105,12 +105,12 @@
     "straitrep"
    ],
    "note": "MPA Singapore: STRAITREP sectors and channels",
-   "tried": "2026-12-16",
-   "sha256": "3efb2e7a9a862c92ab54ac6f52402aba4487c84a0a930d67c7fab8e3ffb7c8f3",
-   "ok": "2026-12-16",
+   "tried": "2026-12-22",
+   "sha256": "8b2ad11b67c829a74e7c59e7c82bc53d158322cbd595f14e394150ff2fe65b50",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-06",
-   "changed": "2026-12-15"
+   "changed": "2026-12-22"
   },
   "mpa-ops": {
    "url": "https://www.mpa.gov.sg/port-marine-ops/operations",
@@ -118,12 +118,12 @@
     "straitrep"
    ],
    "note": "MPA Singapore: VTIS / STRAITREP",
-   "tried": "2026-12-16",
-   "sha256": "f595229a6bb57d2534b0c54007165f6a88093daefda41f42d7beee871d4e3877",
-   "ok": "2026-12-16",
+   "tried": "2026-12-22",
+   "sha256": "196ad060e463510d8c27697bcc7e24ad75418e94ae593e7c07b0e8ba62f1e485",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-06",
-   "changed": "2026-12-15"
+   "changed": "2026-12-22"
   },
   "shetland-vts": {
    "url": "https://www.shetland.gov.uk/sullom-voe/vessel-traffic-services/3",
@@ -132,7 +132,7 @@
     "shetland-west"
    ],
    "note": "Shetland Islands Council: area to be avoided around Shetland",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "status": "unreachable: HTTP Error 500: Internal Server Error"
   },
   "epa-na-eca": {
@@ -143,9 +143,9 @@
     "na-hawaii"
    ],
    "note": "US EPA: North American ECA designation and coordinates",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "12b2fdaaee3c29d4c71ab761851a5c9de0e39b24b511cde1ff665de957d43e9f",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-08"
   },
@@ -155,9 +155,9 @@
     "*eca"
    ],
    "note": "IMO: ECAs designated under MARPOL Annex VI",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "19ffc2db6214a0d0c4018952583998c8bb7890213b2d785162d7f254e64294a5",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-08"
   },
@@ -167,12 +167,12 @@
     "*risk"
    ],
    "note": "LMA: Joint War Committee, current Listed Areas",
-   "tried": "2026-12-16",
-   "sha256": "c6656ab8e3254f0f351b707db0721e967792450f3daf55210903d74ee90d2eef",
-   "ok": "2026-12-16",
+   "tried": "2026-12-22",
+   "sha256": "00a05d3029eaa07e56d85620ab20a438e696c2fd3a689a69cdbbbee767572e1a",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-08",
-   "changed": "2026-12-16"
+   "changed": "2026-12-22"
   },
   "ttclub-listed": {
    "url": "https://www.ttclub.com/listed-area/",
@@ -180,9 +180,9 @@
     "*risk"
    ],
    "note": "TT Club: Listed Areas as amended per the latest JWLA circular",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "145593719a05eb60e32a355b1c93d592600df782d571861dce634477c10c2f04",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-08",
    "changed": "2026-12-15"
@@ -194,9 +194,9 @@
     "tubre-canakkale"
    ],
    "note": "Directorate General of Coastal Safety: Turkish Straits VTS",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "a9a796825c38b1eea3c1fc383e24bfe172cd4a8da28454a4983d9be150d4d500",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-08"
   },
@@ -207,7 +207,7 @@
     "dwr-kattegat-s"
    ],
    "note": "DMA: deep-water routes Kattegat North / South (Route T)",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "status": "unreachable: HTTP Error 404: Not Found"
   },
   "dma-danish-waters": {
@@ -223,9 +223,9 @@
     "draft-sound"
    ],
    "note": "Navigation through Danish Waters (Route T, DW routes, Drogden); a new version replaces the file name - a dead link is a change too",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "6b1d9e72c57e086b61cced2b4290a14b068a85838d89f5086bfbac6450ee3757",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-15"
   },
@@ -237,9 +237,9 @@
     "dwr-langeland"
    ],
    "note": "MSC.332(90): BELTREP, DW-T3 / DW-T4 / route H",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "e2f24644816b46e59c2d90bfde3498032c82e25f75b9009d3819d95e97e04f45",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-15"
   },
@@ -249,9 +249,9 @@
     "gibrep"
    ],
    "note": "MSC.300(87): GIBREP, Tarifa / Tangier by direction",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "5b010206164be8eb6bb31d39e8b90973476f68be5a35eb9c94b410cc78ec75ef",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-15"
   },
@@ -261,7 +261,7 @@
     "bonifrep"
    ],
    "note": "MSC.73(69) annex 2 (BONIFREP) as kept by the Netherlands regulatory framework (shows amendments)",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "status": "unreachable: HTTP Error 404: Not Found"
   },
   "imo-mancherep": {
@@ -270,9 +270,9 @@
     "mancherep"
    ],
    "note": "MSC.110(73): MANCHEREP, Jobourg Traffic channels",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "02faba4df86b6eded7d409716b2050ac785db3846862cc3934892e83f78ba483",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-15"
   },
@@ -283,9 +283,9 @@
     "dwr-aland-s"
    ],
    "note": "SN.1/Circ.272: Aland Sea deep-water routes (Add.3 2025 changes the datum note)",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "8cf33127edb848f045de27579cb84edbbd90875f4e023ae5c138a1c590b2d4ee",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-15"
   },
@@ -296,9 +296,9 @@
     "draft-sound"
    ],
    "note": "Sound VTS mariners reference card: Drogden / Flintrannan controlled depths",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "ce97b4b1f93304b14d3f9b4ee3b29dfd451f53f7871c515ac269c48473461681",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-15"
   },
@@ -308,12 +308,129 @@
     "draft-sound"
    ],
    "note": "Flintrannan maximum draught (pilots)",
-   "tried": "2026-12-16",
+   "tried": "2026-12-22",
    "sha256": "88f5c64a0e1055cc0ddb0ed8b4b49b596ee3b10f140aa0e2f8e9d933684ee819",
-   "ok": "2026-12-16",
+   "ok": "2026-12-22",
    "status": "ok",
    "since": "2026-12-15"
+  },
+  "nl-off-friesland": {
+   "url": "https://puc.overheid.nl/doc/PUC_1455_14/1",
+   "covers": [
+    "dwr-friesland-nh",
+    "dwr-friesland-br",
+    "dwr-friesland-bg"
+   ],
+   "note": "Off Friesland deep-water routes (A.711(17), MSC 94 amendments)",
+   "tried": "2026-12-22",
+   "status": "unreachable: HTTP Error 404: Not Found"
+  },
+  "imo-a711": {
+   "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.711(17).pdf",
+   "covers": [
+    "dwr-friesland-nh",
+    "dwr-friesland-br",
+    "dwr-friesland-bg"
+   ],
+   "note": "IMO A.711(17) routeing system Off Friesland",
+   "tried": "2026-12-22",
+   "sha256": "aec74fd821ff434b728c06320b4bc92d652f54b85d46610cca3a920c7fa4764e",
+   "ok": "2026-12-22",
+   "status": "ok",
+   "since": "2026-12-22"
+  },
+  "imo-sn1-336": {
+   "url": "https://assets.marinha.mil.br/dpc/sites/www.marinha.mil.br.dpc/files/SN.1-Circ.336.pdf",
+   "covers": [
+    "dwr-kattegat-n",
+    "dwr-kattegat-s",
+    "route-t"
+   ],
+   "note": "Kattegat DW routes and Route T",
+   "tried": "2026-12-22",
+   "status": "unreachable: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "sasemar-gata": {
+   "url": "https://www.salvamentomaritimo.es/conocenos/nuestra-actividad/controlamos-el-trafico-maritimo",
+   "covers": [
+    "gatrep"
+   ],
+   "note": "Gata Trafico VTS (SASEMAR Almeria)",
+   "tried": "2026-12-22",
+   "status": "unreachable: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "us-cfr-161-12": {
+   "url": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12",
+   "covers": [
+    "vts-us"
+   ],
+   "note": "US VTS call signs, frequencies, monitoring areas (33 CFR 161.12)",
+   "tried": "2026-12-22",
+   "sha256": "fc128f65ca713c60b0362b2c1b2deb9e6e84343ad4b67088eb779e92b53381fc",
+   "ok": "2026-12-22",
+   "status": "ok",
+   "since": "2026-12-22"
+  },
+  "se-tsfs-2026-60": {
+   "url": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
+   "covers": [
+    "vts-se"
+   ],
+   "note": "Swedish VTS areas, call signs, VHF (TSFS 2026:60)",
+   "tried": "2026-12-22",
+   "sha256": "1a91ce955d94ffaa95eee2b9327e3f8da3690ae2551aa121ea7a07eeb5af6263",
+   "ok": "2026-12-22",
+   "status": "ok",
+   "since": "2026-12-22"
+  },
+  "fi-mastersguide-bothnia": {
+   "url": "https://mastersguide.fintraffic.fi/en/print/pdf/node/55",
+   "covers": [
+    "vts-fi"
+   ],
+   "note": "Bothnia VTS",
+   "tried": "2026-12-22",
+   "sha256": "039c9c7f6555e995b0e143f98dcfa0e0e718d1fc660c3bc33330a54940f4b057",
+   "ok": "2026-12-22",
+   "status": "ok",
+   "since": "2026-12-22"
+  },
+  "fi-mastersguide-westcoast": {
+   "url": "https://mastersguide.fintraffic.fi/en/print/pdf/node/59",
+   "covers": [
+    "vts-fi"
+   ],
+   "note": "West Coast VTS",
+   "tried": "2026-12-22",
+   "sha256": "1a9d7c9a14e7577e61b83a48588c169c55db965c9f5effb7f45c3cbbe98fdc14",
+   "ok": "2026-12-22",
+   "status": "ok",
+   "since": "2026-12-22"
+  },
+  "fi-mastersguide-hanko": {
+   "url": "https://mastersguide.fintraffic.fi/en/print/pdf/node/64",
+   "covers": [
+    "vts-fi"
+   ],
+   "note": "Hanko VTS (area corner points)",
+   "tried": "2026-12-22",
+   "sha256": "271c5d1fc7cbbe7e36e414e1371c77ea2a0b6a59f085f5fde3d21430159903d0",
+   "ok": "2026-12-22",
+   "status": "ok",
+   "since": "2026-12-22"
+  },
+  "fi-mastersguide-kotka": {
+   "url": "https://mastersguide.fintraffic.fi/en/print/pdf/node/61",
+   "covers": [
+    "vts-fi"
+   ],
+   "note": "Kotka VTS",
+   "tried": "2026-12-22",
+   "sha256": "51170f07d8b477903d8a3c25e018d80d4c4c07b78b7ebef1f1b3da895961ff1e",
+   "ok": "2026-12-22",
+   "status": "ok",
+   "since": "2026-12-22"
   }
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-22"
 }

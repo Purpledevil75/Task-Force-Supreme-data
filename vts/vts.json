@@ -980,6 +980,217 @@
    ],
    "note": "voluntary GATREP for ships using the Cabo de Gata TSS; report 3 NM before entering",
    "checked": "2026-12-18"
+  },
+  {
+   "id": "tr-istanbul",
+   "name": "Istanbul VTS (Turkish Straits VTS)",
+   "country": "TR",
+   "call": "Istanbul Traffic / Sector …",
+   "vhf": [
+    "Ch 11",
+    "Ch 12",
+    "Ch 13",
+    "Ch 14"
+   ],
+   "ports": [
+    "TRIST",
+    "TRHAY",
+    "TRAMR",
+    "TRZEY",
+    "TRPEN",
+    "TRTUZ"
+   ],
+   "src": "https://kiyiemniyeti.gov.tr/Data/1/Files/Document/Documents/9S/6R/yY/wu/TSVTS_User_Guide_21.05.20.pdf",
+   "area": null,
+   "at": [
+    29.06,
+    41.12
+   ],
+   "checked": "2026-12-23",
+   "note": "Секторы и каналы — TSVTS User's Guide (KEGM, 2020), раздел 4. Сначала SP 2 на канал сектора входа.",
+   "sectors": [
+    {
+     "n": "Türkeli",
+     "call": "Sector Türkeli",
+     "vhf": "Ch 11"
+    },
+    {
+     "n": "Kandilli",
+     "call": "Sector Kandilli",
+     "vhf": "Ch 12"
+    },
+    {
+     "n": "Kadıköy",
+     "call": "Sector Kadıköy",
+     "vhf": "Ch 13"
+    },
+    {
+     "n": "Marmara",
+     "call": "Sector Marmara",
+     "vhf": "Ch 14"
+    }
+   ],
+   "lines": [
+    {
+     "l": "Türkeli",
+     "r": "Kandilli",
+     "g": [
+      [
+       29.07883,
+       41.18283
+      ],
+      [
+       29.0865,
+       41.1785
+      ]
+     ],
+     "d": "Южная граница Türkeli: мыс Anadolu Kavağı – маяк Dikilitaş"
+    },
+    {
+     "l": "Kandilli",
+     "r": "Kadıköy",
+     "g": [
+      [
+       29.02858,
+       41.05102
+      ],
+      [
+       29.0401,
+       41.03998
+      ]
+     ],
+     "d": "Южная граница Kandilli: мост 15 Июля (положение моста: Structurae, концы)"
+    },
+    {
+     "l": "Kadıköy",
+     "r": "Marmara",
+     "g": [
+      [
+       28.72333,
+       40.97
+      ],
+      [
+       28.72333,
+       40.91833
+      ],
+      [
+       28.86667,
+       40.83833
+      ],
+      [
+       29.15,
+       40.80833
+      ],
+      [
+       29.23,
+       40.875
+      ]
+     ],
+     "d": "Южная граница Kadıköy (A–E)"
+    },
+    {
+     "l": "Marmara",
+     "r": null,
+     "g": [
+      [
+       29.15,
+       40.665
+      ],
+      [
+       29.15,
+       40.80833
+      ]
+     ],
+     "d": "Восточная граница Marmara"
+    },
+    {
+     "l": "Marmara",
+     "r": null,
+     "g": [
+      [
+       28.16667,
+       40.86
+      ],
+      [
+       28.16667,
+       40.68333
+      ]
+     ],
+     "d": "Западная граница Marmara"
+    }
+   ]
+  },
+  {
+   "id": "tr-canakkale",
+   "name": "Çanakkale VTS (Turkish Straits VTS)",
+   "country": "TR",
+   "call": "Çanakkale Traffic / Sector …",
+   "vhf": [
+    "Ch 11",
+    "Ch 12",
+    "Ch 13"
+   ],
+   "ports": [
+    "TRCKZ",
+    "TRGEL"
+   ],
+   "src": "https://kiyiemniyeti.gov.tr/Data/1/Files/Document/Documents/9S/6R/yY/wu/TSVTS_User_Guide_21.05.20.pdf",
+   "area": null,
+   "at": [
+    26.4,
+    40.15
+   ],
+   "checked": "2026-12-23",
+   "note": "Секторы и каналы — TSVTS User's Guide (KEGM, 2020), раздел 4. Сначала SP 2 на канал сектора входа.",
+   "sectors": [
+    {
+     "n": "Gelibolu",
+     "call": "Sector Gelibolu",
+     "vhf": "Ch 11"
+    },
+    {
+     "n": "Nara",
+     "call": "Sector Nara",
+     "vhf": "Ch 12"
+    },
+    {
+     "n": "Kumkale",
+     "call": "Sector Kumkale",
+     "vhf": "Ch 13"
+    }
+   ],
+   "lines": [
+    {
+     "l": "Gelibolu",
+     "r": "Nara",
+     "g": [
+      [
+       26.6275,
+       40.35933
+      ],
+      [
+       26.6625,
+       40.33583
+      ]
+     ],
+     "d": "Южная граница Gelibolu"
+    },
+    {
+     "l": "Nara",
+     "r": "Kumkale",
+     "g": [
+      [
+       26.33667,
+       40.11333
+      ],
+      [
+       26.3625,
+       40.095
+      ]
+     ],
+     "d": "Южная граница Nara"
+    }
+   ]
   }
  ]
 }

@@ -4332,6 +4332,298 @@
 ],
 "n": "Lane (width as published)",
 "src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Gulf of Nakhodka"
+},
+{
+"id": "m-imo-off-cabo-san-antonio-z1",
+"k": "z",
+"g": [
+[
+-85.10206,
+21.73167
+],
+[
+-85.10202,
+22.01667
+],
+[
+-85.13798,
+22.01667
+],
+[
+-85.13794,
+21.73167
+],
+[
+-85.10206,
+21.73167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Cabo San Antonio",
+"n": "Off Cabo San Antonio"
+},
+{
+"id": "m-imo-off-cabo-san-antonio-n2",
+"k": "n",
+"g": [
+[
+-85.16483,
+22.06667
+],
+[
+-85.16481,
+21.72167
+]
+],
+"n": "Lane (southbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Cabo San Antonio"
+},
+{
+"id": "m-imo-off-cabo-san-antonio-b3",
+"k": "b",
+"g": [
+[
+-85.19167,
+21.71167
+],
+[
+-85.19167,
+22.11667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Cabo San Antonio",
+"n": "Off Cabo San Antonio"
+},
+{
+"id": "m-imo-off-cabo-san-antonio-n4",
+"k": "n",
+"g": [
+[
+-85.07603,
+21.75
+],
+[
+-85.07601,
+22.01667
+]
+],
+"n": "Lane (northbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Cabo San Antonio"
+},
+{
+"id": "m-imo-off-cabo-san-antonio-b5",
+"k": "b",
+"g": [
+[
+-85.05,
+21.75
+],
+[
+-85.05,
+22.01667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Cabo San Antonio",
+"n": "Off Cabo San Antonio"
+},
+{
+"id": "m-imo-off-la-tabla-z1",
+"k": "z",
+"g": [
+[
+-84.70844,
+22.4705
+],
+[
+-84.83843,
+22.33383
+],
+[
+-84.82491,
+22.32283
+],
+[
+-84.6949,
+22.4595
+],
+[
+-84.70844,
+22.4705
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off La Tabla",
+"n": "Off La Tabla"
+},
+{
+"id": "m-imo-off-la-tabla-n2",
+"k": "n",
+"g": [
+[
+-84.72255,
+22.48359
+],
+[
+-84.85139,
+22.3456
+]
+],
+"n": "Lane (south-westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off La Tabla"
+},
+{
+"id": "m-imo-off-la-tabla-b3",
+"k": "b",
+"g": [
+[
+-84.865,
+22.35667
+],
+[
+-84.73667,
+22.49667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off La Tabla",
+"n": "Off La Tabla"
+},
+{
+"id": "m-imo-off-la-tabla-n4",
+"k": "n",
+"g": [
+[
+-84.81075,
+22.31146
+],
+[
+-84.68245,
+22.44975
+]
+],
+"n": "Lane (north-eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off La Tabla"
+},
+{
+"id": "m-imo-off-la-tabla-b5",
+"k": "b",
+"g": [
+[
+-84.79667,
+22.3
+],
+[
+-84.67,
+22.44
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off La Tabla",
+"n": "Off La Tabla"
+},
+{
+"id": "m-imo-off-punta-maternillos-z1",
+"k": "z",
+"g": [
+[
+-77.11939,
+21.84718
+],
+[
+-77.05122,
+21.78949
+],
+[
+-76.90362,
+21.72904
+],
+[
+-76.89638,
+21.7443
+],
+[
+-77.04212,
+21.80385
+],
+[
+-77.10727,
+21.85948
+],
+[
+-77.11939,
+21.84718
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Punta Maternillos",
+"n": "Off Punta Maternillos"
+},
+{
+"id": "m-imo-off-punta-maternillos-n2",
+"k": "n",
+"g": [
+[
+-76.89048,
+21.75991
+],
+[
+-77.02699,
+21.81526
+],
+[
+-77.09439,
+21.87217
+]
+],
+"n": "Lane (north-westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Punta Maternillos"
+},
+{
+"id": "m-imo-off-punta-maternillos-b3",
+"k": "b",
+"g": [
+[
+-77.08167,
+21.885
+],
+[
+-77.02,
+21.83
+],
+[
+-76.88333,
+21.775
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Punta Maternillos",
+"n": "Off Punta Maternillos"
+},
+{
+"id": "m-imo-off-punta-maternillos-n4",
+"k": "n",
+"g": [
+[
+-77.13303,
+21.83609
+],
+[
+-77.06061,
+21.77558
+]
+],
+"n": "Lane (south-eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Punta Maternillos"
+},
+{
+"id": "m-imo-off-punta-maternillos-b5",
+"k": "b",
+"g": [
+[
+-77.14667,
+21.825
+],
+[
+-77.07,
+21.76167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Punta Maternillos",
+"n": "Off Punta Maternillos"
 }
 ]
 }

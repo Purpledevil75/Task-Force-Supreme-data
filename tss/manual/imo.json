@@ -6288,6 +6288,374 @@
 ],
 "src": "IMO Ships' Routeing, 2025 edition, part B: In the Lombok Strait",
 "n": "In the Lombok Strait"
+},
+{
+"id": "m-imo-landfall-and-approaches-to-puerto-ilo-z1",
+"k": "z",
+"g": [
+[
+-71.40167,
+-17.63667
+],
+[
+-71.45,
+-17.63667
+],
+[
+-71.45,
+-17.65333
+],
+[
+-71.40167,
+-17.65333
+],
+[
+-71.40167,
+-17.63667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Landfall and approaches to Puerto Ilo",
+"n": "Landfall and approaches to Puerto Ilo"
+},
+{
+"id": "m-imo-landfall-and-approaches-to-puerto-ilo-n2",
+"k": "n",
+"g": [
+[
+-71.40167,
+-17.63
+],
+[
+-71.45,
+-17.62
+]
+],
+"n": "Lane (westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Landfall and approaches to Puerto Ilo"
+},
+{
+"id": "m-imo-landfall-and-approaches-to-puerto-ilo-b3",
+"k": "b",
+"g": [
+[
+-71.40167,
+-17.62333
+],
+[
+-71.45,
+-17.60333
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Landfall and approaches to Puerto Ilo",
+"n": "Landfall and approaches to Puerto Ilo"
+},
+{
+"id": "m-imo-landfall-and-approaches-to-puerto-ilo-n4",
+"k": "n",
+"g": [
+[
+-71.45,
+-17.67125
+],
+[
+-71.40167,
+-17.66
+]
+],
+"n": "Lane (eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Landfall and approaches to Puerto Ilo"
+},
+{
+"id": "m-imo-landfall-and-approaches-to-puerto-ilo-b5",
+"k": "b",
+"g": [
+[
+-71.45,
+-17.68917
+],
+[
+-71.40167,
+-17.66667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Landfall and approaches to Puerto Ilo",
+"n": "Landfall and approaches to Puerto Ilo"
+},
+{
+"id": "m-imo-in-the-approaches-to-quintero-bay-z1",
+"k": "z",
+"g": [
+[
+-71.53333,
+-32.73633
+],
+[
+-71.60717,
+-32.73633
+],
+[
+-71.60717,
+-32.74467
+],
+[
+-71.53333,
+-32.74467
+],
+[
+-71.53333,
+-32.73633
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Quintero Bay",
+"n": "In the approaches to Quintero Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-quintero-bay-n2",
+"k": "n",
+"g": [
+[
+-71.53333,
+-32.73008
+],
+[
+-71.60717,
+-32.72592
+]
+],
+"n": "Lane (westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Quintero Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-quintero-bay-b3",
+"k": "b",
+"g": [
+[
+-71.53333,
+-32.72383
+],
+[
+-71.60717,
+-32.7155
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Quintero Bay",
+"n": "In the approaches to Quintero Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-quintero-bay-n4",
+"k": "n",
+"g": [
+[
+-71.60717,
+-32.75509
+],
+[
+-71.53333,
+-32.75092
+]
+],
+"n": "Lane (eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Quintero Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-quintero-bay-b5",
+"k": "b",
+"g": [
+[
+-71.53333,
+-32.75717
+],
+[
+-71.60717,
+-32.7655
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Quintero Bay",
+"n": "In the approaches to Quintero Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-valparaiso-z1",
+"k": "z",
+"g": [
+[
+-71.62602,
+-32.96121
+],
+[
+-71.61353,
+-33.00971
+],
+[
+-71.60381,
+-33.00795
+],
+[
+-71.61632,
+-32.95945
+],
+[
+-71.62602,
+-32.96121
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Valparaiso",
+"n": "In the approaches to Valparaiso"
+},
+{
+"id": "m-imo-in-the-approaches-to-valparaiso-n2",
+"k": "n",
+"g": [
+[
+-71.63551,
+-32.96286
+],
+[
+-71.61827,
+-33.01069
+]
+],
+"n": "Lane (southbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Valparaiso"
+},
+{
+"id": "m-imo-in-the-approaches-to-valparaiso-b3",
+"k": "b",
+"g": [
+[
+-71.645,
+-32.9645
+],
+[
+-71.623,
+-33.01167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Valparaiso",
+"n": "In the approaches to Valparaiso"
+},
+{
+"id": "m-imo-in-the-approaches-to-valparaiso-n4",
+"k": "n",
+"g": [
+[
+-71.59904,
+-33.00671
+],
+[
+-71.60666,
+-32.95748
+]
+],
+"n": "Lane (northbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Valparaiso"
+},
+{
+"id": "m-imo-in-the-approaches-to-valparaiso-b5",
+"k": "b",
+"g": [
+[
+-71.597,
+-32.9555
+],
+[
+-71.59417,
+-33.00583
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Valparaiso",
+"n": "In the approaches to Valparaiso"
+},
+{
+"id": "m-imo-near-the-deep-water-route-leading-to-jazan-z1",
+"k": "z",
+"g": [
+[
+41.286,
+16.94133
+],
+[
+41.295,
+16.9355
+],
+[
+41.34967,
+17.03117
+],
+[
+41.3415,
+17.03667
+],
+[
+41.286,
+16.94133
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Near the deep-water route leading to Jazan Economic City port",
+"n": "Near the deep-water route leading to Jazan Economic City port"
+},
+{
+"id": "m-imo-near-the-deep-water-route-leading-to-jazan-n2",
+"k": "n",
+"g": [
+[
+41.301,
+16.93209
+],
+[
+41.35504,
+17.02818
+]
+],
+"n": "Lane (north-eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Near the deep-water route leading to Jazan Economic City port"
+},
+{
+"id": "m-imo-near-the-deep-water-route-leading-to-jazan-b3",
+"k": "b",
+"g": [
+[
+41.307,
+16.92867
+],
+[
+41.3605,
+17.02533
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Near the deep-water route leading to Jazan Economic City port",
+"n": "Near the deep-water route leading to Jazan Economic City port"
+},
+{
+"id": "m-imo-near-the-deep-water-route-leading-to-jazan-n4",
+"k": "n",
+"g": [
+[
+41.33646,
+17.03878
+],
+[
+41.28125,
+16.9435
+]
+],
+"n": "Lane (south-westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Near the deep-water route leading to Jazan Economic City port"
+},
+{
+"id": "m-imo-near-the-deep-water-route-leading-to-jazan-b5",
+"k": "b",
+"g": [
+[
+41.33167,
+17.04133
+],
+[
+41.2765,
+16.94567
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Near the deep-water route leading to Jazan Economic City port",
+"n": "Near the deep-water route leading to Jazan Economic City port"
 }
 ]
 }

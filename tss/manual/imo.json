@@ -4624,6 +4624,266 @@
 ],
 "src": "IMO Ships' Routeing, 2025 edition, part B: Off Punta Maternillos",
 "n": "Off Punta Maternillos"
+},
+{
+"id": "m-imo-landfall-and-approaches-to-paita-bay-z1",
+"k": "z",
+"g": [
+[
+-81.14917,
+-5.03433
+],
+[
+-81.219,
+-5.03
+],
+[
+-81.219,
+-5.04617
+],
+[
+-81.14917,
+-5.042
+],
+[
+-81.14917,
+-5.03433
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Landfall and approaches to Paita Bay",
+"n": "Landfall and approaches to Paita Bay"
+},
+{
+"id": "m-imo-landfall-and-approaches-to-paita-bay-n2",
+"k": "n",
+"g": [
+[
+-81.14976,
+-5.02488
+],
+[
+-81.219,
+-5.01192
+]
+],
+"n": "Lane (westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Landfall and approaches to Paita Bay"
+},
+{
+"id": "m-imo-landfall-and-approaches-to-paita-bay-b3",
+"k": "b",
+"g": [
+[
+-81.14917,
+-5.0155
+],
+[
+-81.219,
+-4.99383
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Landfall and approaches to Paita Bay",
+"n": "Landfall and approaches to Paita Bay"
+},
+{
+"id": "m-imo-landfall-and-approaches-to-paita-bay-n4",
+"k": "n",
+"g": [
+[
+-81.219,
+-5.06442
+],
+[
+-81.14973,
+-5.05145
+]
+],
+"n": "Lane (eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Landfall and approaches to Paita Bay"
+},
+{
+"id": "m-imo-landfall-and-approaches-to-paita-bay-b5",
+"k": "b",
+"g": [
+[
+-81.219,
+-5.08267
+],
+[
+-81.14917,
+-5.06083
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Landfall and approaches to Paita Bay",
+"n": "Landfall and approaches to Paita Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-arica-z1",
+"k": "z",
+"g": [
+[
+-70.35117,
+-18.45816
+],
+[
+-70.42483,
+-18.45816
+],
+[
+-70.42483,
+-18.4665
+],
+[
+-70.35117,
+-18.4665
+],
+[
+-70.35117,
+-18.45816
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Arica",
+"n": "In the approaches to Arica"
+},
+{
+"id": "m-imo-in-the-approaches-to-arica-n2",
+"k": "n",
+"g": [
+[
+-70.35117,
+-18.45399
+],
+[
+-70.42483,
+-18.44149
+]
+],
+"n": "Lane (westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Arica"
+},
+{
+"id": "m-imo-in-the-approaches-to-arica-b3",
+"k": "b",
+"g": [
+[
+-70.35117,
+-18.44983
+],
+[
+-70.42483,
+-18.42483
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Arica",
+"n": "In the approaches to Arica"
+},
+{
+"id": "m-imo-in-the-approaches-to-arica-n4",
+"k": "n",
+"g": [
+[
+-70.42483,
+-18.48316
+],
+[
+-70.35117,
+-18.47067
+]
+],
+"n": "Lane (eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Arica"
+},
+{
+"id": "m-imo-in-the-approaches-to-arica-b5",
+"k": "b",
+"g": [
+[
+-70.35117,
+-18.47483
+],
+[
+-70.42483,
+-18.49983
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Arica",
+"n": "In the approaches to Arica"
+},
+{
+"id": "m-imo-in-the-approaches-to-concepcion-bay-z1",
+"k": "z",
+"g": [
+[
+-73.03506,
+-36.5645
+],
+[
+-73.02842,
+-36.59798
+],
+[
+-73.02843,
+-36.63783
+],
+[
+-73.02323,
+-36.63783
+],
+[
+-73.02324,
+-36.59768
+],
+[
+-73.02994,
+-36.56384
+],
+[
+-73.03506,
+-36.5645
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Concepcion Bay",
+"n": "In the approaches to Concepcion Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-concepcion-bay-n2",
+"k": "n",
+"g": [
+[
+-73.04018,
+-36.56515
+],
+[
+-73.03359,
+-36.59828
+],
+[
+-73.03362,
+-36.63783
+]
+],
+"n": "Lane (width as published)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Concepcion Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-concepcion-bay-n3",
+"k": "n",
+"g": [
+[
+-73.01804,
+-36.63783
+],
+[
+-73.01807,
+-36.59738
+],
+[
+-73.02482,
+-36.56319
+]
+],
+"n": "Lane (width as published)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Concepcion Bay"
 }
 ]
 }

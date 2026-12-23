@@ -1,0 +1,25 @@
+name: OSM fairways (Finland, Sweden)
+on:
+  workflow_dispatch:
+  push:
+    paths: ['tools/fairways/osm_nordic.py', '.github/workflows/osm-fairways.yml']
+permissions:
+  contents: write
+jobs:
+  osm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q osmium
+      - name: Geofabrik extracts
+        run: |
+          UA="TaskForceSupreme-data/1.0 (+https://github.com/Purpledevil75/Task-Force-Supreme-data)"
+          for r in finland sweden; do curl -sfL -A "$UA" -o $r.pbf https://download.geofabrik.de/europe/$r-latest.osm.pbf; ls -la $r.pbf; done
+      - run: python tools/fairways/osm_nordic.py finland.pbf sweden.pbf fairways/osm_nordic.json && ls -la fairways/osm_nordic.json
+      - name: Commit
+        run: |
+          git config user.name data-bot && git config user.email ci@users.noreply.github.com
+          git add fairways/osm_nordic.json && git commit -qm "OSM fairways Finland + Sweden $(date -u +%F) ((c) OpenStreetMap contributors, ODbL)" && git pull -q --rebase && git push -q || echo nothing

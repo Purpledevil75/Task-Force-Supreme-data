@@ -1,0 +1,2181 @@
+{
+"note": "Routeing measures from IMO Ships' Routeing (2025 edition) for schemes missing from OSM; positions as published (WGS 84 unless the scheme states another datum); lanes drawn as their middles in the direction of traffic. Checked automatically; not for navigation. Each scheme reviewed on a plot; schemes the OCR could not give cleanly are left out.",
+"f": [
+{
+"id": "m-imo-off-hankoniemi-peninsula-z1",
+"k": "z",
+"g": [
+[
+22.43656,
+59.39509
+],
+[
+22.58229,
+59.45201
+],
+[
+22.76107,
+59.48431
+],
+[
+22.73893,
+59.51569
+],
+[
+22.55105,
+59.48133
+],
+[
+22.39678,
+59.42157
+],
+[
+22.43656,
+59.39509
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Hankoniemi Peninsula",
+"n": "Off Hankoniemi Peninsula"
+},
+{
+"id": "m-imo-off-hankoniemi-peninsula-n2",
+"k": "n",
+"g": [
+[
+22.47633,
+59.3686
+],
+[
+22.61352,
+59.4227
+],
+[
+22.78322,
+59.45293
+]
+],
+"n": "Lane (width as published, beside the separation zone)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Hankoniemi Peninsula"
+},
+{
+"id": "m-imo-off-hankoniemi-peninsula-n3",
+"k": "n",
+"g": [
+[
+22.71678,
+59.54707
+],
+[
+22.51982,
+59.51064
+],
+[
+22.35701,
+59.44806
+]
+],
+"n": "Lane (width as published, beside the separation zone)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Hankoniemi Peninsula"
+},
+{
+"id": "m-imo-off-hankoniemi-peninsula-p4",
+"k": "p",
+"g": [
+[
+22.80117,
+59.42183
+],
+[
+23.62833,
+59.57067
+],
+[
+23.54967,
+59.68317
+],
+[
+23.35267,
+59.65517
+],
+[
+22.692,
+59.5785
+],
+[
+22.80117,
+59.42183
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Hankoniemi Peninsula",
+"n": "Off Hankoniemi Peninsula"
+},
+{
+"id": "m-imo-off-kopu-peninsula-hiiumaa-island-z1",
+"k": "z",
+"g": [
+[
+21.62286,
+59.03852
+],
+[
+21.73348,
+59.11682
+],
+[
+21.88715,
+59.18038
+],
+[
+21.84619,
+59.20628
+],
+[
+21.68652,
+59.13984
+],
+[
+21.57048,
+59.05814
+],
+[
+21.62286,
+59.03852
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Kopu Peninsula (Hiiumaa Island)",
+"n": "Off Kopu Peninsula (Hiiumaa Island)"
+},
+{
+"id": "m-imo-off-kopu-peninsula-hiiumaa-island-n2",
+"k": "n",
+"g": [
+[
+21.67524,
+59.01889
+],
+[
+21.78045,
+59.09379
+],
+[
+21.92812,
+59.15448
+]
+],
+"n": "Lane (width as published, beside the separation zone)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Kopu Peninsula (Hiiumaa Island)"
+},
+{
+"id": "m-imo-off-kopu-peninsula-hiiumaa-island-n3",
+"k": "n",
+"g": [
+[
+21.80522,
+59.23218
+],
+[
+21.63955,
+59.16287
+],
+[
+21.5181,
+59.07777
+]
+],
+"n": "Lane (width as published, beside the separation zone)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Kopu Peninsula (Hiiumaa Island)"
+},
+{
+"id": "m-imo-north-hoburgs-bank-z1",
+"k": "z",
+"g": [
+[
+18.3258,
+56.76001
+],
+[
+18.46749,
+56.81834
+],
+[
+18.44917,
+56.83166
+],
+[
+18.30754,
+56.77333
+],
+[
+18.3258,
+56.76001
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: North Hoburgs Bank",
+"n": "North Hoburgs Bank"
+},
+{
+"id": "m-imo-off-fastnet-rock-z1",
+"k": "z",
+"g": [
+[
+-9.43782,
+51.34927
+],
+[
+-9.59448,
+51.31927
+],
+[
+-9.57886,
+51.28739
+],
+[
+-9.42218,
+51.31739
+],
+[
+-9.43782,
+51.34927
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Fastnet Rock",
+"n": "Off Fastnet Rock"
+},
+{
+"id": "m-imo-off-fastnet-rock-n2",
+"k": "n",
+"g": [
+[
+-9.44698,
+51.36536
+],
+[
+-9.60206,
+51.3355
+]
+],
+"n": "Lane k",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Fastnet Rock"
+},
+{
+"id": "m-imo-off-fastnet-rock-b3",
+"k": "b",
+"g": [
+[
+-9.455,
+51.38167
+],
+[
+-9.61,
+51.35167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Fastnet Rock",
+"n": "Off Fastnet Rock"
+},
+{
+"id": "m-imo-off-tuskar-rock-z1",
+"k": "z",
+"g": [
+[
+-6.03914,
+52.23861
+],
+[
+-6.08551,
+52.15128
+],
+[
+-6.20865,
+52.09133
+],
+[
+-6.17469,
+52.06533
+],
+[
+-6.04115,
+52.13206
+],
+[
+-5.98752,
+52.22805
+],
+[
+-6.03914,
+52.23861
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Tuskar Rock",
+"n": "Off Tuskar Rock"
+},
+{
+"id": "m-imo-off-tuskar-rock-n2",
+"k": "n",
+"g": [
+[
+-6.07807,
+52.24565
+],
+[
+-6.23433,
+52.11066
+]
+],
+"n": "Lane g",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Tuskar Rock"
+},
+{
+"id": "m-imo-off-tuskar-rock-b3",
+"k": "b",
+"g": [
+[
+-6.11667,
+52.25333
+],
+[
+-6.26,
+52.13
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Tuskar Rock",
+"n": "Off Tuskar Rock"
+},
+{
+"id": "m-imo-in-the-corsica-channel-z1",
+"k": "z",
+"g": [
+[
+9.61611,
+43.03296
+],
+[
+9.65778,
+42.89963
+],
+[
+9.66222,
+42.90037
+],
+[
+9.62055,
+43.0337
+],
+[
+9.61611,
+43.03296
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Corsica Channel",
+"n": "In The Corsica Channel"
+},
+{
+"id": "m-imo-in-the-corsica-channel-z2",
+"k": "z",
+"g": [
+[
+9.56133,
+43.03333
+],
+[
+9.58833,
+42.9
+],
+[
+9.58367,
+42.9
+],
+[
+9.55667,
+43.03333
+],
+[
+9.56133,
+43.03333
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Corsica Channel",
+"n": "In The Corsica Channel"
+},
+{
+"id": "m-imo-in-the-corsica-channel-p3",
+"k": "p",
+"g": [
+[
+9.58833,
+42.9
+],
+[
+9.72,
+42.9
+],
+[
+9.60833,
+42.8
+],
+[
+9.58833,
+42.9
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Corsica Channel",
+"n": "In The Corsica Channel"
+},
+{
+"id": "m-imo-in-the-corsica-channel-p4",
+"k": "p",
+"g": [
+[
+9.56133,
+43.03333
+],
+[
+9.67,
+43.03333
+],
+[
+9.68833,
+43.11667
+],
+[
+9.56133,
+43.03333
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Corsica Channel",
+"n": "In The Corsica Channel"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-thessal-z1",
+"k": "z",
+"g": [
+[
+22.77767,
+40.499
+],
+[
+22.7685,
+40.454
+],
+[
+22.753,
+40.454
+],
+[
+22.77767,
+40.499
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To The Port Of Thessaloniki",
+"n": "In The Approaches To The Port Of Thessaloniki"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-thessal-n2",
+"k": "n",
+"g": [
+[
+22.77788,
+40.45506
+],
+[
+22.78433,
+40.499
+],
+[
+22.82517,
+40.525
+]
+],
+"n": "Lane for northbound traffic is established be",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To The Port Of Thessaloniki"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-thessal-b3",
+"k": "b",
+"g": [
+[
+22.78683,
+40.454
+],
+[
+22.791,
+40.499
+],
+[
+22.87267,
+40.551
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To The Port Of Thessaloniki",
+"n": "In The Approaches To The Port Of Thessaloniki"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-thessal-n4",
+"k": "n",
+"g": [
+[
+22.81892,
+40.53025
+],
+[
+22.77309,
+40.5005
+],
+[
+22.742,
+40.454
+]
+],
+"n": "Lane for southbound traffic is established be",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To The Port Of Thessaloniki"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-thessal-b5",
+"k": "b",
+"g": [
+[
+22.86017,
+40.5615
+],
+[
+22.7685,
+40.502
+],
+[
+22.731,
+40.454
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To The Port Of Thessaloniki",
+"n": "In The Approaches To The Port Of Thessaloniki"
+},
+{
+"id": "m-imo-in-the-southern-approaches-to-the-kerch--z1",
+"k": "z",
+"g": [
+[
+36.48333,
+44.82833
+],
+[
+36.5,
+45.03833
+],
+[
+36.5,
+45.03833
+],
+[
+36.51667,
+44.82833
+],
+[
+36.5,
+45.11333
+],
+[
+36.48333,
+44.82833
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Southern Approaches To The Kerch Strait",
+"n": "In The Southern Approaches To The Kerch Strait"
+},
+{
+"id": "m-imo-in-the-southern-approaches-to-the-kerch--n2",
+"k": "n",
+"g": [
+[
+36.535,
+44.82833
+],
+[
+36.5025,
+45.11326
+]
+],
+"n": "Lane for northbound traffic is established be",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Southern Approaches To The Kerch Strait"
+},
+{
+"id": "m-imo-in-the-southern-approaches-to-the-kerch--b3",
+"k": "b",
+"g": [
+[
+36.55333,
+44.82833
+],
+[
+36.505,
+45.11333
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Southern Approaches To The Kerch Strait",
+"n": "In The Southern Approaches To The Kerch Strait"
+},
+{
+"id": "m-imo-in-the-southern-approaches-to-the-kerch--n4",
+"k": "n",
+"g": [
+[
+36.4975,
+45.11326
+],
+[
+36.465,
+44.82833
+]
+],
+"n": "Lane for southbound traffic is established be",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Southern Approaches To The Kerch Strait"
+},
+{
+"id": "m-imo-in-the-southern-approaches-to-the-kerch--b5",
+"k": "b",
+"g": [
+[
+36.495,
+45.11333
+],
+[
+36.44667,
+44.82833
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Southern Approaches To The Kerch Strait",
+"n": "In The Southern Approaches To The Kerch Strait"
+},
+{
+"id": "m-imo-in-the-entrance-to-the-gulf-of-aqaba-z1",
+"k": "z",
+"g": [
+[
+34.4625,
+27.95
+],
+[
+34.44083,
+27.95
+],
+[
+34.47817,
+28.01667
+],
+[
+34.4625,
+27.95
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Entrance To The Gulf Of Aqaba",
+"n": "In The Entrance To The Gulf Of Aqaba"
+},
+{
+"id": "m-imo-in-the-entrance-to-the-gulf-of-aqaba-n2",
+"k": "n",
+"g": [
+[
+34.45942,
+28.01117
+],
+[
+34.43608,
+27.95
+]
+],
+"n": "Lane for southbound traffic is established be",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Entrance To The Gulf Of Aqaba"
+},
+{
+"id": "m-imo-in-the-entrance-to-the-gulf-of-aqaba-b3",
+"k": "b",
+"g": [
+[
+34.44683,
+28.01667
+],
+[
+34.43133,
+27.95
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Entrance To The Gulf Of Aqaba",
+"n": "In The Entrance To The Gulf Of Aqaba"
+},
+{
+"id": "m-imo-in-the-entrance-to-the-gulf-of-aqaba-n4",
+"k": "n",
+"g": [
+[
+34.46658,
+27.95069
+],
+[
+34.482,
+28.01667
+]
+],
+"n": "Lane for northbound traffic is established be",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Entrance To The Gulf Of Aqaba"
+},
+{
+"id": "m-imo-in-the-entrance-to-the-gulf-of-aqaba-b5",
+"k": "b",
+"g": [
+[
+34.47033,
+27.95
+],
+[
+34.48583,
+28.01667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Entrance To The Gulf Of Aqaba",
+"n": "In The Entrance To The Gulf Of Aqaba"
+},
+{
+"id": "m-imo-in-the-southern-red-sea-z1",
+"k": "z",
+"g": [
+[
+42.766,
+14.12133
+],
+[
+42.83083,
+14.046
+],
+[
+42.85,
+13.97017
+],
+[
+42.85,
+14.06267
+],
+[
+42.766,
+14.12133
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Southern Red Sea",
+"n": "In The Southern Red Sea"
+},
+{
+"id": "m-imo-in-the-southern-red-sea-n2",
+"k": "n",
+"g": [
+[
+42.75784,
+14.11475
+],
+[
+42.82447,
+14.03426
+]
+],
+"n": "Lane for southbound traffic between the separ",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Southern Red Sea"
+},
+{
+"id": "m-imo-in-the-southern-red-sea-b3",
+"k": "b",
+"g": [
+[
+42.74967,
+14.10817
+],
+[
+42.81567,
+14.03217
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Southern Red Sea",
+"n": "In The Southern Red Sea"
+},
+{
+"id": "m-imo-in-the-southern-red-sea-n4",
+"k": "n",
+"g": [
+[
+42.87359,
+13.98233
+],
+[
+42.86125,
+14.072
+],
+[
+42.79136,
+14.13561
+]
+],
+"n": "Lane for northbound traffic between the separ",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Southern Red Sea"
+},
+{
+"id": "m-imo-in-the-southern-red-sea-b5",
+"k": "b",
+"g": [
+[
+42.89717,
+13.98233
+],
+[
+42.8725,
+14.08133
+],
+[
+42.807,
+14.15667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Southern Red Sea",
+"n": "In The Southern Red Sea"
+},
+{
+"id": "m-imo-off-ras-al-kuh-z1",
+"k": "z",
+"g": [
+[
+57.12,
+25.79167
+],
+[
+57.17583,
+25.70417
+],
+[
+57.25917,
+25.61083
+],
+[
+57.23,
+25.58833
+],
+[
+57.14667,
+25.68167
+],
+[
+57.08833,
+25.775
+],
+[
+57.12,
+25.79167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Ras Al Kuh",
+"n": "Off Ras Al Kuh"
+},
+{
+"id": "m-imo-off-ras-al-kuh-l2",
+"k": "l",
+"g": [
+[
+57.055,
+25.75833
+],
+[
+57.11833,
+25.66
+],
+[
+57.2,
+25.5675
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Ras Al Kuh",
+"n": "Off Ras Al Kuh"
+},
+{
+"id": "m-imo-off-dondra-head-z1",
+"k": "z",
+"g": [
+[
+80.53967,
+5.83666
+],
+[
+80.64233,
+5.83666
+],
+[
+80.64233,
+5.87
+],
+[
+80.53967,
+5.87
+],
+[
+80.53967,
+5.83666
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Dondra Head",
+"n": "Off Dondra Head"
+},
+{
+"id": "m-imo-off-dondra-head-z2",
+"k": "z",
+"g": [
+[
+80.53967,
+5.73667
+],
+[
+80.64233,
+5.73667
+],
+[
+80.64233,
+5.78667
+],
+[
+80.53967,
+5.78667
+],
+[
+80.53967,
+5.73667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Dondra Head",
+"n": "Off Dondra Head"
+},
+{
+"id": "m-imo-off-dondra-head-n3",
+"k": "n",
+"g": [
+[
+80.64233,
+5.807499999999999
+],
+[
+80.53967,
+5.807499999999999
+]
+],
+"n": "Lane (width as published, beside the separation zone)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Dondra Head"
+},
+{
+"id": "m-imo-off-dondra-head-n4",
+"k": "n",
+"g": [
+[
+80.64233,
+5.807499999999999
+],
+[
+80.53967,
+5.807499999999999
+]
+],
+"n": "Lane (width as published, beside the separation zone)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Dondra Head"
+},
+{
+"id": "m-imo-in-the-approaches-to-san-vicente-bay-z1",
+"k": "z",
+"g": [
+[
+-70.83833,
+-53.1775
+],
+[
+-70.79167,
+-53.19533
+],
+[
+-70.7975,
+-53.2005
+],
+[
+-70.8445,
+-53.18367
+],
+[
+-70.83833,
+-53.1775
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To San Vicente Bay",
+"n": "In The Approaches To San Vicente Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-san-vicente-bay-n2",
+"k": "n",
+"g": [
+[
+-70.80509,
+-53.20674
+],
+[
+-70.78471,
+-53.18845
+],
+[
+-70.835,
+-53.17417
+]
+],
+"n": "Lane for northbound traffic is established be",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To San Vicente Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-san-vicente-bay-b3",
+"k": "b",
+"g": [
+[
+-70.81167,
+-53.21333
+],
+[
+-70.7775,
+-53.18167
+],
+[
+-70.83167,
+-53.17083
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To San Vicente Bay",
+"n": "In The Approaches To San Vicente Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-chedabucto-bay-z1",
+"k": "z",
+"g": [
+[
+-66.23983,
+44.77333
+],
+[
+-66.32667,
+44.53083
+],
+[
+-66.87833,
+44.24917
+],
+[
+-66.2275,
+44.80533
+],
+[
+-66.23333,
+44.78883
+],
+[
+-66.1375,
+45.04167
+],
+[
+-66.22167,
+44.82167
+],
+[
+-66.82583,
+44.19717
+],
+[
+-66.28667,
+44.51167
+],
+[
+-66.19467,
+44.765
+],
+[
+-66.18833,
+44.78133
+],
+[
+-66.1825,
+44.79767
+],
+[
+-66.17633,
+44.81333
+],
+[
+-66.0925,
+45.03333
+],
+[
+-66.23983,
+44.77333
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Chedabucto Bay",
+"n": "In The Approaches To Chedabucto Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-chedabucto-bay-z2",
+"k": "z",
+"g": [
+[
+-66.34533,
+44.81
+],
+[
+-66.27833,
+44.79833
+],
+[
+-66.26633,
+44.83
+],
+[
+-66.35167,
+44.79417
+],
+[
+-66.2725,
+44.81467
+],
+[
+-66.34,
+44.82633
+],
+[
+-66.28333,
+44.78167
+],
+[
+-66.34533,
+44.81
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Chedabucto Bay",
+"n": "In The Approaches To Chedabucto Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-chedabucto-bay-n3",
+"k": "n",
+"g": [
+[
+-66.16049,
+45.04564
+],
+[
+-66.35352,
+44.53692
+],
+[
+-66.89365,
+44.27367
+]
+],
+"n": "Lane for south-westbound traffic is establish",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Chedabucto Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-chedabucto-bay-b4",
+"k": "b",
+"g": [
+[
+-66.18333,
+45.05
+],
+[
+-66.36667,
+44.55
+],
+[
+-66.9195,
+44.28917
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Chedabucto Bay",
+"n": "In The Approaches To Chedabucto Bay"
+},
+{
+"id": "m-imo-in-the-approach-to-boston-massachusetts-p1",
+"k": "p",
+"g": [
+[
+-68.9995,
+40.84183
+],
+[
+-68.91146,
+40.83303
+],
+[
+-68.82942,
+40.80722
+],
+[
+-68.75897,
+40.76617
+],
+[
+-68.70492,
+40.71267
+],
+[
+-68.67094,
+40.65036
+],
+[
+-68.65935,
+40.5835
+],
+[
+-68.67094,
+40.51664
+],
+[
+-68.70492,
+40.45433
+],
+[
+-68.75897,
+40.40083
+],
+[
+-68.82942,
+40.35978
+],
+[
+-68.91146,
+40.33397
+],
+[
+-68.9995,
+40.32517
+],
+[
+-69.08754,
+40.33397
+],
+[
+-69.16958,
+40.35978
+],
+[
+-69.24003,
+40.40083
+],
+[
+-69.29408,
+40.45433
+],
+[
+-69.32806,
+40.51664
+],
+[
+-69.33965,
+40.5835
+],
+[
+-69.32806,
+40.65036
+],
+[
+-69.29408,
+40.71267
+],
+[
+-69.24003,
+40.76617
+],
+[
+-69.16958,
+40.80722
+],
+[
+-69.08754,
+40.83303
+],
+[
+-68.9995,
+40.84183
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approach To Boston, Massachusetts",
+"n": "In The Approach To Boston, Massachusetts"
+},
+{
+"id": "m-imo-in-the-approaches-to-narragansett-bay-rh-z1",
+"k": "z",
+"g": [
+[
+-71.41054,
+41.37833
+],
+[
+-71.41048,
+41.185
+],
+[
+-71.36618,
+41.185
+],
+[
+-71.36612,
+41.37833
+],
+[
+-71.41054,
+41.37833
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Narragansett Bay, Rhode Island,",
+"n": "In The Approaches To Narragansett Bay, Rhode Island,"
+},
+{
+"id": "m-imo-in-the-approaches-to-narragansett-bay-rh-z2",
+"k": "z",
+"g": [
+[
+-71.3096,
+41.16488
+],
+[
+-71.10956,
+41.35822
+],
+[
+-71.1271,
+41.36844
+],
+[
+-71.32706,
+41.17512
+],
+[
+-71.3096,
+41.16488
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Narragansett Bay, Rhode Island,",
+"n": "In The Approaches To Narragansett Bay, Rhode Island,"
+},
+{
+"id": "m-imo-in-the-approaches-to-narragansett-bay-rh-n3",
+"k": "n",
+"g": [
+[
+-71.30086,
+41.15976
+],
+[
+-71.10079,
+41.35311
+]
+],
+"n": "Lane (width as published, beside the separation zone)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Narragansett Bay, Rhode Island,"
+},
+{
+"id": "m-imo-in-the-approaches-to-narragansett-bay-rh-n4",
+"k": "n",
+"g": [
+[
+-71.38833,
+41.4025
+],
+[
+-71.38833,
+41.1425
+]
+],
+"n": "Lane s",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Narragansett Bay, Rhode Island,"
+},
+{
+"id": "m-imo-in-the-approaches-to-narragansett-bay-rh-b5",
+"k": "b",
+"g": [
+[
+-71.38833,
+41.1
+],
+[
+-71.38833,
+41.42667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Narragansett Bay, Rhode Island,",
+"n": "In The Approaches To Narragansett Bay, Rhode Island,"
+},
+{
+"id": "m-imo-off-new-york-z1",
+"k": "z",
+"g": [
+[
+-73.08283,
+40.4055
+],
+[
+-73.19167,
+40.40333
+],
+[
+-73.68217,
+40.43333
+],
+[
+-73.67917,
+40.45
+],
+[
+-73.08283,
+40.4055
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-z2",
+"k": "z",
+"g": [
+[
+-73.29883,
+40.05167
+],
+[
+-73.37883,
+40.10833
+],
+[
+-73.72583,
+40.37417
+],
+[
+-73.71167,
+40.38667
+],
+[
+-73.29883,
+40.05167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-z3",
+"k": "z",
+"g": [
+[
+-73.8,
+39.76167
+],
+[
+-73.8055,
+40.34383
+],
+[
+-73.7845,
+40.34783
+],
+[
+-73.73333,
+39.76167
+],
+[
+-73.8,
+39.76167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-p4",
+"k": "p",
+"g": [
+[
+-73.83167,
+40.575
+],
+[
+-73.79198,
+40.57102
+],
+[
+-73.755,
+40.55937
+],
+[
+-73.72325,
+40.54083
+],
+[
+-73.69888,
+40.51666
+],
+[
+-73.68356,
+40.48853
+],
+[
+-73.67834,
+40.45833
+],
+[
+-73.68356,
+40.42813
+],
+[
+-73.69888,
+40.4
+],
+[
+-73.72325,
+40.37583
+],
+[
+-73.755,
+40.35729
+],
+[
+-73.79198,
+40.34564
+],
+[
+-73.83167,
+40.34166
+],
+[
+-73.87136,
+40.34564
+],
+[
+-73.90834,
+40.35729
+],
+[
+-73.94009,
+40.37583
+],
+[
+-73.96446,
+40.4
+],
+[
+-73.97978,
+40.42813
+],
+[
+-73.985,
+40.45833
+],
+[
+-73.97978,
+40.48853
+],
+[
+-73.96446,
+40.51666
+],
+[
+-73.94009,
+40.54083
+],
+[
+-73.90834,
+40.55937
+],
+[
+-73.87136,
+40.57102
+],
+[
+-73.83167,
+40.575
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-n5",
+"k": "n",
+"g": [
+[
+-73.09103,
+40.47279
+],
+[
+-73.19954,
+40.47573
+]
+],
+"n": "Lane for westbound traffic is established bet",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
+},
+{
+"id": "m-imo-off-new-york-b6",
+"k": "b",
+"g": [
+[
+-73.0825,
+40.53883
+],
+[
+-73.19167,
+40.53667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-n7",
+"k": "n",
+"g": [
+[
+-73.68542,
+40.42542
+],
+[
+-73.19167,
+40.36167
+],
+[
+-73.08426,
+40.36381
+]
+],
+"n": "Lane for eastbound traffic is established bet",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
+},
+{
+"id": "m-imo-off-new-york-b8",
+"k": "b",
+"g": [
+[
+-73.68867,
+40.4175
+],
+[
+-73.19167,
+40.32
+],
+[
+-73.08283,
+40.32217
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-n9",
+"k": "n",
+"g": [
+[
+-73.24434,
+40.10419
+],
+[
+-73.70558,
+40.3935
+]
+],
+"n": "Lane for north-westbound traffic is establish",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
+},
+{
+"id": "m-imo-off-new-york-b10",
+"k": "b",
+"g": [
+[
+-73.18117,
+40.14967
+],
+[
+-73.6995,
+40.40033
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-n11",
+"k": "n",
+"g": [
+[
+-73.73417,
+40.36892
+],
+[
+-73.41544,
+40.07734
+],
+[
+-73.33567,
+40.02108
+]
+],
+"n": "Lane for south-eastbound traffic is establish",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
+},
+{
+"id": "m-imo-off-new-york-b12",
+"k": "b",
+"g": [
+[
+-73.7425,
+40.36367
+],
+[
+-73.4525,
+40.04667
+],
+[
+-73.3725,
+39.9905
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-n13",
+"k": "n",
+"g": [
+[
+-73.68083,
+39.76167
+],
+[
+-73.77433,
+40.351
+]
+],
+"n": "Lane for northbound traffic is established be",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
+},
+{
+"id": "m-imo-off-new-york-b14",
+"k": "b",
+"g": [
+[
+-73.62833,
+39.76167
+],
+[
+-73.76417,
+40.35417
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-n15",
+"k": "n",
+"g": [
+[
+-73.81649,
+40.34223
+],
+[
+-73.85334,
+39.76197
+]
+],
+"n": "Lane for southbound traffic is established be",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
+},
+{
+"id": "m-imo-off-new-york-b16",
+"k": "b",
+"g": [
+[
+-73.8275,
+40.34217
+],
+[
+-73.90667,
+39.76167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-in-the-approaches-to-galveston-bay-z1",
+"k": "z",
+"g": [
+[
+-94.43933,
+29.15083
+],
+[
+-94.43717,
+29.15333
+],
+[
+-94.59883,
+29.284
+],
+[
+-94.43933,
+29.15083
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Galveston Bay",
+"n": "In The Approaches To Galveston Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-galveston-bay-n2",
+"k": "n",
+"g": [
+[
+-94.41859,
+29.17
+],
+[
+-94.59021,
+29.29197
+]
+],
+"n": "Lane for north-westbound traffic is establish",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Galveston Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-galveston-bay-b3",
+"k": "b",
+"g": [
+[
+-94.4,
+29.18667
+],
+[
+-94.58167,
+29.3
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Galveston Bay",
+"n": "In The Approaches To Galveston Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-galveston-bay-n4",
+"k": "n",
+"g": [
+[
+-94.60775,
+29.27616
+],
+[
+-94.45133,
+29.13958
+]
+],
+"n": "Lane for south-eastbound traffic is establish",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Galveston Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-galveston-bay-b5",
+"k": "b",
+"g": [
+[
+-94.61667,
+29.26833
+],
+[
+-94.46333,
+29.12833
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Galveston Bay",
+"n": "In The Approaches To Galveston Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-galveston-bay-p6",
+"k": "p",
+"g": [
+[
+-94.61667,
+29.26833
+],
+[
+-94.58167,
+29.3
+],
+[
+-94.61833,
+29.32333
+],
+[
+-94.635,
+29.33
+],
+[
+-94.65333,
+29.30167
+],
+[
+-94.61667,
+29.26833
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Galveston Bay",
+"n": "In The Approaches To Galveston Bay"
+},
+{
+"id": "m-imo-in-the-approaches-to-galveston-bay-p7",
+"k": "p",
+"g": [
+[
+-94.4,
+29.18667
+],
+[
+-94.46333,
+29.12833
+],
+[
+-94.43667,
+29.10667
+],
+[
+-94.39833,
+29.10667
+],
+[
+-94.34333,
+29.15167
+],
+[
+-94.4,
+29.18667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Approaches To Galveston Bay",
+"n": "In The Approaches To Galveston Bay"
+},
+{
+"id": "m-imo-off-costa-de-matanzas-z1",
+"k": "z",
+"g": [
+[
+-78.75,
+22.80667
+],
+[
+-78.10667,
+22.58667
+],
+[
+-77.65667,
+22.315
+],
+[
+-77.46333,
+22.15
+],
+[
+-78.75,
+22.80667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Costa De Matanzas",
+"n": "Off Costa De Matanzas"
+},
+{
+"id": "m-imo-off-costa-de-matanzas-n2",
+"k": "n",
+"g": [
+[
+-77.45169,
+22.1649
+],
+[
+-77.64607,
+22.33098
+],
+[
+-78.09833,
+22.60417
+],
+[
+-78.72869,
+22.81923
+]
+],
+"n": "Lane for north-westbound traffic is establish",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Costa De Matanzas"
+},
+{
+"id": "m-imo-off-costa-de-matanzas-b3",
+"k": "b",
+"g": [
+[
+-77.43833,
+22.17833
+],
+[
+-77.635,
+22.34667
+],
+[
+-78.09,
+22.62167
+],
+[
+-78.72167,
+22.83667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Costa De Matanzas",
+"n": "Off Costa De Matanzas"
+},
+{
+"id": "m-imo-off-punta-lucrecia-4s-z1",
+"k": "z",
+"g": [
+[
+-75.70692,
+21.24237
+],
+[
+-75.56066,
+21.18254
+],
+[
+-75.42104,
+21.1094
+],
+[
+-75.4123,
+21.12394
+],
+[
+-75.55268,
+21.19746
+],
+[
+-75.69974,
+21.25763
+],
+[
+-75.70692,
+21.24237
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Punta Lucrecia 4S",
+"n": "Off Punta Lucrecia 4S"
+},
+{
+"id": "m-imo-off-punta-lucrecia-4s-n2",
+"k": "n",
+"g": [
+[
+-75.4038,
+21.13871
+],
+[
+-75.54558,
+21.21293
+],
+[
+-75.69321,
+21.27298
+]
+],
+"n": "Lane for north-westbound traffic is establish",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Punta Lucrecia 4S"
+},
+{
+"id": "m-imo-off-punta-lucrecia-4s-b3",
+"k": "b",
+"g": [
+[
+-75.395,
+21.15333
+],
+[
+-75.53833,
+21.22833
+],
+[
+-75.68667,
+21.28833
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Punta Lucrecia 4S",
+"n": "Off Punta Lucrecia 4S"
+},
+{
+"id": "m-imo-off-punta-lucrecia-4s-n4",
+"k": "n",
+"g": [
+[
+-75.71321,
+21.22775
+],
+[
+-75.56659,
+21.16729
+],
+[
+-75.42885,
+21.09553
+]
+],
+"n": "Lane for south-eastbound traffic is establish",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Punta Lucrecia 4S"
+},
+{
+"id": "m-imo-off-punta-lucrecia-4s-b5",
+"k": "b",
+"g": [
+[
+-75.72,
+21.21333
+],
+[
+-75.575,
+21.15333
+],
+[
+-75.43667,
+21.08167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Punta Lucrecia 4S",
+"n": "Off Punta Lucrecia 4S"
+},
+{
+"id": "m-imo-in-the-proliv-bussol-f-z1",
+"k": "z",
+"g": [
+[
+151.065,
+47.03667
+],
+[
+151.55833,
+46.45
+],
+[
+151.475,
+46.41667
+],
+[
+150.98,
+47.005
+],
+[
+151.065,
+47.03667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In The Proliv Bussol F",
+"n": "In The Proliv Bussol F"
+}
+]
+}

@@ -3920,6 +3920,418 @@
 ],
 "src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Puerto Pisco",
 "n": "In the approaches to Puerto Pisco"
+},
+{
+"id": "m-imo-off-the-aniwa-cape-z1",
+"k": "z",
+"g": [
+[
+143.33947,
+45.86694
+],
+[
+143.51562,
+45.88349
+],
+[
+143.69015,
+45.95093
+],
+[
+143.64319,
+46.00907
+],
+[
+143.48438,
+45.94651
+],
+[
+143.32719,
+45.93306
+],
+[
+143.33947,
+45.86694
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off the Aniwa Cape",
+"n": "Off the Aniwa Cape"
+},
+{
+"id": "m-imo-off-the-aniwa-cape-n2",
+"k": "n",
+"g": [
+[
+143.61493,
+46.04787
+],
+[
+143.42793,
+45.95847
+],
+[
+143.33767,
+45.95883
+]
+],
+"n": "Lane (westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off the Aniwa Cape"
+},
+{
+"id": "m-imo-off-the-aniwa-cape-b3",
+"k": "b",
+"g": [
+[
+143.33333,
+45.98333
+],
+[
+143.425,
+45.975
+],
+[
+143.58667,
+46.08667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off the Aniwa Cape",
+"n": "Off the Aniwa Cape"
+},
+{
+"id": "m-imo-off-the-aniwa-cape-n4",
+"k": "n",
+"g": [
+[
+143.34254,
+45.85041
+],
+[
+143.52344,
+45.86773
+],
+[
+143.70188,
+45.9364
+]
+],
+"n": "Lane (width as published)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off the Aniwa Cape"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-gulf-of-nakhodka-z1",
+"k": "z",
+"g": [
+[
+132.93833,
+42.45
+],
+[
+132.88,
+42.16667
+],
+[
+132.99,
+42.16667
+],
+[
+132.93833,
+42.45
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Gulf of Nakhodka",
+"n": "In the approaches to the Gulf of Nakhodka"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-gulf-of-nakhodka-z2",
+"k": "z",
+"g": [
+[
+132.97402,
+42.59719
+],
+[
+133.04381,
+42.55069
+],
+[
+133.12167,
+42.55
+],
+[
+133.12167,
+42.56666
+],
+[
+133.05285,
+42.56597
+],
+[
+132.98932,
+42.60947
+],
+[
+132.97402,
+42.59719
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Gulf of Nakhodka",
+"n": "In the approaches to the Gulf of Nakhodka"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-gulf-of-nakhodka-z3",
+"k": "z",
+"g": [
+[
+132.93667,
+42.655
+],
+[
+132.94442,
+42.65399
+],
+[
+132.95123,
+42.6511
+],
+[
+132.95629,
+42.64666
+],
+[
+132.95898,
+42.64122
+],
+[
+132.95898,
+42.63544
+],
+[
+132.95629,
+42.63
+],
+[
+132.95123,
+42.62556
+],
+[
+132.94442,
+42.62267
+],
+[
+132.93667,
+42.62166
+],
+[
+132.92892,
+42.62267
+],
+[
+132.92211,
+42.62556
+],
+[
+132.91705,
+42.63
+],
+[
+132.91436,
+42.63544
+],
+[
+132.91436,
+42.64122
+],
+[
+132.91705,
+42.64666
+],
+[
+132.92211,
+42.6511
+],
+[
+132.92892,
+42.65399
+],
+[
+132.93667,
+42.655
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Gulf of Nakhodka",
+"n": "In the approaches to the Gulf of Nakhodka"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-gulf-of-nakhodka-l4",
+"k": "l",
+"g": [
+[
+132.93833,
+42.58
+],
+[
+132.93833,
+42.45
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Gulf of Nakhodka",
+"n": "In the approaches to the Gulf of Nakhodka"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-gulf-of-nakhodka-n5",
+"k": "n",
+"g": [
+[
+133.01333,
+42.16667
+],
+[
+132.94936,
+42.44894
+]
+],
+"n": "Lane (northbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Gulf of Nakhodka"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-gulf-of-nakhodka-b6",
+"k": "b",
+"g": [
+[
+133.03667,
+42.16667
+],
+[
+132.96,
+42.45
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Gulf of Nakhodka",
+"n": "In the approaches to the Gulf of Nakhodka"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-gulf-of-nakhodka-n7",
+"k": "n",
+"g": [
+[
+132.92726,
+42.44881
+],
+[
+132.85834,
+42.16667
+]
+],
+"n": "Lane (southbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Gulf of Nakhodka"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-gulf-of-nakhodka-b8",
+"k": "b",
+"g": [
+[
+132.91667,
+42.45
+],
+[
+132.83667,
+42.16667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Gulf of Nakhodka",
+"n": "In the approaches to the Gulf of Nakhodka"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-gulf-of-nakhodka-n9",
+"k": "n",
+"g": [
+[
+133.12167,
+42.57917
+],
+[
+133.04196,
+42.5853
+],
+[
+132.99633,
+42.6164
+]
+],
+"n": "Lane (westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Gulf of Nakhodka"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-gulf-of-nakhodka-b10",
+"k": "b",
+"g": [
+[
+133.12167,
+42.59167
+],
+[
+133.05,
+42.59167
+],
+[
+133.00333,
+42.62333
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Gulf of Nakhodka",
+"n": "In the approaches to the Gulf of Nakhodka"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-gulf-of-nakhodka-n11",
+"k": "n",
+"g": [
+[
+132.92701,
+42.58
+],
+[
+132.92704,
+42.45
+]
+],
+"n": "Lane (width as published)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Gulf of Nakhodka"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-gulf-of-nakhodka-n12",
+"k": "n",
+"g": [
+[
+132.94962,
+42.45
+],
+[
+132.94965,
+42.58
+]
+],
+"n": "Lane (width as published)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Gulf of Nakhodka"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-gulf-of-nakhodka-n13",
+"k": "n",
+"g": [
+[
+132.96254,
+42.58798
+],
+[
+133.03702,
+42.53924
+],
+[
+133.12167,
+42.5375
+]
+],
+"n": "Lane (width as published)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Gulf of Nakhodka"
 }
 ]
 }

@@ -1450,7 +1450,7 @@
 "n": "In The Approaches To Galveston Bay"
 },
 {
-"id": "m-imo-off-costa-de-matanzas-z1",
+"id": "m-imo-b-ix-15-z1",
 "k": "z",
 "g": [
 [
@@ -1474,11 +1474,11 @@
 22.80667
 ]
 ],
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off Costa De Matanzas",
-"n": "Off Costa De Matanzas"
+"src": "IMO Ships' Routeing, 2025 edition, part B: B-IX/15 (north coast of Cuba)",
+"n": "North coast of Cuba (Ships' Routeing B-IX/15)"
 },
 {
-"id": "m-imo-off-costa-de-matanzas-n2",
+"id": "m-imo-b-ix-15-n2",
 "k": "n",
 "g": [
 [
@@ -1498,11 +1498,11 @@
 22.81923
 ]
 ],
-"n": "Lane for north-westbound traffic is establish",
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off Costa De Matanzas"
+"n": "North coast of Cuba (Ships' Routeing B-IX/15)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: B-IX/15 (north coast of Cuba)"
 },
 {
-"id": "m-imo-off-costa-de-matanzas-b3",
+"id": "m-imo-b-ix-15-b3",
 "k": "b",
 "g": [
 [
@@ -1522,8 +1522,8 @@
 22.83667
 ]
 ],
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off Costa De Matanzas",
-"n": "Off Costa De Matanzas"
+"src": "IMO Ships' Routeing, 2025 edition, part B: B-IX/15 (north coast of Cuba)",
+"n": "North coast of Cuba (Ships' Routeing B-IX/15)"
 },
 {
 "id": "m-imo-off-punta-lucrecia-4s-z1",
@@ -1776,6 +1776,114 @@
 ],
 "src": "IMO Ships' Routeing, 2025 edition, part B: In The Approach To Boston, Massachusetts",
 "n": "In The Approach To Boston, Massachusetts"
+},
+{
+"id": "m-imo-off-new-york-p90",
+"k": "p",
+"g": [
+[
+-73.83167,
+40.575
+],
+[
+-73.79198,
+40.57102
+],
+[
+-73.755,
+40.55937
+],
+[
+-73.72324,
+40.54083
+],
+[
+-73.69888,
+40.51667
+],
+[
+-73.68356,
+40.48853
+],
+[
+-73.67834,
+40.45833
+],
+[
+-73.68356,
+40.42814
+],
+[
+-73.69888,
+40.4
+],
+[
+-73.72324,
+40.37584
+],
+[
+-73.755,
+40.3573
+],
+[
+-73.79198,
+40.34564
+],
+[
+-73.83167,
+40.34167
+],
+[
+-73.87135,
+40.34564
+],
+[
+-73.90833,
+40.3573
+],
+[
+-73.94009,
+40.37584
+],
+[
+-73.96446,
+40.4
+],
+[
+-73.97977,
+40.42814
+],
+[
+-73.985,
+40.45833
+],
+[
+-73.97977,
+40.48853
+],
+[
+-73.96446,
+40.51667
+],
+[
+-73.94009,
+40.54083
+],
+[
+-73.90833,
+40.55937
+],
+[
+-73.87135,
+40.57102
+],
+[
+-73.83167,
+40.575
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York - precautionary area (Ambrose Light)"
 },
 {
 "id": "m-imo-off-ras-al-hadd-z1",
@@ -4898,112 +5006,620 @@
 "n": "Off New York"
 },
 {
-"id": "m-imo-off-new-york-p90",
-"k": "p",
+"id": "m-imo-off-costa-de-matanzas-z1",
+"k": "z",
 "g": [
 [
--73.83167,
-40.575
+-81.13229,
+23.38339
 ],
 [
--73.79198,
-40.57102
+-80.89667,
+23.40834
 ],
 [
--73.755,
-40.55937
+-80.46724,
+23.38335
 ],
 [
--73.72324,
-40.54083
+-80.4661,
+23.39999
 ],
 [
--73.69888,
-40.51667
+-80.89667,
+23.425
 ],
 [
--73.68356,
-40.48853
+-81.13437,
+23.39995
 ],
 [
--73.67834,
-40.45833
-],
-[
--73.68356,
-40.42814
-],
-[
--73.69888,
-40.4
-],
-[
--73.72324,
-40.37584
-],
-[
--73.755,
-40.3573
-],
-[
--73.79198,
-40.34564
-],
-[
--73.83167,
-40.34167
-],
-[
--73.87135,
-40.34564
-],
-[
--73.90833,
-40.3573
-],
-[
--73.94009,
-40.37584
-],
-[
--73.96446,
-40.4
-],
-[
--73.97977,
-40.42814
-],
-[
--73.985,
-40.45833
-],
-[
--73.97977,
-40.48853
-],
-[
--73.96446,
-40.51667
-],
-[
--73.94009,
-40.54083
-],
-[
--73.90833,
-40.55937
-],
-[
--73.87135,
-40.57102
-],
-[
--73.83167,
-40.575
+-81.13229,
+23.38339
 ]
 ],
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
-"n": "Off New York - precautionary area (Ambrose Light)"
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Costa de Matanzas",
+"n": "Off Costa de Matanzas"
+},
+{
+"id": "m-imo-off-costa-de-matanzas-n2",
+"k": "n",
+"g": [
+[
+-80.46305,
+23.41249
+],
+[
+-80.89834,
+23.44167
+],
+[
+-81.13624,
+23.41665
+]
+],
+"n": "Lane (westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Costa de Matanzas"
+},
+{
+"id": "m-imo-off-costa-de-matanzas-b3",
+"k": "b",
+"g": [
+[
+-81.13833,
+23.43333
+],
+[
+-80.9,
+23.45833
+],
+[
+-80.46,
+23.425
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Costa de Matanzas",
+"n": "Off Costa de Matanzas"
+},
+{
+"id": "m-imo-off-costa-de-matanzas-n4",
+"k": "n",
+"g": [
+[
+-81.13115,
+23.36753
+],
+[
+-80.90205,
+23.39128
+],
+[
+-80.46695,
+23.36251
+]
+],
+"n": "Lane (eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Costa de Matanzas"
+},
+{
+"id": "m-imo-off-costa-de-matanzas-b5",
+"k": "b",
+"g": [
+[
+-81.13,
+23.35167
+],
+[
+-80.9,
+23.375
+],
+[
+-80.46667,
+23.34167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off Costa de Matanzas",
+"n": "Off Costa de Matanzas"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-z1",
+"k": "z",
+"g": [
+[
+122.7885,
+37.63667
+],
+[
+122.796,
+37.647
+],
+[
+122.85,
+37.62167
+],
+[
+122.94367,
+37.518
+],
+[
+122.94333,
+37.19333
+],
+[
+122.891,
+37.19333
+],
+[
+122.891,
+37.43483
+],
+[
+122.81133,
+37.54483
+],
+[
+122.7885,
+37.63667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-z2",
+"k": "z",
+"g": [
+[
+122.73846,
+37.51135
+],
+[
+122.80732,
+37.41865
+],
+[
+122.80708,
+37.19333
+],
+[
+122.84892,
+37.19333
+],
+[
+122.84868,
+37.42435
+],
+[
+122.77488,
+37.52799
+],
+[
+122.73846,
+37.51135
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-z3",
+"k": "z",
+"g": [
+[
+122.81676,
+37.67583
+],
+[
+122.87076,
+37.65049
+],
+[
+122.89224,
+37.67917
+],
+[
+122.83824,
+37.70451
+],
+[
+122.81676,
+37.67583
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-z4",
+"k": "z",
+"g": [
+[
+123.09051,
+37.54763
+],
+[
+123.14668,
+37.52146
+],
+[
+123.16798,
+37.5502
+],
+[
+123.11183,
+37.57637
+],
+[
+123.09051,
+37.54763
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-z5",
+"k": "z",
+"g": [
+[
+122.98516,
+37.518
+],
+[
+122.98525,
+37.19333
+],
+[
+123.02709,
+37.19333
+],
+[
+123.02718,
+37.518
+],
+[
+122.98516,
+37.518
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-l6",
+"k": "l",
+"g": [
+[
+122.85933,
+37.73333
+],
+[
+122.91267,
+37.70817
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-l7",
+"k": "l",
+"g": [
+[
+123.06933,
+37.519
+],
+[
+123.1255,
+37.49267
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-l8",
+"k": "l",
+"g": [
+[
+123.13233,
+37.6055
+],
+[
+123.18833,
+37.57933
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-l9",
+"k": "l",
+"g": [
+[
+123.06933,
+37.519
+],
+[
+123.069,
+37.19333
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-n10",
+"k": "n",
+"g": [
+[
+122.72031,
+37.50309
+],
+[
+122.78624,
+37.40816
+],
+[
+122.78612,
+37.19333
+]
+],
+"n": "Lane (southbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-b11",
+"k": "b",
+"g": [
+[
+122.70217,
+37.49483
+],
+[
+122.76517,
+37.40817
+],
+[
+122.76517,
+37.19333
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-n12",
+"k": "n",
+"g": [
+[
+122.86996,
+37.19333
+],
+[
+122.86984,
+37.42959
+],
+[
+122.7931,
+37.53641
+]
+],
+"n": "Lane (northbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-b13",
+"k": "b",
+"g": [
+[
+122.81133,
+37.54483
+],
+[
+122.891,
+37.43483
+],
+[
+122.891,
+37.19333
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-n14",
+"k": "n",
+"g": [
+[
+122.80668,
+37.66127
+],
+[
+122.86038,
+37.63608
+]
+],
+"n": "Lane (south-eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-b15",
+"k": "b",
+"g": [
+[
+122.796,
+37.647
+],
+[
+122.85,
+37.62167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-n16",
+"k": "n",
+"g": [
+[
+122.90197,
+37.6939
+],
+[
+122.84878,
+37.71892
+]
+],
+"n": "Lane (north-westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-b17",
+"k": "b",
+"g": [
+[
+122.85933,
+37.73333
+],
+[
+122.91267,
+37.70817
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-n18",
+"k": "n",
+"g": [
+[
+123.07993,
+37.53331
+],
+[
+123.13609,
+37.50706
+]
+],
+"n": "Lane (south-eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-b19",
+"k": "b",
+"g": [
+[
+123.06933,
+37.519
+],
+[
+123.1255,
+37.49267
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-n20",
+"k": "n",
+"g": [
+[
+123.17768,
+37.56498
+],
+[
+123.12208,
+37.59094
+]
+],
+"n": "Lane (north-westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-b21",
+"k": "b",
+"g": [
+[
+123.13233,
+37.6055
+],
+[
+123.18833,
+37.57933
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-n22",
+"k": "n",
+"g": [
+[
+122.96442,
+37.518
+],
+[
+122.96429,
+37.19333
+]
+],
+"n": "Lane (southbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-b23",
+"k": "b",
+"g": [
+[
+122.94367,
+37.518
+],
+[
+122.94333,
+37.19333
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-n24",
+"k": "n",
+"g": [
+[
+123.04805,
+37.19333
+],
+[
+123.07993,
+37.53331
+]
+],
+"n": "Lane (northbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-waters-off-chengshan-jiao-promontory-b25",
+"k": "b",
+"g": [
+[
+123.06933,
+37.519
+],
+[
+123.069,
+37.19333
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
+"n": "In the waters off Chengshan Jiao Promontory"
 }
 ]
 }

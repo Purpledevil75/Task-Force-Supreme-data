@@ -104,13 +104,40 @@ def helcom():
     print('helcom lines', len(out))
     return out
 
+FI_WFS = 'https://avoinapi.vaylapilvi.fi/vaylatiedot/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=vesivaylatiedot:vesivaylat_vl%d&outputFormat=application/json&srsName=EPSG:4326'
+def finland():
+    """Finland: merchant fairways of the Finnish Transport Infrastructure Agency (Väylävirasto) fairway register, classes
+    VL1 (main) and VL2 (2nd class), CC BY 4.0. The open WFS answers 500 to cloud runners, so the GeoJSON is kept in
+    fairways/fi/ (downloaded from the WFS on 2026-12-23) and the live service is tried first."""
+    out = []
+    for k in (1, 2):
+        d = None
+        try: d = json.loads(get(FI_WFS % k))
+        except Exception as e: print('FI live', k, repr(e)[:120])
+        if not d or not d.get('features'): d = json.load(open('fairways/fi/vesivaylat_vl%d.json' % k))
+        for f in d['features']:
+            g, p = f.get('geometry'), f.get('properties') or {}
+            if not g: continue
+            L = g['coordinates'] if g['type'] == 'MultiLineString' else [g['coordinates']] if g['type'] == 'LineString' else []
+            dep = p.get('mitoitussyvays')
+            try: dep = float(str(dep).replace(',', '.')) if dep not in (None, '') else None
+            except ValueError: dep = None
+            for c in L:
+                s = dp(c, 0.0009)
+                if len(s) >= 2:
+                    o = {'s': 'FI', 't': 'VL%d' % k, 'n': (p.get('nimifi') or '')[:40], 'c': [[round(x, 5), round(y, 5)] for x, y in s]}
+                    if dep: o['d'] = dep
+                    out.append(o)
+    print('finland lines', len(out))
+    return out
+
 if __name__ == '__main__':
     L = norway()
-    for f in (usa, helcom):
+    for f in (usa, helcom, finland):
         try: L += f()
         except Exception as e: print('FAILED', f.__name__, repr(e))
     os.makedirs('fairways', exist_ok=True)
-    json.dump({'source': 'NO: Kystverket, Hovedled og biled; US: USACE / BTS National Waterway Network (NTAD); HELCOM: deep water and recommended routes (Mariners Routeing Guide for the Baltic Sea)',
-               'license': 'NO: NLOD 2.0; US: public domain; HELCOM: free use with source cited', 'built': datetime.date.today().isoformat(), 'lines': L},
+    json.dump({'source': 'NO: Kystverket, Hovedled og biled; US: USACE / BTS National Waterway Network (NTAD); HELCOM: deep water and recommended routes (Mariners Routeing Guide for the Baltic Sea); FI: Väylävirasto fairway register, merchant fairways VL1/VL2',
+               'license': 'NO: NLOD 2.0; US: public domain; HELCOM: free use with source cited; FI: CC BY 4.0 (Väylävirasto)', 'built': datetime.date.today().isoformat(), 'lines': L},
               open('fairways/fairways.json', 'w'), separators=(',', ':'))
     print('size', os.path.getsize('fairways/fairways.json'))

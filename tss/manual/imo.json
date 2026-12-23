@@ -5916,6 +5916,378 @@
 ],
 "src": "IMO Ships' Routeing, 2025 edition, part B: Off the Ostrovnoi Point",
 "n": "Off the Ostrovnoi Point"
+},
+{
+"id": "m-imo-in-the-sunda-strait-z1",
+"k": "z",
+"g": [
+[
+105.85517,
+-5.81483
+],
+[
+105.85967,
+-5.81767
+],
+[
+105.836,
+-5.85567
+],
+[
+105.8315,
+-5.85283
+],
+[
+105.85517,
+-5.81483
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Sunda Strait",
+"n": "In the Sunda Strait"
+},
+{
+"id": "m-imo-in-the-sunda-strait-l2",
+"k": "l",
+"g": [
+[
+105.80933,
+-5.89417
+],
+[
+105.77433,
+-5.95067
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Sunda Strait",
+"n": "In the Sunda Strait"
+},
+{
+"id": "m-imo-in-the-sunda-strait-n3",
+"k": "n",
+"g": [
+[
+105.84409,
+-5.86067
+],
+[
+105.86764,
+-5.82272
+]
+],
+"n": "Lane (north-eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Sunda Strait"
+},
+{
+"id": "m-imo-in-the-sunda-strait-b4",
+"k": "b",
+"g": [
+[
+105.87567,
+-5.82767
+],
+[
+105.85217,
+-5.86567
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Sunda Strait",
+"n": "In the Sunda Strait"
+},
+{
+"id": "m-imo-in-the-sunda-strait-n5",
+"k": "n",
+"g": [
+[
+105.84716,
+-5.80993
+],
+[
+105.82342,
+-5.84782
+]
+],
+"n": "Lane (south-westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Sunda Strait"
+},
+{
+"id": "m-imo-in-the-sunda-strait-b6",
+"k": "b",
+"g": [
+[
+105.83917,
+-5.805
+],
+[
+105.81533,
+-5.84283
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Sunda Strait",
+"n": "In the Sunda Strait"
+},
+{
+"id": "m-imo-in-the-sunda-strait-n7",
+"k": "n",
+"g": [
+[
+105.7815,
+-5.95667
+],
+[
+105.80279,
+-5.91449
+],
+[
+105.81375,
+-5.89683
+]
+],
+"n": "Lane (north-eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Sunda Strait"
+},
+{
+"id": "m-imo-in-the-sunda-strait-b8",
+"k": "b",
+"g": [
+[
+105.81817,
+-5.8995
+],
+[
+105.80717,
+-5.91717
+],
+[
+105.78867,
+-5.96267
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Sunda Strait",
+"n": "In the Sunda Strait"
+},
+{
+"id": "m-imo-in-the-sunda-strait-n9",
+"k": "n",
+"g": [
+[
+105.80517,
+-5.89159
+],
+[
+105.79405,
+-5.90942
+],
+[
+105.76671,
+-5.9447
+]
+],
+"n": "Lane (south-westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Sunda Strait"
+},
+{
+"id": "m-imo-in-the-sunda-strait-b10",
+"k": "b",
+"g": [
+[
+105.801,
+-5.889
+],
+[
+105.78983,
+-5.90683
+],
+[
+105.7585,
+-5.93967
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Sunda Strait",
+"n": "In the Sunda Strait"
+},
+{
+"id": "m-imo-in-the-lombok-strait-z1",
+"k": "z",
+"g": [
+[
+115.872,
+-8.31217
+],
+[
+115.8805,
+-8.31567
+],
+[
+115.8545,
+-8.3905
+],
+[
+115.846,
+-8.38733
+],
+[
+115.872,
+-8.31217
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Lombok Strait",
+"n": "In the Lombok Strait"
+},
+{
+"id": "m-imo-in-the-lombok-strait-z2",
+"k": "z",
+"g": [
+[
+115.82683,
+-8.47017
+],
+[
+115.81833,
+-8.46683
+],
+[
+115.77683,
+-8.58683
+],
+[
+115.78533,
+-8.59
+],
+[
+115.82683,
+-8.47017
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Lombok Strait",
+"n": "In the Lombok Strait"
+},
+{
+"id": "m-imo-in-the-lombok-strait-n3",
+"k": "n",
+"g": [
+[
+115.87358,
+-8.39766
+],
+[
+115.89887,
+-8.32493
+]
+],
+"n": "Lane (northbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Lombok Strait"
+},
+{
+"id": "m-imo-in-the-lombok-strait-b4",
+"k": "b",
+"g": [
+[
+115.91817,
+-8.3315
+],
+[
+115.89267,
+-8.40483
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Lombok Strait",
+"n": "In the Lombok Strait"
+},
+{
+"id": "m-imo-in-the-lombok-strait-n5",
+"k": "n",
+"g": [
+[
+115.853,
+-8.30475
+],
+[
+115.82707,
+-8.3794
+]
+],
+"n": "Lane (southbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Lombok Strait"
+},
+{
+"id": "m-imo-in-the-lombok-strait-b6",
+"k": "b",
+"g": [
+[
+115.834,
+-8.29733
+],
+[
+115.80767,
+-8.37283
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Lombok Strait",
+"n": "In the Lombok Strait"
+},
+{
+"id": "m-imo-in-the-lombok-strait-n7",
+"k": "n",
+"g": [
+[
+115.8045,
+-8.59708
+],
+[
+115.84562,
+-8.47843
+]
+],
+"n": "Lane (northbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Lombok Strait"
+},
+{
+"id": "m-imo-in-the-lombok-strait-b8",
+"k": "b",
+"g": [
+[
+115.865,
+-8.485
+],
+[
+115.82367,
+-8.60417
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Lombok Strait",
+"n": "In the Lombok Strait"
+},
+{
+"id": "m-imo-in-the-lombok-strait-n9",
+"k": "n",
+"g": [
+[
+115.79933,
+-8.45941
+],
+[
+115.75785,
+-8.57921
+]
+],
+"n": "Lane (southbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Lombok Strait"
+},
+{
+"id": "m-imo-in-the-lombok-strait-b10",
+"k": "b",
+"g": [
+[
+115.78033,
+-8.452
+],
+[
+115.7385,
+-8.57267
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the Lombok Strait",
+"n": "In the Lombok Strait"
 }
 ]
 }

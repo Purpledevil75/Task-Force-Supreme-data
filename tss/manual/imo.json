@@ -5620,6 +5620,302 @@
 ],
 "src": "IMO Ships' Routeing, 2025 edition, part B: In the waters off Chengshan Jiao Promontory",
 "n": "In the waters off Chengshan Jiao Promontory"
+},
+{
+"id": "m-imo-in-the-approaches-to-portland-maine-z1",
+"k": "z",
+"g": [
+[
+-69.98954,
+43.49503
+],
+[
+-69.54836,
+43.3967
+],
+[
+-69.54164,
+43.41264
+],
+[
+-69.9828,
+43.51097
+],
+[
+-69.98954,
+43.49503
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Portland, Maine",
+"n": "In the approaches to Portland, Maine"
+},
+{
+"id": "m-imo-in-the-approaches-to-portland-maine-z2",
+"k": "z",
+"g": [
+[
+-70.06892,
+43.44744
+],
+[
+-69.92669,
+43.12776
+],
+[
+-69.90497,
+43.1329
+],
+[
+-70.04708,
+43.45256
+],
+[
+-70.06892,
+43.44744
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Portland, Maine",
+"n": "In the approaches to Portland, Maine"
+},
+{
+"id": "m-imo-in-the-approaches-to-portland-maine-n3",
+"k": "n",
+"g": [
+[
+-69.99461,
+43.48309
+],
+[
+-69.55341,
+43.38475
+]
+],
+"n": "Lane (width as published)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Portland, Maine"
+},
+{
+"id": "m-imo-in-the-approaches-to-portland-maine-n4",
+"k": "n",
+"g": [
+[
+-69.53659,
+43.42459
+],
+[
+-69.97773,
+43.52291
+]
+],
+"n": "Lane (width as published)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Portland, Maine"
+},
+{
+"id": "m-imo-in-the-approaches-to-portland-maine-n5",
+"k": "n",
+"g": [
+[
+-70.08531,
+43.4436
+],
+[
+-69.94298,
+43.1239
+]
+],
+"n": "Lane (width as published)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Portland, Maine"
+},
+{
+"id": "m-imo-in-the-approaches-to-portland-maine-n6",
+"k": "n",
+"g": [
+[
+-69.88868,
+43.13676
+],
+[
+-70.03069,
+43.4564
+]
+],
+"n": "Lane (width as published)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Portland, Maine"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-cape-fear-river-z1",
+"k": "z",
+"g": [
+[
+-78.08017,
+33.749
+],
+[
+-78.161,
+33.54583
+],
+[
+-78.245,
+33.575
+],
+[
+-78.083,
+33.75183
+],
+[
+-78.08017,
+33.749
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Cape Fear River",
+"n": "In the approaches to the Cape Fear River"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-cape-fear-river-n2",
+"k": "n",
+"g": [
+[
+-78.12739,
+33.55345
+],
+[
+-78.07232,
+33.74228
+]
+],
+"n": "Lane (northbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Cape Fear River"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-cape-fear-river-b3",
+"k": "b",
+"g": [
+[
+-78.09983,
+33.54583
+],
+[
+-78.06283,
+33.73967
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Cape Fear River",
+"n": "In the approaches to the Cape Fear River"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-cape-fear-river-n4",
+"k": "n",
+"g": [
+[
+-78.08658,
+33.7595
+],
+[
+-78.2725,
+33.58934
+]
+],
+"n": "Lane (south-westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Cape Fear River"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-cape-fear-river-b5",
+"k": "b",
+"g": [
+[
+-78.3,
+33.60367
+],
+[
+-78.09017,
+33.76717
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the Cape Fear River",
+"n": "In the approaches to the Cape Fear River"
+},
+{
+"id": "m-imo-off-the-ostrovnoi-point-z1",
+"k": "z",
+"g": [
+[
+133.29167,
+42.58667
+],
+[
+133.33333,
+42.6
+],
+[
+133.40667,
+42.58667
+],
+[
+133.30833,
+42.55667
+],
+[
+133.29167,
+42.58667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off the Ostrovnoi Point",
+"n": "Off the Ostrovnoi Point"
+},
+{
+"id": "m-imo-off-the-ostrovnoi-point-z2",
+"k": "z",
+"g": [
+[
+133.44167,
+42.63833
+],
+[
+133.76167,
+42.74333
+],
+[
+133.78,
+42.71333
+],
+[
+133.51333,
+42.62333
+],
+[
+133.44167,
+42.63833
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off the Ostrovnoi Point",
+"n": "Off the Ostrovnoi Point"
+},
+{
+"id": "m-imo-off-the-ostrovnoi-point-z3",
+"k": "z",
+"g": [
+[
+133.33333,
+42.525
+],
+[
+133.47667,
+42.575
+],
+[
+133.7,
+42.535
+],
+[
+133.67333,
+42.46333
+],
+[
+133.33333,
+42.525
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off the Ostrovnoi Point",
+"n": "Off the Ostrovnoi Point"
 }
 ]
 }

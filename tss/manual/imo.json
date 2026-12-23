@@ -1298,406 +1298,6 @@
 "n": "In The Approaches To Narragansett Bay, Rhode Island,"
 },
 {
-"id": "m-imo-off-new-york-z1",
-"k": "z",
-"g": [
-[
--73.08283,
-40.4055
-],
-[
--73.19167,
-40.40333
-],
-[
--73.68217,
-40.43333
-],
-[
--73.67917,
-40.45
-],
-[
--73.08283,
-40.4055
-]
-],
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
-"n": "Off New York"
-},
-{
-"id": "m-imo-off-new-york-z2",
-"k": "z",
-"g": [
-[
--73.29883,
-40.05167
-],
-[
--73.37883,
-40.10833
-],
-[
--73.72583,
-40.37417
-],
-[
--73.71167,
-40.38667
-],
-[
--73.29883,
-40.05167
-]
-],
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
-"n": "Off New York"
-},
-{
-"id": "m-imo-off-new-york-z3",
-"k": "z",
-"g": [
-[
--73.8,
-39.76167
-],
-[
--73.8055,
-40.34383
-],
-[
--73.7845,
-40.34783
-],
-[
--73.73333,
-39.76167
-],
-[
--73.8,
-39.76167
-]
-],
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
-"n": "Off New York"
-},
-{
-"id": "m-imo-off-new-york-p4",
-"k": "p",
-"g": [
-[
--73.83167,
-40.575
-],
-[
--73.79198,
-40.57102
-],
-[
--73.755,
-40.55937
-],
-[
--73.72325,
-40.54083
-],
-[
--73.69888,
-40.51666
-],
-[
--73.68356,
-40.48853
-],
-[
--73.67834,
-40.45833
-],
-[
--73.68356,
-40.42813
-],
-[
--73.69888,
-40.4
-],
-[
--73.72325,
-40.37583
-],
-[
--73.755,
-40.35729
-],
-[
--73.79198,
-40.34564
-],
-[
--73.83167,
-40.34166
-],
-[
--73.87136,
-40.34564
-],
-[
--73.90834,
-40.35729
-],
-[
--73.94009,
-40.37583
-],
-[
--73.96446,
-40.4
-],
-[
--73.97978,
-40.42813
-],
-[
--73.985,
-40.45833
-],
-[
--73.97978,
-40.48853
-],
-[
--73.96446,
-40.51666
-],
-[
--73.94009,
-40.54083
-],
-[
--73.90834,
-40.55937
-],
-[
--73.87136,
-40.57102
-],
-[
--73.83167,
-40.575
-]
-],
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
-"n": "Off New York"
-},
-{
-"id": "m-imo-off-new-york-n5",
-"k": "n",
-"g": [
-[
--73.09103,
-40.47279
-],
-[
--73.19954,
-40.47573
-]
-],
-"n": "Lane for westbound traffic is established bet",
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
-},
-{
-"id": "m-imo-off-new-york-b6",
-"k": "b",
-"g": [
-[
--73.0825,
-40.53883
-],
-[
--73.19167,
-40.53667
-]
-],
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
-"n": "Off New York"
-},
-{
-"id": "m-imo-off-new-york-n7",
-"k": "n",
-"g": [
-[
--73.68542,
-40.42542
-],
-[
--73.19167,
-40.36167
-],
-[
--73.08426,
-40.36381
-]
-],
-"n": "Lane for eastbound traffic is established bet",
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
-},
-{
-"id": "m-imo-off-new-york-b8",
-"k": "b",
-"g": [
-[
--73.68867,
-40.4175
-],
-[
--73.19167,
-40.32
-],
-[
--73.08283,
-40.32217
-]
-],
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
-"n": "Off New York"
-},
-{
-"id": "m-imo-off-new-york-n9",
-"k": "n",
-"g": [
-[
--73.24434,
-40.10419
-],
-[
--73.70558,
-40.3935
-]
-],
-"n": "Lane for north-westbound traffic is establish",
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
-},
-{
-"id": "m-imo-off-new-york-b10",
-"k": "b",
-"g": [
-[
--73.18117,
-40.14967
-],
-[
--73.6995,
-40.40033
-]
-],
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
-"n": "Off New York"
-},
-{
-"id": "m-imo-off-new-york-n11",
-"k": "n",
-"g": [
-[
--73.73417,
-40.36892
-],
-[
--73.41544,
-40.07734
-],
-[
--73.33567,
-40.02108
-]
-],
-"n": "Lane for south-eastbound traffic is establish",
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
-},
-{
-"id": "m-imo-off-new-york-b12",
-"k": "b",
-"g": [
-[
--73.7425,
-40.36367
-],
-[
--73.4525,
-40.04667
-],
-[
--73.3725,
-39.9905
-]
-],
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
-"n": "Off New York"
-},
-{
-"id": "m-imo-off-new-york-n13",
-"k": "n",
-"g": [
-[
--73.68083,
-39.76167
-],
-[
--73.77433,
-40.351
-]
-],
-"n": "Lane for northbound traffic is established be",
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
-},
-{
-"id": "m-imo-off-new-york-b14",
-"k": "b",
-"g": [
-[
--73.62833,
-39.76167
-],
-[
--73.76417,
-40.35417
-]
-],
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
-"n": "Off New York"
-},
-{
-"id": "m-imo-off-new-york-n15",
-"k": "n",
-"g": [
-[
--73.81649,
-40.34223
-],
-[
--73.85334,
-39.76197
-]
-],
-"n": "Lane for southbound traffic is established be",
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
-},
-{
-"id": "m-imo-off-new-york-b16",
-"k": "b",
-"g": [
-[
--73.8275,
-40.34217
-],
-[
--73.90667,
-39.76167
-]
-],
-"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
-"n": "Off New York"
-},
-{
 "id": "m-imo-in-the-approaches-to-galveston-bay-z1",
 "k": "z",
 "g": [
@@ -4884,6 +4484,526 @@
 ],
 "n": "Lane (width as published)",
 "src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Concepcion Bay"
+},
+{
+"id": "m-imo-off-new-york-z1",
+"k": "z",
+"g": [
+[
+-69.24717,
+40.47917
+],
+[
+-70.2295,
+40.46033
+],
+[
+-70.23333,
+40.51033
+],
+[
+-69.2495,
+40.52917
+],
+[
+-69.24717,
+40.47917
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-z2",
+"k": "z",
+"g": [
+[
+-73.08283,
+40.4055
+],
+[
+-73.19167,
+40.40333
+],
+[
+-73.68217,
+40.43333
+],
+[
+-73.67917,
+40.45
+],
+[
+-73.19167,
+40.45333
+],
+[
+-73.0825,
+40.4555
+],
+[
+-73.08283,
+40.4055
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-z3",
+"k": "z",
+"g": [
+[
+-73.29883,
+40.05167
+],
+[
+-73.37883,
+40.10833
+],
+[
+-73.72583,
+40.37417
+],
+[
+-73.71167,
+40.38667
+],
+[
+-73.335,
+40.14533
+],
+[
+-73.29883,
+40.05167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-z4",
+"k": "z",
+"g": [
+[
+-73.8,
+39.76167
+],
+[
+-73.8055,
+40.34383
+],
+[
+-73.7845,
+40.34783
+],
+[
+-73.73333,
+39.76167
+],
+[
+-73.8,
+39.76167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-n5",
+"k": "n",
+"g": [
+[
+-69.25145,
+40.57083
+],
+[
+-70.23445,
+40.552
+]
+],
+"n": "Lane (westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
+},
+{
+"id": "m-imo-off-new-york-b6",
+"k": "b",
+"g": [
+[
+-69.25283,
+40.6125
+],
+[
+-70.23583,
+40.59367
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-n7",
+"k": "n",
+"g": [
+[
+-70.22805,
+40.41867
+],
+[
+-69.2455,
+40.4375
+]
+],
+"n": "Lane (eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
+},
+{
+"id": "m-imo-off-new-york-b8",
+"k": "b",
+"g": [
+[
+-70.22667,
+40.377
+],
+[
+-69.24383,
+40.39583
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-n9",
+"k": "n",
+"g": [
+[
+-73.0825,
+40.49716
+],
+[
+-73.19024,
+40.49503
+],
+[
+-73.67873,
+40.45834
+]
+],
+"n": "Lane (westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
+},
+{
+"id": "m-imo-off-new-york-b10",
+"k": "b",
+"g": [
+[
+-73.0825,
+40.53883
+],
+[
+-73.19167,
+40.53667
+],
+[
+-73.67883,
+40.46667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-n11",
+"k": "n",
+"g": [
+[
+-73.68542,
+40.42542
+],
+[
+-73.19167,
+40.36167
+],
+[
+-73.08426,
+40.36381
+]
+],
+"n": "Lane (eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
+},
+{
+"id": "m-imo-off-new-york-b12",
+"k": "b",
+"g": [
+[
+-73.68867,
+40.4175
+],
+[
+-73.19167,
+40.32
+],
+[
+-73.08283,
+40.32217
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-n13",
+"k": "n",
+"g": [
+[
+-73.25269,
+40.13353
+],
+[
+-73.29809,
+40.17616
+],
+[
+-73.70558,
+40.3935
+]
+],
+"n": "Lane (north-westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
+},
+{
+"id": "m-imo-off-new-york-b14",
+"k": "b",
+"g": [
+[
+-73.18117,
+40.14967
+],
+[
+-73.26117,
+40.207
+],
+[
+-73.6995,
+40.40033
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-n15",
+"k": "n",
+"g": [
+[
+-73.73417,
+40.36892
+],
+[
+-73.41544,
+40.07734
+],
+[
+-73.33567,
+40.02108
+]
+],
+"n": "Lane (south-eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
+},
+{
+"id": "m-imo-off-new-york-b16",
+"k": "b",
+"g": [
+[
+-73.7425,
+40.36367
+],
+[
+-73.4525,
+40.04667
+],
+[
+-73.3725,
+39.9905
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-n17",
+"k": "n",
+"g": [
+[
+-73.68083,
+39.76167
+],
+[
+-73.77433,
+40.351
+]
+],
+"n": "Lane (northbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
+},
+{
+"id": "m-imo-off-new-york-b18",
+"k": "b",
+"g": [
+[
+-73.62833,
+39.76167
+],
+[
+-73.76417,
+40.35417
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-n19",
+"k": "n",
+"g": [
+[
+-73.81649,
+40.34223
+],
+[
+-73.85334,
+39.76197
+]
+],
+"n": "Lane (southbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York"
+},
+{
+"id": "m-imo-off-new-york-b20",
+"k": "b",
+"g": [
+[
+-73.8275,
+40.34217
+],
+[
+-73.90667,
+39.76167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York"
+},
+{
+"id": "m-imo-off-new-york-p90",
+"k": "p",
+"g": [
+[
+-73.83167,
+40.575
+],
+[
+-73.79198,
+40.57102
+],
+[
+-73.755,
+40.55937
+],
+[
+-73.72324,
+40.54083
+],
+[
+-73.69888,
+40.51667
+],
+[
+-73.68356,
+40.48853
+],
+[
+-73.67834,
+40.45833
+],
+[
+-73.68356,
+40.42814
+],
+[
+-73.69888,
+40.4
+],
+[
+-73.72324,
+40.37584
+],
+[
+-73.755,
+40.3573
+],
+[
+-73.79198,
+40.34564
+],
+[
+-73.83167,
+40.34167
+],
+[
+-73.87135,
+40.34564
+],
+[
+-73.90833,
+40.3573
+],
+[
+-73.94009,
+40.37584
+],
+[
+-73.96446,
+40.4
+],
+[
+-73.97977,
+40.42814
+],
+[
+-73.985,
+40.45833
+],
+[
+-73.97977,
+40.48853
+],
+[
+-73.96446,
+40.51667
+],
+[
+-73.94009,
+40.54083
+],
+[
+-73.90833,
+40.55937
+],
+[
+-73.87135,
+40.57102
+],
+[
+-73.83167,
+40.575
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: Off New York",
+"n": "Off New York - precautionary area (Ambrose Light)"
 }
 ]
 }

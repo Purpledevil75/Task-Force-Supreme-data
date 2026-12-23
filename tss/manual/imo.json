@@ -3312,6 +3312,614 @@
 ],
 "src": "IMO Ships' Routeing, 2025 edition, part B: In the approach to Boston, Massachusetts",
 "n": "In the approach to Boston, Massachusetts"
+},
+{
+"id": "m-imo-in-the-approaches-to-salina-cruz-z1",
+"k": "z",
+"g": [
+[
+-95.23783,
+16.10383
+],
+[
+-95.31667,
+15.97383
+],
+[
+-95.29117,
+15.96167
+],
+[
+-95.2305,
+16.1
+],
+[
+-95.23783,
+16.10383
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Salina Cruz",
+"n": "In the approaches to Salina Cruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-salina-cruz-z2",
+"k": "z",
+"g": [
+[
+-95.195,
+16.09583
+],
+[
+-95.195,
+15.945
+],
+[
+-95.18383,
+15.945
+],
+[
+-95.18383,
+16.09583
+],
+[
+-95.195,
+16.09583
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Salina Cruz",
+"n": "In the approaches to Salina Cruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-salina-cruz-n3",
+"k": "n",
+"g": [
+[
+-95.24142,
+16.10608
+],
+[
+-95.32814,
+15.98224
+]
+],
+"n": "Lane (south-westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Salina Cruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-salina-cruz-b4",
+"k": "b",
+"g": [
+[
+-95.245,
+16.10833
+],
+[
+-95.3405,
+15.98917
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Salina Cruz",
+"n": "In the approaches to Salina Cruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-salina-cruz-n5",
+"k": "n",
+"g": [
+[
+-95.27734,
+15.95784
+],
+[
+-95.2265,
+16.09875
+]
+],
+"n": "Lane (north-eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Salina Cruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-salina-cruz-b6",
+"k": "b",
+"g": [
+[
+-95.26417,
+15.9525
+],
+[
+-95.2225,
+16.0975
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Salina Cruz",
+"n": "In the approaches to Salina Cruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-salina-cruz-n7",
+"k": "n",
+"g": [
+[
+-95.20359,
+16.09583
+],
+[
+-95.20359,
+15.945
+]
+],
+"n": "Lane (southbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Salina Cruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-salina-cruz-b8",
+"k": "b",
+"g": [
+[
+-95.21217,
+16.09583
+],
+[
+-95.21217,
+15.945
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Salina Cruz",
+"n": "In the approaches to Salina Cruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-salina-cruz-n9",
+"k": "n",
+"g": [
+[
+-95.17525,
+15.945
+],
+[
+-95.17525,
+16.09583
+]
+],
+"n": "Lane (northbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Salina Cruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-salina-cruz-b10",
+"k": "b",
+"g": [
+[
+-95.16667,
+15.945
+],
+[
+-95.16667,
+16.09583
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Salina Cruz",
+"n": "In the approaches to Salina Cruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-veracruz-z1",
+"k": "z",
+"g": [
+[
+-95.75,
+19.23333
+],
+[
+-95.8905,
+19.23333
+],
+[
+-95.8905,
+19.20833
+],
+[
+-95.75,
+19.20833
+],
+[
+-95.75,
+19.23333
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the port of Veracruz",
+"n": "In the approaches to the port of Veracruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-veracruz-z2",
+"k": "z",
+"g": [
+[
+-95.75,
+19.19167
+],
+[
+-95.8905,
+19.19167
+],
+[
+-95.8905,
+19.18167
+],
+[
+-95.77667,
+19.18167
+],
+[
+-95.75,
+19.19167
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the port of Veracruz",
+"n": "In the approaches to the port of Veracruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-veracruz-z3",
+"k": "z",
+"g": [
+[
+-95.99367,
+19.31667
+],
+[
+-95.99367,
+19.25
+],
+[
+-95.9675,
+19.25
+],
+[
+-95.9675,
+19.31667
+],
+[
+-95.99367,
+19.31667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the port of Veracruz",
+"n": "In the approaches to the port of Veracruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-veracruz-n4",
+"k": "n",
+"g": [
+[
+-95.75,
+19.24583
+],
+[
+-95.8905,
+19.24166
+]
+],
+"n": "Lane (westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the port of Veracruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-veracruz-b5",
+"k": "b",
+"g": [
+[
+-95.75,
+19.25833
+],
+[
+-95.8905,
+19.25
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the port of Veracruz",
+"n": "In the approaches to the port of Veracruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-veracruz-n6",
+"k": "n",
+"g": [
+[
+-96.00225,
+19.31667
+],
+[
+-96.00225,
+19.25
+]
+],
+"n": "Lane (southbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the port of Veracruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-veracruz-b7",
+"k": "b",
+"g": [
+[
+-96.01083,
+19.31667
+],
+[
+-96.01083,
+19.25
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the port of Veracruz",
+"n": "In the approaches to the port of Veracruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-veracruz-n8",
+"k": "n",
+"g": [
+[
+-95.95875,
+19.25
+],
+[
+-95.95875,
+19.31667
+]
+],
+"n": "Lane (northbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the port of Veracruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-veracruz-b9",
+"k": "b",
+"g": [
+[
+-95.95,
+19.25
+],
+[
+-95.95,
+19.31667
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the port of Veracruz",
+"n": "In the approaches to the port of Veracruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-the-port-of-veracruz-n10",
+"k": "n",
+"g": [
+[
+-95.8905,
+19.2
+],
+[
+-95.75,
+19.2
+]
+],
+"n": "Lane between the separation zones",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to the port of Veracruz"
+},
+{
+"id": "m-imo-in-the-approaches-to-puerto-pisco-z1",
+"k": "z",
+"g": [
+[
+-76.31433,
+-13.60983
+],
+[
+-76.30417,
+-13.68717
+],
+[
+-76.3005,
+-13.68733
+],
+[
+-76.31067,
+-13.60983
+],
+[
+-76.31433,
+-13.60983
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Puerto Pisco",
+"n": "In the approaches to Puerto Pisco"
+},
+{
+"id": "m-imo-in-the-approaches-to-puerto-pisco-z2",
+"k": "z",
+"g": [
+[
+-76.30217,
+-13.70183
+],
+[
+-76.29667,
+-13.74567
+],
+[
+-76.29283,
+-13.74567
+],
+[
+-76.2985,
+-13.702
+],
+[
+-76.30217,
+-13.70183
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Puerto Pisco",
+"n": "In the approaches to Puerto Pisco"
+},
+{
+"id": "m-imo-in-the-approaches-to-puerto-pisco-z3",
+"k": "z",
+"g": [
+[
+-76.30883,
+-13.69217
+],
+[
+-76.30833,
+-13.69583
+],
+[
+-76.4165,
+-13.688
+],
+[
+-76.4165,
+-13.68433
+],
+[
+-76.30883,
+-13.69217
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Puerto Pisco",
+"n": "In the approaches to Puerto Pisco"
+},
+{
+"id": "m-imo-in-the-approaches-to-puerto-pisco-n4",
+"k": "n",
+"g": [
+[
+-76.29017,
+-13.74567
+],
+[
+-76.30796,
+-13.61016
+]
+],
+"n": "Lane (northbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Puerto Pisco"
+},
+{
+"id": "m-imo-in-the-approaches-to-puerto-pisco-b5",
+"k": "b",
+"g": [
+[
+-76.30533,
+-13.60983
+],
+[
+-76.2875,
+-13.74567
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Puerto Pisco",
+"n": "In the approaches to Puerto Pisco"
+},
+{
+"id": "m-imo-in-the-approaches-to-puerto-pisco-n6",
+"k": "n",
+"g": [
+[
+-76.317,
+-13.60983
+],
+[
+-76.307,
+-13.68634
+],
+[
+-76.30492,
+-13.70158
+],
+[
+-76.29946,
+-13.74535
+]
+],
+"n": "Lane (southbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Puerto Pisco"
+},
+{
+"id": "m-imo-in-the-approaches-to-puerto-pisco-b7",
+"k": "b",
+"g": [
+[
+-76.30217,
+-13.74567
+],
+[
+-76.30767,
+-13.70133
+],
+[
+-76.30967,
+-13.68667
+],
+[
+-76.31967,
+-13.60983
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Puerto Pisco",
+"n": "In the approaches to Puerto Pisco"
+},
+{
+"id": "m-imo-in-the-approaches-to-puerto-pisco-n8",
+"k": "n",
+"g": [
+[
+-76.307,
+-13.68634
+],
+[
+-76.4165,
+-13.68158
+]
+],
+"n": "Lane (westbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Puerto Pisco"
+},
+{
+"id": "m-imo-in-the-approaches-to-puerto-pisco-b9",
+"k": "b",
+"g": [
+[
+-76.30967,
+-13.68667
+],
+[
+-76.4165,
+-13.67883
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Puerto Pisco",
+"n": "In the approaches to Puerto Pisco"
+},
+{
+"id": "m-imo-in-the-approaches-to-puerto-pisco-n10",
+"k": "n",
+"g": [
+[
+-76.4163,
+-13.69068
+],
+[
+-76.30492,
+-13.70158
+]
+],
+"n": "Lane (eastbound)",
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Puerto Pisco"
+},
+{
+"id": "m-imo-in-the-approaches-to-puerto-pisco-b11",
+"k": "b",
+"g": [
+[
+-76.30767,
+-13.70133
+],
+[
+-76.4165,
+-13.69333
+]
+],
+"src": "IMO Ships' Routeing, 2025 edition, part B: In the approaches to Puerto Pisco",
+"n": "In the approaches to Puerto Pisco"
 }
 ]
 }

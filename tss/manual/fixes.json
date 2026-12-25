@@ -28,5 +28,22 @@
    "k": "b",
    "why": "'Entrance to Ukrainian Territorial Seas' line across the corridor, mapped as a separation line; every ship bound for the ports crosses it"
   }
+ ],
+ "drop": [
+  {
+   "id": "w1034443802",
+   "where": "Istanbul Strait",
+   "why": "southbound lane line ~100 m west of the centre line; replaced by the middle of the lane from the regulation (tss/manual/istanbul.json)"
+  },
+  {
+   "id": "w1034443803",
+   "where": "Istanbul Strait",
+   "why": "northbound lane line ~100 m east of the centre line; replaced by the middle of the lane from the regulation (tss/manual/istanbul.json)"
+  },
+  {
+   "id": "w854987076",
+   "where": "Istanbul Strait",
+   "why": "a 0.3 NM lane stub off Rumeli Hisari; replaced by the middle of the lane from the regulation (tss/manual/istanbul.json)"
+  }
  ]
 }

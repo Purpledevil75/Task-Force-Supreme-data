@@ -1,0 +1,149 @@
+{
+ "note": "Istanbul Strait (Bosphorus) traffic lanes drawn as their middles from the official regulation (WGS 84), in the direction of traffic; the centre line, separation zone and limits are those of OpenStreetMap, which match the regulation. Merged into tss.json by tools/tss/merge_manual.py.",
+ "f": [
+  {
+   "id": "m-istanbul-n-s",
+   "k": "n",
+   "n": "Istanbul Strait southbound lane (middle of the lane)",
+   "src": "Maritime Traffic Regulations for the Turkish Straits (Official Gazette 15.08.2019 No. 30859), Annex 1.1 / 1.2",
+   "g": [
+    [
+     29.11961,
+     41.31268
+    ],
+    [
+     29.12839,
+     41.22709
+    ],
+    [
+     29.11173,
+     41.20305
+    ],
+    [
+     29.05789,
+     41.15787
+    ],
+    [
+     29.05634,
+     41.15543
+    ],
+    [
+     29.05625,
+     41.15084
+    ],
+    [
+     29.05743,
+     41.14726
+    ],
+    [
+     29.07973,
+     41.12289
+    ],
+    [
+     29.07934,
+     41.12105
+    ],
+    [
+     29.06198,
+     41.10594
+    ],
+    [
+     29.05937,
+     41.09903
+    ],
+    [
+     29.05894,
+     41.08256
+    ],
+    [
+     29.05121,
+     41.07544
+    ],
+    [
+     29.03996,
+     41.05183
+    ],
+    [
+     28.99607,
+     41.02561
+    ],
+    [
+     28.99323,
+     41.01923
+    ],
+    [
+     28.99265,
+     41.0028
+    ]
+   ]
+  },
+  {
+   "id": "m-istanbul-n-n",
+   "k": "n",
+   "n": "Istanbul Strait northbound lane (middle of the lane)",
+   "src": "Maritime Traffic Regulations for the Turkish Straits (Official Gazette 15.08.2019 No. 30859), Annex 1.1 / 1.2",
+   "g": [
+    [
+     28.99799,
+     41.00154
+    ],
+    [
+     28.99913,
+     41.02184
+    ],
+    [
+     29.00135,
+     41.02496
+    ],
+    [
+     29.044,
+     41.04962
+    ],
+    [
+     29.05373,
+     41.0743
+    ],
+    [
+     29.06164,
+     41.08117
+    ],
+    [
+     29.06253,
+     41.10029
+    ],
+    [
+     29.06541,
+     41.10568
+    ],
+    [
+     29.08426,
+     41.11794
+    ],
+    [
+     29.08486,
+     41.12317
+    ],
+    [
+     29.06203,
+     41.14649
+    ],
+    [
+     29.06102,
+     41.1555
+    ],
+    [
+     29.11533,
+     41.20132
+    ],
+    [
+     29.13732,
+     41.22372
+    ],
+    [
+     29.22528,
+     41.29264
+    ]
+   ]
+  }
+ ]
+}

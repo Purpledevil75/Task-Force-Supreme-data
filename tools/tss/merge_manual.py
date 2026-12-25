@@ -11,7 +11,8 @@ def fixes():
     p = os.path.join(H, 'tss', 'manual', 'fixes.json')
     return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
 def merge(data):
-    keep = [f for f in data['f'] if not str(f.get('id', '')).startswith('m-')]
+    drop = {r['id'] for r in fixes().get('drop', [])}   # OSM features replaced by official coordinates (tss/manual)
+    keep = [f for f in data['f'] if not str(f.get('id', '')).startswith('m-') and f.get('id') not in drop]
     rev = {r['id']: r for r in fixes().get('reverse', [])}
     for f in keep:   # lanes drawn the wrong way in OSM (both lanes beside one separation line in one direction): turned once
         if f.get('id') in rev and f.get('k') == 'n' and not f.get('rev'):

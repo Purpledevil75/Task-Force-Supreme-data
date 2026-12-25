@@ -23,6 +23,6 @@ jobs:
         if: ${{ inputs.probe != '1' }}
         run: |
           git config user.name fairway-bot; git config user.email ci@users.noreply.github.com
-          mkdir -p /tmp/keep && cp fairways/fairways.json /tmp/keep/
-          for a in 1 2 3; do git fetch -q origin main && git reset -q --hard origin/main; mkdir -p fairways; cp /tmp/keep/fairways.json fairways/
-            git add fairways/fairways.json; git commit -qm "Fairways $(date -u +%F)" || break; git push -q && break || sleep 10; done
+          mkdir -p /tmp/keep && cp fairways/fairways.json /tmp/keep/ && cp -r fairways/ee /tmp/keep/ 2>/dev/null || true
+          for a in 1 2 3; do git fetch -q origin main && git reset -q --hard origin/main; mkdir -p fairways; cp /tmp/keep/fairways.json fairways/; [ -d /tmp/keep/ee ] && cp -r /tmp/keep/ee fairways/
+            git add fairways/fairways.json; [ -d fairways/ee ] && git add fairways/ee; git commit -qm "Fairways $(date -u +%F)" || break; git push -q && break || sleep 10; done

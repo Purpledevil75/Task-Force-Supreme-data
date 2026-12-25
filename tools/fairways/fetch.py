@@ -131,13 +131,35 @@ def finland():
     print('finland lines', len(out))
     return out
 
+EE_WFS = ('https://inspire.geoportaal.ee/geoserver/TN_veetransport/wfs?service=WFS&version=2.0.0&request=GetFeature&srsName=EPSG:4326'
+          '&outputFormat=application/json&typeNames=TN_veetransport:TN.WaterTransportNetwork.WaterwayLink&count=1000&startIndex=%d')
+
+def estonia():
+    """Estonia: waterway links of the Estonian aids-to-navigation register (Transpordiamet, INSPIRE TN-W, Maa- ja
+    Ruumiamet). The register gives no class or depth, so the raw lines are kept in fairways/ee/waterwaylink.json and the
+    merchant ones are picked with GEBCO depth along each line (fairways/ee/merchant.json, made where GEBCO is at hand)."""
+    feats, i = [], 0
+    try:
+        while True:
+            d = json.loads(get(EE_WFS % i)); f = d.get('features') or []; feats += f
+            if len(f) < 1000: break
+            i += 1000
+        if feats:
+            os.makedirs('fairways/ee', exist_ok=True)
+            json.dump({'type': 'FeatureCollection', 'source': 'Transpordiamet, Eesti navigatsioonimärkide andmekogu (INSPIRE TN-W, Maa- ja Ruumiamet)',
+                       'fetched': datetime.date.today().isoformat(), 'features': feats}, open('fairways/ee/waterwaylink.json', 'w'), separators=(',', ':'))
+    except Exception as e: print('EE live', repr(e)[:160])
+    print('estonia raw', len(feats))
+    try: return json.load(open('fairways/ee/merchant.json'))['lines']
+    except Exception: return []
+
 if __name__ == '__main__':
     L = norway()
-    for f in (usa, helcom, finland):
+    for f in (usa, helcom, finland, estonia):
         try: L += f()
         except Exception as e: print('FAILED', f.__name__, repr(e))
     os.makedirs('fairways', exist_ok=True)
-    json.dump({'source': 'NO: Kystverket, Hovedled og biled; US: USACE / BTS National Waterway Network (NTAD); HELCOM: deep water and recommended routes (Mariners Routeing Guide for the Baltic Sea); FI: Väylävirasto fairway register, merchant fairways VL1/VL2',
-               'license': 'NO: NLOD 2.0; US: public domain; HELCOM: free use with source cited; FI: CC BY 4.0 (Väylävirasto)', 'built': datetime.date.today().isoformat(), 'lines': L},
+    json.dump({'source': 'NO: Kystverket, Hovedled og biled; US: USACE / BTS National Waterway Network (NTAD); HELCOM: deep water and recommended routes (Mariners Routeing Guide for the Baltic Sea); FI: Väylävirasto fairway register, merchant fairways VL1/VL2; EE: Transpordiamet aids-to-navigation register waterway links, merchant ones picked by GEBCO depth',
+               'license': 'NO: NLOD 2.0; US: public domain; HELCOM: free use with source cited; FI: CC BY 4.0 (Väylävirasto); EE: Transpordiamet / Maa- ja Ruumiamet open data, source cited', 'built': datetime.date.today().isoformat(), 'lines': L},
               open('fairways/fairways.json', 'w'), separators=(',', ':'))
     print('size', os.path.getsize('fairways/fairways.json'))

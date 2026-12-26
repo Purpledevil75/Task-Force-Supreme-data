@@ -185,6 +185,9 @@ V = [
     dict(id='fr-rouen', ports=['FRURO', 'FRHON'], name='Rouen Port Control (Seine, Honfleur radar station)', country='FR', checked='2026-12-26', call='Rouen Port Control', vhf=['Ch 73'],
          src='https://www.haropaport.com/sites/default/files/media/downloads/notice_to_masters.pdf', area=None, at=None,
          note='A compulsory watch on Ch 73 between the roadstead and Rouen. Rouen harbour master +33 2 35525400, Honfleur radar +33 2 35529680.'),
+    dict(id='es-barcelona', ports=['ESBCN'], name='Barcelona Traffic (port VTS)', country='ES', checked='2026-12-26', call='Barcelona Traffic', vhf=['Ch 10', 'Pilots Ch 14'],
+         src='https://opendata.portdebarcelona.cat/dataset/755ff5ce-d893-43ad-9be9-761317c296ab/resource/c975b3df-641c-4c7b-b640-7ef770744ee1/download/approachesbcn.pdf', area=None, at=None,
+         note='2 NM before the fairway buoy contact Barcelona Traffic on Ch 10 and Barcelona Pilots on Ch 14; listening watch on Ch 10 and 16 from 1 h before arrival to 2 NM from the fairway buoy and vice versa.'),
 ]
 for v in V: v.setdefault('checked', '2026-12-18')   # date the entries were checked against their sources; v.setdefault('note', '')
 # Finnish VTS areas with their reporting lines (fi_fetch.py, Traficom open WFS, CC BY 4.0): one entry per area/sector

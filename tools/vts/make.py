@@ -138,6 +138,16 @@ if os.path.exists(NOA):
         for v in V:
             if v.get('country') == 'NO' and fold_(v['call']).startswith(key_) and len(a_['poly']) >= 4 and not v.get('area'):
                 v['area'] = {'poly': a_['poly']}; v['areaSrc'] = 'Kystverket, VTS tjenesteomraade (%s, from %s), NLOD 2.0' % (a_.get('ref') or '', a_.get('from') or '')
+# Swedish VTS areas (se_fetch.py, TSFS 2026:60 annexes): approximate outline and the reporting lines / points on the SE entries
+SEA = os.path.join(H, '..', '..', 'vts', 'se_areas.json')
+SE_ID = {1: 'se-lulea', 2: 'se-oregrund', 3: 'se-stockholm', 4: 'se-landsort', 5: 'se-malaren', 6: 'se-braviken', 7: 'se-goteborg', 8: 'se-marstrand', 9: 'se-lysekil'}
+if os.path.exists(SEA):
+    for a_ in json.load(open(SEA))['areas']:
+        v = next((v for v in V if v['id'] == SE_ID.get(a_['annex'])), None)
+        if not v: continue
+        if a_.get('poly') and len(a_['poly']) >= 4 and not v.get('area'):
+            v['area'] = {'poly': a_['poly']}; v['areaSrc'] = 'TSFS 2026:60 bilaga %d: outline through the boundary positions (approximate; the limits partly follow the shore)' % a_['annex']
+        if a_.get('reports'): v['reportPoints'] = a_['reports']
 # Dutch VTS sectors (nl_fetch.py, Rijkswaterstaat FIS-VNDS, CC-0): one entry per sector with its area and channel
 NLS = os.path.join(H, '..', '..', 'vts', 'nl_sectors.json')
 if os.path.exists(NLS):

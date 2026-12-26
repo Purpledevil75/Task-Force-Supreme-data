@@ -6,7 +6,12 @@ UA = 'TaskForceSupreme-data/1.0 (+https://github.com/Purpledevil75/Task-Force-Su
 B = ('https://julkinen.traficom.fi/inspirepalvelu/avoin/wfs?service=WFS&version=2.0.0&request=GetFeature'
      '&outputFormat=application/json&srsName=EPSG:4326&typeNames=avoin:')
 H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(H, '..', '..', 'vts', 'fi_areas.json')
-get = lambda L: json.loads(urllib.request.urlopen(urllib.request.Request(B + L, headers={'User-Agent': UA}), timeout=180).read())
+import time
+def get(L):
+    for a in range(5):
+        try: return json.loads(urllib.request.urlopen(urllib.request.Request(B + L, headers={'User-Agent': UA}), timeout=180).read())
+        except Exception as e: print('retry', L, e); time.sleep(20 * (a + 1))
+    raise SystemExit('Traficom WFS not reachable')
 def ring(g):
     rs = g['coordinates'] if g['type'] == 'Polygon' else [p[0] for p in g['coordinates']]
     return [[[round(q[0], 5), round(q[1], 5)] for q in r] for r in ([rs[0]] if g['type'] == 'Polygon' else rs)]

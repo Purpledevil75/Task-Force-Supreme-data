@@ -108,6 +108,14 @@ V = [
  # Spain: ALRS entry sent by the user (17 Dec 2026)
  dict(id='es-gata', srs='gatrep', name='VTS Cabo de Gata (SASEMAR Almeria)', country='ES', call='Gata Trafico', vhf=['Ch 16', 'Ch 11'], src='ALRS; https://www.salvamentomaritimo.es/conocenos/nuestra-actividad/controlamos-el-trafico-maritimo',
       area=None, at=ll('36 43.00N 002 12.00W'), note='voluntary GATREP for ships using the Cabo de Gata TSS; report 3 NM before entering'),
+    # Bulgaria: Vessel Traffic Management and Information System (vtmis.bg), Burgas and Varna; NAVWARN 775/26 (Bulgarian NAVWARN, 30 Oct 2026)
+    dict(id='bg-burgas', ports=['BGBOJ','BGNES','BGPOM','BGSOZ','BGAKH'], name='VTS Burgas', country='BG', checked='2026-12-26', call='Burgas Traffic', vhf=['Ch 16 calling', 'Ch 11 working (or as the operator says)'],
+         src='https://www.vtmis.bg/en/structure/management-and-information-provision-of-vessel-traffic-burgas/fairways/information', area=None, at=None,
+         note='Mandatory for GT 300+, 12+ passengers, dangerous or polluting cargo, over 24 m: report crossing Reporting Line 1 (in/out) and Line 2, on arrival at port or anchorage; sailing permission 5 min before leaving berth/anchorage (vtmis.bg VTS Burgas regulations). '
+              'NAVWARN 775/26: all ships planning to pass through the Bulgarian territorial sea report by e-mail to sp@vtmis.bg at least 2 h before entering it (name, IMO, flag, call sign; entry point and time UTC; last and next port; cargo incl. dangerous goods; persons on board; fuel and lube oil, deficiencies, ISM manager e-mail and GSM) - check the current warning (vtmis.bg/wx/wx_eng.htm).'),
+    dict(id='bg-varna', ports=['BGVAR','BGBAL','BGDVN'], name='VTS Varna', country='BG', checked='2026-12-26', call='Varna Traffic', vhf=['Ch 16 calling', 'Ch 11 working (or as the operator says)'],
+         src='https://www.vtmis.bg/en/structure/management-and-information-provision-of-vessel-traffic-varna/fairways/information', area=None, at=None,
+         note='NAVWARN 775/26: all ships planning to pass through the Bulgarian territorial sea report by e-mail to sp@vtmis.bg at least 2 h before entering it (name, IMO, flag, call sign; entry point and time UTC; last and next port; cargo incl. dangerous goods; persons on board; fuel and lube oil, deficiencies, ISM manager e-mail and GSM) - check the current warning (vtmis.bg/wx/wx_eng.htm).'),
 ]
 for v in V: v.setdefault('checked', '2026-12-18')   # date the entries were checked against their sources; v.setdefault('note', '')
 # Finnish VTS areas with their reporting lines (fi_fetch.py, Traficom open WFS, CC BY 4.0): one entry per area/sector

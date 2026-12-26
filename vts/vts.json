@@ -1,5 +1,5 @@
 {
- "version": "2026-12-26",
+ "version": "2026-12-27",
  "about": "Vessel Traffic Services: call sign, VHF, area where the source states one. Not for navigation.",
  "vts": [
   {
@@ -34288,6 +34288,48 @@
    "checked": "2026-12-18"
   },
   {
+   "id": "bg-burgas",
+   "ports": [
+    "BGBOJ",
+    "BGNES",
+    "BGPOM",
+    "BGSOZ",
+    "BGAKH"
+   ],
+   "name": "VTS Burgas",
+   "country": "BG",
+   "checked": "2026-12-26",
+   "call": "Burgas Traffic",
+   "vhf": [
+    "Ch 16 calling",
+    "Ch 11 working (or as the operator says)"
+   ],
+   "src": "https://www.vtmis.bg/en/structure/management-and-information-provision-of-vessel-traffic-burgas/fairways/information",
+   "area": null,
+   "at": null,
+   "note": "Mandatory for GT 300+, 12+ passengers, dangerous or polluting cargo, over 24 m: report crossing Reporting Line 1 (in/out) and Line 2, on arrival at port or anchorage; sailing permission 5 min before leaving berth/anchorage (vtmis.bg VTS Burgas regulations). NAVWARN 775/26: all ships planning to pass through the Bulgarian territorial sea report by e-mail to sp@vtmis.bg at least 2 h before entering it (name, IMO, flag, call sign; entry point and time UTC; last and next port; cargo incl. dangerous goods; persons on board; fuel and lube oil, deficiencies, ISM manager e-mail and GSM) - check the current warning (vtmis.bg/wx/wx_eng.htm)."
+  },
+  {
+   "id": "bg-varna",
+   "ports": [
+    "BGVAR",
+    "BGBAL",
+    "BGDVN"
+   ],
+   "name": "VTS Varna",
+   "country": "BG",
+   "checked": "2026-12-26",
+   "call": "Varna Traffic",
+   "vhf": [
+    "Ch 16 calling",
+    "Ch 11 working (or as the operator says)"
+   ],
+   "src": "https://www.vtmis.bg/en/structure/management-and-information-provision-of-vessel-traffic-varna/fairways/information",
+   "area": null,
+   "at": null,
+   "note": "NAVWARN 775/26: all ships planning to pass through the Bulgarian territorial sea report by e-mail to sp@vtmis.bg at least 2 h before entering it (name, IMO, flag, call sign; entry point and time UTC; last and next port; cargo incl. dangerous goods; persons on board; fuel and lube oil, deficiencies, ISM manager e-mail and GSM) - check the current warning (vtmis.bg/wx/wx_eng.htm)."
+  },
+  {
    "id": "fi-a-kotka-vts-0",
    "name": "Kotka VTS (Emasalo - Santio)",
    "country": "FI",
@@ -34434,7 +34476,7 @@
    },
    "at": null,
    "note": "Kotka VTS, VHF 67. See www.fintraffic.fi/en > Maritime Traffic",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "reportLines": [
     {
      "g": [
@@ -34588,7 +34630,7 @@
    },
    "at": null,
    "note": "West Coast VTS, VHF 09. See www.fintraffic.fi/en > Maritime Traffic",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "reportLines": [
     {
      "g": [
@@ -34747,7 +34789,7 @@
    },
    "at": null,
    "note": "Helsinki VTS, VHF 09. See www.fintraffic.fi/en > Maritime Traffic",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "reportLines": [
     {
      "g": [
@@ -34897,7 +34939,7 @@
    },
    "at": null,
    "note": "Helsinki VTS, VHF 09. See www.fintraffic.fi/en > Maritime Traffic",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "reportLines": null
   },
   {
@@ -35275,7 +35317,7 @@
    },
    "at": null,
    "note": "Bothnia VTS, VHF 67. See www.fintraffic.fi/en > Maritime Traffic",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "reportLines": [
     {
      "g": [
@@ -36157,7 +36199,7 @@
    },
    "at": null,
    "note": "Archipelago VTS, VHF 71. See www.fintraffic.fi/en > Maritime Traffic",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "reportLines": [
     {
      "g": [
@@ -36789,7 +36831,7 @@
    },
    "at": null,
    "note": "Helsinki VTS, VHF 71. See www.fintraffic.fi/en > Maritime Traffic",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "reportLines": [
     {
      "g": [
@@ -37067,7 +37109,7 @@
    },
    "at": null,
    "note": "Saimaa VTS. VHF 09. See www.fintraffic.fi/en > Maritime Traffic",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "reportLines": []
   },
   {
@@ -37133,7 +37175,7 @@
    },
    "at": null,
    "note": "Hanko VTS, VHF 67. See www.fintraffic.fi/en > Maritime Traffic",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "reportLines": [
     {
      "g": [
@@ -37635,7 +37677,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16497758",
@@ -37700,7 +37742,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16498537",
@@ -38209,7 +38251,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16498734",
@@ -38518,7 +38560,7 @@
    },
    "at": null,
    "note": "Het werkingsgebied  van sector Dordrecht, inclusief de daarin gelegen havenbekkens, wordt begrensd door: \r\nBeneden-Merwede kmr. 972.000\r\nNoord/Rietbaan kmr. 978.000\r\nWantij: Prins Hendrikbrug\r\nOude Maas: kmr. 979.075",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16498876",
@@ -38723,7 +38765,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16498901",
@@ -39216,7 +39258,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16498948",
@@ -39633,7 +39675,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16498982",
@@ -40006,7 +40048,7 @@
    },
    "at": null,
    "note": "Het werkingsgebied is:\r\nWaal (kmr 881,5 t/m 890,5)\r\nVoorhaven Maas-Waalkanaal tot aan de remming sluis Weurt.",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16499238",
@@ -40095,7 +40137,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16499324",
@@ -40168,7 +40210,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16499477",
@@ -40861,7 +40903,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16499894",
@@ -42858,7 +42900,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16499904",
@@ -43575,7 +43617,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16499928",
@@ -43756,7 +43798,7 @@
    },
    "at": null,
    "note": "Werkingsgebied:\r\nAmsterdam-Rijnkanaal kmr 59,6  t/m kmr 63,1\r\nNederrijn/Lek kmr 924,3 t/m kmr 930,0",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16500048",
@@ -44121,7 +44163,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16500321",
@@ -44774,7 +44816,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16500471",
@@ -44923,7 +44965,7 @@
    },
    "at": null,
    "note": "Werkingsgebied Amsterdam-Rijnkanaal kmr. 28,6 t/m kmr 35,7, inclusief de los/laadplaatsen en de ingang naar de Vechtsluis.",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16500508",
@@ -45692,7 +45734,7 @@
    },
    "at": null,
    "note": "VHF kanaal 3 geldt ten oosten van de Noordzeesluizen tot kmr 10,7.",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16500744",
@@ -45841,7 +45883,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16500873",
@@ -46006,7 +46048,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16500921",
@@ -46183,7 +46225,7 @@
    },
    "at": null,
    "note": "VHF kanaal 61 geldt in een gebied met een straal van 5 mijl uit de pieren/vaarwegen ten westen van de Noordzeesluizen.\n\nVHF kanaal 7 geldt in een gebied met een straal van 12 mijl uit de pieren, m.u.v. een gebied met een straal van 5 mijl uit de pieren.",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16500998",
@@ -46668,7 +46710,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16501189",
@@ -46981,7 +47023,7 @@
    },
    "at": null,
    "note": "Het werkingsgebied is:\r\nWaal (kmr 921,0 t/m 931,0)",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16501233",
@@ -47234,7 +47276,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16501238",
@@ -47715,7 +47757,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16501347",
@@ -48092,7 +48134,7 @@
    },
    "at": null,
    "note": "Het werkingsgebied is:\r\nWaal (kmr 905,0 t/m 917,0)\r\nVoorhaven Amsterdam-Rijnkanaal tot aan de remming van sluis Tiel.",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16501379",
@@ -48401,7 +48443,7 @@
    },
    "at": null,
    "note": "Het werkingsgebied is:\r\nBinnen IJ (kmr 26,5 / boei IJ-II)\r\nBuiten IJ  (kmr 32,8 / vuurtoren hoek v/h IJ)\r\nAmsterdam-Rijnkanaal (kmr 2,6 / Zeeburgerbrug)",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16501416",
@@ -48754,7 +48796,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16501435",
@@ -48887,7 +48929,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16501656",
@@ -49476,7 +49518,7 @@
    },
    "at": null,
    "note": "Het werkingsgebied  van sector Heerjansdam, inclusief de daarin gelegen havenbekkens, wordt begrensd door: \r\nDordtsche Kil: kmr. 982.600\r\nOude Maas: kmr. 979.075\r\nOude Maas: kmr. 998.200\r\nSpui: kmr. 996.000",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16501706",
@@ -50081,7 +50123,7 @@
    },
    "at": null,
    "note": "Het werkingsgebied is:\r\nBoven-Rijn en Waal (kmr 865,000 t/m 881,500)\r\nPannerdensch Kanaal (t/m kmr 871,800)",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-16501815",
@@ -50458,7 +50500,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-58028693",
@@ -52819,7 +52861,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-58028726",
@@ -53140,7 +53182,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-58096913",
@@ -53373,7 +53415,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-62784732",
@@ -53974,7 +54016,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-62795996",
@@ -54219,7 +54261,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-62796002",
@@ -54428,7 +54470,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-62796015",
@@ -54669,7 +54711,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-62796022",
@@ -54742,7 +54784,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-62796026",
@@ -54811,7 +54853,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-62796030",
@@ -54928,7 +54970,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-62796034",
@@ -54993,7 +55035,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-62796042",
@@ -55030,7 +55072,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-62804377",
@@ -55087,7 +55129,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "nl-s-62804395",
@@ -55156,7 +55198,7 @@
    },
    "at": null,
    "note": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  ]
 }

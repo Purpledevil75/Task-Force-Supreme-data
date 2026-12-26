@@ -34808,6 +34808,61 @@
    "note": "Report on Ch 71 passing N Shipwash Outer Approach 52 03.70N 001 42.00E, S Shipwash 51 52.00N 001 35.10E, HA Lt buoy 51 56.76N 001 30.65E, No 7 Lt buoy; permission to move from Harwich VTS (valid 15 min). Pilots board 2 NM ENE of HA buoy."
   },
   {
+   "id": "fr-baiedeseine",
+   "ports": [
+    "FRCFR",
+    "FROUI",
+    "FRURO",
+    "FRHON"
+   ],
+   "name": "Baie de Seine Trafic (identification zone of the Seine bay)",
+   "country": "FR",
+   "checked": "2026-12-26",
+   "call": "Baie de Seine Trafic",
+   "vhf": [
+    "Ch 22"
+   ],
+   "src": "https://www.haropaport.com/sites/default/files/media/downloads/reglementation_de_la_circulation_des_navires_en_baie_de_seine_0.pdf",
+   "area": null,
+   "at": null,
+   "note": "Ships over 50 m entering, leaving or inside the identification zone (to or from Caen-Ouistreham, the Seine / Rouen at buoys 11/12 of the Rouen channel, or a waiting area / anchorage) report on Ch 22; ships from Le Havre or Antifer are identified by the Le Havre port vigie. Then dual watch Ch 16 and the port or waiting-area channel."
+  },
+  {
+   "id": "fr-lehavre",
+   "ports": [
+    "FRLEH"
+   ],
+   "name": "Le Havre port control (HAROPA PORT, vigie)",
+   "country": "FR",
+   "checked": "2026-12-26",
+   "call": "Havre Port",
+   "vhf": [
+    "Ch 12"
+   ],
+   "src": "https://www.haropaport.com/sites/default/files/media/downloads/guide_du_port_du_havre.pdf",
+   "area": null,
+   "at": null,
+   "note": "Ships bound for Le Havre contact Havre Port on Ch 12 for entry or anchoring instructions; pilot order confirmed on Ch 12 3 h ahead. Antifer: Antifer Port Ch 22."
+  },
+  {
+   "id": "fr-rouen",
+   "ports": [
+    "FRURO",
+    "FRHON"
+   ],
+   "name": "Rouen Port Control (Seine, Honfleur radar station)",
+   "country": "FR",
+   "checked": "2026-12-26",
+   "call": "Rouen Port Control",
+   "vhf": [
+    "Ch 73"
+   ],
+   "src": "https://www.haropaport.com/sites/default/files/media/downloads/notice_to_masters.pdf",
+   "area": null,
+   "at": null,
+   "note": "A compulsory watch on Ch 73 between the roadstead and Rouen. Rouen harbour master +33 2 35525400, Honfleur radar +33 2 35529680."
+  },
+  {
    "id": "fi-a-kotka-vts-0",
    "name": "Kotka VTS (Emasalo - Santio)",
    "country": "FI",

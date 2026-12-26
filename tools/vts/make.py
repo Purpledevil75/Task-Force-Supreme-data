@@ -176,6 +176,15 @@ V = [
     dict(id='gb-harwich', ports=['GBFXT', 'GBHRW', 'GBIPS'], name='Harwich VTS (Harwich Haven: Felixstowe, Harwich, Ipswich)', country='GB', checked='2026-12-26', call='Harwich VTS', vhf=['Ch 71', 'Ch 09, 11, 20'],
          src='https://hha.co.uk/operations/information-for-masters/', area=None, at=None,
          note='Report on Ch 71 passing N Shipwash Outer Approach 52 03.70N 001 42.00E, S Shipwash 51 52.00N 001 35.10E, HA Lt buoy 51 56.76N 001 30.65E, No 7 Lt buoy; permission to move from Harwich VTS (valid 15 min). Pilots board 2 NM ENE of HA buoy.'),
+    # France, Seine bay (HAROPA PORT)
+    dict(id='fr-baiedeseine', ports=['FRCFR', 'FROUI', 'FRURO', 'FRHON'], name='Baie de Seine Trafic (identification zone of the Seine bay)', country='FR', checked='2026-12-26', call='Baie de Seine Trafic', vhf=['Ch 22'],
+         src='https://www.haropaport.com/sites/default/files/media/downloads/reglementation_de_la_circulation_des_navires_en_baie_de_seine_0.pdf', area=None, at=None,
+         note='Ships over 50 m entering, leaving or inside the identification zone (to or from Caen-Ouistreham, the Seine / Rouen at buoys 11/12 of the Rouen channel, or a waiting area / anchorage) report on Ch 22; ships from Le Havre or Antifer are identified by the Le Havre port vigie. Then dual watch Ch 16 and the port or waiting-area channel.'),
+    dict(id='fr-lehavre', ports=['FRLEH'], name='Le Havre port control (HAROPA PORT, vigie)', country='FR', checked='2026-12-26', call='Havre Port', vhf=['Ch 12'], src='https://www.haropaport.com/sites/default/files/media/downloads/guide_du_port_du_havre.pdf', area=None, at=None,
+         note='Ships bound for Le Havre contact Havre Port on Ch 12 for entry or anchoring instructions; pilot order confirmed on Ch 12 3 h ahead. Antifer: Antifer Port Ch 22.'),
+    dict(id='fr-rouen', ports=['FRURO', 'FRHON'], name='Rouen Port Control (Seine, Honfleur radar station)', country='FR', checked='2026-12-26', call='Rouen Port Control', vhf=['Ch 73'],
+         src='https://www.haropaport.com/sites/default/files/media/downloads/notice_to_masters.pdf', area=None, at=None,
+         note='A compulsory watch on Ch 73 between the roadstead and Rouen. Rouen harbour master +33 2 35525400, Honfleur radar +33 2 35529680.'),
 ]
 for v in V: v.setdefault('checked', '2026-12-18')   # date the entries were checked against their sources; v.setdefault('note', '')
 # Finnish VTS areas with their reporting lines (fi_fetch.py, Traficom open WFS, CC BY 4.0): one entry per area/sector

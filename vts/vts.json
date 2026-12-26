@@ -33193,10 +33193,128 @@
     "Ch 13"
    ],
    "src": "https://www-n.sjofartsverket.se/globalassets/tjanster/lotsning/lo-goteborg/list-of-radiosignals-got.pdf",
-   "area": null,
+   "area": {
+    "poly": [
+     [
+      11.41454,
+      57.632
+     ],
+     [
+      11.41465,
+      57.61
+     ],
+     [
+      11.42886,
+      57.57173
+     ],
+     [
+      11.46933,
+      57.53929
+     ],
+     [
+      11.52989,
+      57.51761
+     ],
+     [
+      11.60133,
+      57.51
+     ],
+     [
+      11.9225,
+      57.51
+     ],
+     [
+      12.00217,
+      57.76317
+     ],
+     [
+      12.0005,
+      57.76367
+     ],
+     [
+      11.60133,
+      57.732
+     ],
+     [
+      11.52985,
+      57.72439
+     ],
+     [
+      11.46925,
+      57.70271
+     ],
+     [
+      11.42876,
+      57.67027
+     ],
+     [
+      11.41454,
+      57.632
+     ]
+    ]
+   },
    "at": null,
    "note": "mandatory, all ships over 300 GT; departure from berth or anchorage only with VTS permission; Gota alv north of the bridge Ch 9",
-   "checked": "2026-12-18"
+   "checked": "2026-12-18",
+   "areaSrc": "TSFS 2026:60 bilaga 7: outline through the boundary positions (approximate; the limits partly follow the shore)",
+   "reportPoints": [
+    {
+     "n": "Rapporteringslinje N",
+     "at": [
+      11.705,
+      57.73167
+     ]
+    },
+    {
+     "n": "Rapporteringslinje O",
+     "at": [
+      11.66333,
+      57.73167
+     ]
+    },
+    {
+     "n": "Rapporteringslinje P",
+     "at": [
+      11.565,
+      57.73
+     ]
+    },
+    {
+     "n": "Rapporteringslinje Q",
+     "at": [
+      11.44667,
+      57.68667
+     ]
+    },
+    {
+     "n": "Rapporteringslinje R",
+     "at": [
+      11.415,
+      57.61167
+     ]
+    },
+    {
+     "n": "Rapporteringslinje S",
+     "at": [
+      11.48,
+      57.53333
+     ]
+    },
+    {
+     "n": "Rapporteringslinje T",
+     "at": [
+      11.62833,
+      57.51
+     ]
+    },
+    {
+     "n": "Rapporteringslinje U",
+     "at": [
+      11.80667,
+      57.51
+     ]
+    }
+   ]
   },
   {
    "id": "se-sound",
@@ -33226,13 +33344,114 @@
     "Ch 14"
    ],
    "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
-   "area": null,
+   "area": {
+    "poly": [
+     [
+      22.13433,
+      65.50767
+     ],
+     [
+      22.25629,
+      65.33335
+     ],
+     [
+      22.31699,
+      65.2955
+     ],
+     [
+      22.40784,
+      65.27021
+     ],
+     [
+      22.515,
+      65.26133
+     ],
+     [
+      22.62216,
+      65.27021
+     ],
+     [
+      22.71301,
+      65.2955
+     ],
+     [
+      22.77371,
+      65.33335
+     ],
+     [
+      22.79502,
+      65.378
+     ],
+     [
+      22.77371,
+      65.42265
+     ],
+     [
+      22.74917,
+      65.441
+     ],
+     [
+      22.71301,
+      65.4605
+     ],
+     [
+      22.62216,
+      65.48579
+     ],
+     [
+      22.4215,
+      65.53483
+     ],
+     [
+      22.13433,
+      65.50767
+     ]
+    ]
+   },
    "at": [
     22.515,
     65.378
    ],
    "note": "point = racon Grillklippan (arc centre in the regulation); Lulea approaches",
-   "checked": "2026-12-18"
+   "checked": "2026-12-18",
+   "areaSrc": "TSFS 2026:60 bilaga 1: outline through the boundary positions (approximate; the limits partly follow the shore)",
+   "reportPoints": [
+    {
+     "n": "Rapporteringslinje A",
+     "at": [
+      22.77667,
+      65.34
+     ]
+    },
+    {
+     "n": "Rapporteringslinje B",
+     "at": [
+      22.30667,
+      65.3
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 2",
+     "at": [
+      22.38167,
+      65.5
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 3",
+     "at": [
+      22.36333,
+      65.41167
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 4",
+     "at": [
+      22.43833,
+      65.45667
+     ]
+    }
+   ]
   },
   {
    "id": "se-oregrund",
@@ -33246,10 +33465,68 @@
     "Ch 73"
    ],
    "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
-   "area": null,
+   "area": {
+    "poly": [
+     [
+      18.3685,
+      60.50317
+     ],
+     [
+      18.54017,
+      60.306
+     ],
+     [
+      18.7545,
+      60.11417
+     ],
+     [
+      18.9,
+      60.16667
+     ],
+     [
+      18.9125,
+      60.22117
+     ],
+     [
+      18.3685,
+      60.50317
+     ]
+    ]
+   },
    "at": null,
    "note": "Oregrundsgrepen; Forsmark is a boundary point in the regulation",
-   "checked": "2026-12-18"
+   "checked": "2026-12-18",
+   "areaSrc": "TSFS 2026:60 bilaga 2: outline through the boundary positions (approximate; the limits partly follow the shore)",
+   "reportPoints": [
+    {
+     "n": "Rapporteringslinje A",
+     "at": [
+      18.31167,
+      60.48167
+     ]
+    },
+    {
+     "n": "Rapporteringslinje B",
+     "at": [
+      18.90833,
+      60.195
+     ]
+    },
+    {
+     "n": "Rapporteringslinje C",
+     "at": [
+      18.87,
+      60.15167
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 18",
+     "at": [
+      18.385,
+      60.375
+     ]
+    }
+   ]
   },
   {
    "id": "se-stockholm",
@@ -33263,10 +33540,238 @@
     "Ch 73"
    ],
    "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
-   "area": null,
+   "area": {
+    "poly": [
+     [
+      18.2985,
+      59.0735
+     ],
+     [
+      18.327,
+      59.05817
+     ],
+     [
+      19.06187,
+      59.16221
+     ],
+     [
+      19.13594,
+      59.1875
+     ],
+     [
+      19.18543,
+      59.22535
+     ],
+     [
+      19.43912,
+      59.73316
+     ],
+     [
+      19.4492,
+      59.75867
+     ],
+     [
+      19.44817,
+      59.76367
+     ],
+     [
+      19.43912,
+      59.78418
+     ],
+     [
+      19.41043,
+      59.80581
+     ],
+     [
+      19.36749,
+      59.82026
+     ],
+     [
+      19.11108,
+      59.89663
+     ],
+     [
+      19.08567,
+      59.89916
+     ],
+     [
+      19.06026,
+      59.89663
+     ],
+     [
+      19.03872,
+      59.8894
+     ],
+     [
+      19.02433,
+      59.87859
+     ],
+     [
+      18.2985,
+      59.0735
+     ]
+    ]
+   },
    "at": null,
    "note": "Stockholm archipelago fairways to Hammarbyslussen / Strommen",
-   "checked": "2026-12-18"
+   "checked": "2026-12-18",
+   "areaSrc": "TSFS 2026:60 bilaga 3: outline through the boundary positions (approximate; the limits partly follow the shore)",
+   "reportPoints": [
+    {
+     "n": "Rapporteringslinje S",
+     "at": [
+      19.07333,
+      59.89833
+     ]
+    },
+    {
+     "n": "Rapporteringslinje T",
+     "at": [
+      19.13833,
+      59.885
+     ]
+    },
+    {
+     "n": "Rapporteringslinje U",
+     "at": [
+      19.11833,
+      59.78833
+     ]
+    },
+    {
+     "n": "Rapporteringslinje E",
+     "at": [
+      19.07167,
+      59.76833
+     ]
+    },
+    {
+     "n": "Rapporteringslinje F",
+     "at": [
+      19.35,
+      59.82167
+     ]
+    },
+    {
+     "n": "Rapporteringslinje G",
+     "at": [
+      19.435,
+      59.78833
+     ]
+    },
+    {
+     "n": "Rapporteringslinje H",
+     "at": [
+      19.15667,
+      59.2
+     ]
+    },
+    {
+     "n": "Rapporteringslinje I",
+     "at": [
+      19.005,
+      59.155
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 2",
+     "at": [
+      19.02167,
+      59.25167
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 3",
+     "at": [
+      18.56667,
+      59.16
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 4",
+     "at": [
+      18.79167,
+      59.335
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 5",
+     "at": [
+      18.51833,
+      59.41333
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 6",
+     "at": [
+      18.41833,
+      59.44333
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 7",
+     "at": [
+      18.42167,
+      59.36
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 8",
+     "at": [
+      18.17833,
+      59.325
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 9",
+     "at": [
+      19.05,
+      59.705
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 10",
+     "at": [
+      18.83,
+      59.62
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 11",
+     "at": [
+      18.49667,
+      59.47333
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 12",
+     "at": [
+      19.105,
+      59.515
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 14",
+     "at": [
+      19.09667,
+      59.755
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 15",
+     "at": [
+      19.17167,
+      59.67167
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 19",
+     "at": [
+      18.56667,
+      59.53833
+     ]
+    }
+   ]
   },
   {
    "id": "se-landsort",
@@ -33280,10 +33785,86 @@
     "Ch 68"
    ],
    "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
-   "area": null,
+   "area": {
+    "poly": [
+     [
+      17.61533,
+      58.83533
+     ],
+     [
+      17.72337,
+      58.74575
+     ],
+     [
+      17.77357,
+      58.70682
+     ],
+     [
+      17.8487,
+      58.6808
+     ],
+     [
+      17.93733,
+      58.67167
+     ],
+     [
+      18.02596,
+      58.6808
+     ],
+     [
+      18.10109,
+      58.70682
+     ],
+     [
+      18.15129,
+      58.74575
+     ],
+     [
+      18.3865,
+      58.9985
+     ],
+     [
+      18.38583,
+      59.00533
+     ],
+     [
+      18.327,
+      59.05817
+     ],
+     [
+      18.2985,
+      59.0735
+     ],
+     [
+      17.6975,
+      58.89367
+     ],
+     [
+      17.61533,
+      58.83533
+     ]
+    ]
+   },
    "at": null,
    "note": "Landsort approach and Nynashamn",
-   "checked": "2026-12-18"
+   "checked": "2026-12-18",
+   "areaSrc": "TSFS 2026:60 bilaga 4: outline through the boundary positions (approximate; the limits partly follow the shore)",
+   "reportPoints": [
+    {
+     "n": "Rapporteringslinje K",
+     "at": [
+      18.15833,
+      58.75667
+     ]
+    },
+    {
+     "n": "Rapporteringslinje L",
+     "at": [
+      17.90833,
+      58.67333
+     ]
+    }
+   ]
   },
   {
    "id": "se-malaren",
@@ -33316,9 +33897,109 @@
     "Ch 9"
    ],
    "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
-   "area": null,
+   "area": {
+    "poly": [
+     [
+      16.85733,
+      58.524
+     ],
+     [
+      17.38617,
+      58.49883
+     ],
+     [
+      17.4719,
+      58.50771
+     ],
+     [
+      17.54458,
+      58.533
+     ],
+     [
+      17.59314,
+      58.57085
+     ],
+     [
+      17.61019,
+      58.6155
+     ],
+     [
+      17.60033,
+      58.6485
+     ],
+     [
+      17.59314,
+      58.66015
+     ],
+     [
+      17.47833,
+      58.77967
+     ],
+     [
+      17.30044,
+      58.72329
+     ],
+     [
+      17.22776,
+      58.698
+     ],
+     [
+      16.95667,
+      58.603
+     ],
+     [
+      16.85733,
+      58.524
+     ]
+    ]
+   },
    "at": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-18",
+   "areaSrc": "TSFS 2026:60 bilaga 6: outline through the boundary positions (approximate; the limits partly follow the shore)",
+   "reportPoints": [
+    {
+     "n": "Rapporteringslinje O",
+     "at": [
+      17.47833,
+      58.77833
+     ]
+    },
+    {
+     "n": "Rapporteringslinje P",
+     "at": [
+      17.60833,
+      58.62
+     ]
+    },
+    {
+     "n": "Rapporteringslinje Q",
+     "at": [
+      17.49,
+      58.51167
+     ]
+    },
+    {
+     "n": "Rapporteringslinje R",
+     "at": [
+      16.88667,
+      58.52833
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 41",
+     "at": [
+      17.41833,
+      58.62833
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 44",
+     "at": [
+      16.45667,
+      58.655
+     ]
+    }
+   ]
   },
   {
    "id": "se-marstrand",
@@ -33332,10 +34013,129 @@
     "Ch 14"
    ],
    "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
-   "area": null,
+   "area": {
+    "poly": [
+     [
+      11.36391,
+      57.87917
+     ],
+     [
+      11.38061,
+      57.83452
+     ],
+     [
+      11.42818,
+      57.79667
+     ],
+     [
+      11.49936,
+      57.77138
+     ],
+     [
+      11.58333,
+      57.7625
+     ],
+     [
+      11.77867,
+      57.764
+     ],
+     [
+      11.80275,
+      57.87917
+     ],
+     [
+      11.78605,
+      57.92382
+     ],
+     [
+      11.73848,
+      57.96167
+     ],
+     [
+      11.6673,
+      57.98696
+     ],
+     [
+      11.58333,
+      57.99584
+     ],
+     [
+      11.54133,
+      57.99333
+     ],
+     [
+      11.49936,
+      57.98696
+     ],
+     [
+      11.42818,
+      57.96167
+     ],
+     [
+      11.38061,
+      57.92382
+     ],
+     [
+      11.36391,
+      57.87917
+     ]
+    ]
+   },
    "at": null,
    "note": "Marstrand, Hakefjorden / Askerofjorden to Uddevalla",
-   "checked": "2026-12-18"
+   "checked": "2026-12-18",
+   "areaSrc": "TSFS 2026:60 bilaga 8: outline through the boundary positions (approximate; the limits partly follow the shore)",
+   "reportPoints": [
+    {
+     "n": "Rapporteringslinje I",
+     "at": [
+      11.46167,
+      57.97333
+     ]
+    },
+    {
+     "n": "Rapporteringslinje J",
+     "at": [
+      11.37833,
+      57.84
+     ]
+    },
+    {
+     "n": "Rapporteringslinje K",
+     "at": [
+      11.65,
+      57.76167
+     ]
+    },
+    {
+     "n": "Rapporteringslinje L",
+     "at": [
+      11.72333,
+      57.76167
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 2",
+     "at": [
+      11.70833,
+      57.955
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 3",
+     "at": [
+      11.81667,
+      58.115
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 4",
+     "at": [
+      11.85167,
+      58.19333
+     ]
+    }
+   ]
   },
   {
    "id": "se-lysekil",
@@ -33350,10 +34150,123 @@
     "Ch 14"
    ],
    "src": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
-   "area": null,
+   "area": {
+    "poly": [
+     [
+      11.10529,
+      58.26583
+     ],
+     [
+      11.13061,
+      58.19886
+     ],
+     [
+      11.16583,
+      58.16667
+     ],
+     [
+      11.20274,
+      58.14209
+     ],
+     [
+      11.31068,
+      58.10415
+     ],
+     [
+      11.438,
+      58.09083
+     ],
+     [
+      11.56532,
+      58.10415
+     ],
+     [
+      11.67326,
+      58.14209
+     ],
+     [
+      11.74539,
+      58.19886
+     ],
+     [
+      11.77071,
+      58.26583
+     ],
+     [
+      11.74539,
+      58.3328
+     ],
+     [
+      11.67326,
+      58.38957
+     ],
+     [
+      11.56532,
+      58.42751
+     ],
+     [
+      11.438,
+      58.44083
+     ],
+     [
+      11.31068,
+      58.42751
+     ],
+     [
+      11.20274,
+      58.38957
+     ],
+     [
+      11.13061,
+      58.3328
+     ],
+     [
+      11.10529,
+      58.26583
+     ]
+    ]
+   },
    "at": null,
    "note": "Lysekil, Brofjorden approach",
-   "checked": "2026-12-18"
+   "checked": "2026-12-18",
+   "areaSrc": "TSFS 2026:60 bilaga 9: outline through the boundary positions (approximate; the limits partly follow the shore)",
+   "reportPoints": [
+    {
+     "n": "Rapporteringslinje E",
+     "at": [
+      11.19167,
+      58.33333
+     ]
+    },
+    {
+     "n": "Rapporteringslinje F",
+     "at": [
+      11.11667,
+      58.225
+     ]
+    },
+    {
+     "n": "Rapporteringslinje G",
+     "at": [
+      11.35833,
+      58.16667
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 8",
+     "at": [
+      11.57833,
+      58.23333
+     ]
+    },
+    {
+     "n": "Rapporteringspunkt 9",
+     "at": [
+      11.4,
+      58.195
+     ]
+    }
+   ]
   },
   {
    "id": "es-gata",

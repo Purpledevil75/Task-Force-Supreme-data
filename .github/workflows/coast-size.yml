@@ -1,0 +1,9 @@
+name: Coastline size estimate (world, OSM land polygons)
+on: { workflow_dispatch: {} }
+jobs:
+  size:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get -qq install -y gdal-bin >/dev/null && pip -q install shapely pyshp
+      - run: python tools/approach/coast_size.py

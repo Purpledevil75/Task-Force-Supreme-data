@@ -150,6 +150,9 @@ V = [
     dict(id='mt-valletta', ports=['MTMLA'], name='Valletta VTS (Grand Harbour)', country='MT', checked='2026-12-26', call='Valletta VTS', vhf=['Ch 12'],
          src='https://www.transport.gov.mt/Communications-Valletta-VTS.pdf-f8825', area=None, at=None,
          note='All vessels within or bound for Valletta Grand Harbour, navigating or at anchor within territorial waters, keep a listening watch on Ch 12. Arrival, shifting and departure reported to VTS at least 2 h before (Transport Malta guidance notes). vts.tm@transport.gov.mt, +356 2555 4491.'),
+    dict(id='ua-odesa', ports=['UAODS', 'UAILK', 'UACHO', 'UAYUZ'], name='VTS Odesa (Delta-Lotsman, USPA) - approach corridor to Chornomorsk, Odesa, Pivdennyi', country='UA', checked='2026-12-26',
+         call='VTCP Odesa', vhf=['Ch 6 working (reserve Ch 8, 67)', 'Ch 69 between ships in the caravan (reserve Ch 73)'], src='https://www.uspa.gov.ua/?p=780', area=None, at=None,
+         note='Martial law: entry and exit by the approach corridor under the USPA memorandum; the call application goes to the Odesa branch of SE USPA (uspa.gov.ua). Check the current USPA notices before the voyage.'),
 ]
 for v in V: v.setdefault('checked', '2026-12-18')   # date the entries were checked against their sources; v.setdefault('note', '')
 # Finnish VTS areas with their reporting lines (fi_fetch.py, Traficom open WFS, CC BY 4.0): one entry per area/sector

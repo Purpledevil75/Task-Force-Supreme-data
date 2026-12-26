@@ -118,10 +118,10 @@ V = [
          note='NAVWARN 775/26: all ships planning to pass through the Bulgarian territorial sea report by e-mail to sp@vtmis.bg at least 2 h before entering it (name, IMO, flag, call sign; entry point and time UTC; last and next port; cargo incl. dangerous goods; persons on board; fuel and lube oil, deficiencies, ISM manager e-mail and GSM) - check the current warning (vtmis.bg/wx/wx_eng.htm).'),
     # Mediterranean / Black Sea, from the national administrations' own pages (Dec 2026)
     dict(id='si-koper', ports=['SIKOP'], name='Koper VTS (Slovenian inland and territorial waters)', country='SI', checked='2026-12-26', call='Koper VTS',
-         vhf=['Ch 69 primary', 'Ch 72 backup', 'Ch 07 MSI broadcasts'], src='https://www.gov.si/en/registries/services/koper-vts/', area=None, at=[13.55, 45.6],
+         vhf=['Ch 69 primary', 'Ch 72 backup', 'Ch 07 MSI broadcasts'], src='https://www.gov.si/en/registries/services/koper-vts/', area=None, at=None,
          note='Mandatory for GT 300+, and fishing vessels, traditional ships and recreational craft 45 m and over: call Koper VTS 1 h before entering the VTS area; listening watch on Ch 69 in the area and at anchor. Tel +386 5 66 32 106 / 107, kp.promet@gov.si.'),
-    dict(id='mt-malta', ports=[], name='Malta VTS (territorial waters, outside the Valletta and Marsaxlokk VTS areas)', country='MT', checked='2026-12-26', call='Malta VTS',
-         vhf=['Ch 69', 'Ch 16 distress'], src='https://www.transport.gov.mt/The-role-of-Malta-VTS.pdf-f8814', area=None, at=[14.45, 35.9],
+    dict(id='mt-malta', ports=['MTMAR', 'MTMLA'], name='Malta VTS (territorial waters, outside the Valletta and Marsaxlokk VTS areas)', country='MT', checked='2026-12-26', call='Malta VTS',
+         vhf=['Ch 69', 'Ch 16 distress'], src='https://www.transport.gov.mt/The-role-of-Malta-VTS.pdf-f8814', area=None, at=None,
          note='Operated by the Armed Forces of Malta; area = territorial waters (12 NM) excluding Valletta VTS, Marsaxlokk VTS and other VTS areas.'),
     dict(id='ro-constanta', ports=['ROCND', 'ROMID', 'ROAGI', 'ROMAG'], name='Constanta VTS (Romanian Naval Authority VTMIS)', country='RO', checked='2026-12-26', call='Constanta VTS', vhf=[],
          src='https://portal.rna.ro/english/Pagini/Maritime%20Coordination%20Centre.aspx', area={'circle': [[28.66, 44.17], 12]}, at=None,

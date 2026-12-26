@@ -34345,15 +34345,15 @@
    ],
    "src": "https://www.gov.si/en/registries/services/koper-vts/",
    "area": null,
-   "at": [
-    13.55,
-    45.6
-   ],
+   "at": null,
    "note": "Mandatory for GT 300+, and fishing vessels, traditional ships and recreational craft 45 m and over: call Koper VTS 1 h before entering the VTS area; listening watch on Ch 69 in the area and at anchor. Tel +386 5 66 32 106 / 107, kp.promet@gov.si."
   },
   {
    "id": "mt-malta",
-   "ports": [],
+   "ports": [
+    "MTMAR",
+    "MTMLA"
+   ],
    "name": "Malta VTS (territorial waters, outside the Valletta and Marsaxlokk VTS areas)",
    "country": "MT",
    "checked": "2026-12-26",
@@ -34364,10 +34364,7 @@
    ],
    "src": "https://www.transport.gov.mt/The-role-of-Malta-VTS.pdf-f8814",
    "area": null,
-   "at": [
-    14.45,
-    35.9
-   ],
+   "at": null,
    "note": "Operated by the Armed Forces of Malta; area = territorial waters (12 NM) excluding Valletta VTS, Marsaxlokk VTS and other VTS areas."
   },
   {

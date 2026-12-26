@@ -177,11 +177,11 @@ def netherlands():
 FR_WFS = ('https://services.data.shom.fr/INSPIRE/wfs?service=WFS&version=2.0.0&request=GetFeature&srsName=EPSG:4326&outputFormat=application/json'
           '&typeNames=REGLEMENTATION_NAVIGATION_BDD_WFS:%s&count=1000&startIndex=%d&sortBy=pgid')   # paging needs a sort order
 def france():
-    """France: recommended tracks (RECTRC) and navigation / leading lines (NAVLNE) of the Shom product
+    """France: recommended tracks (RECTRC) of the Shom product
     'Reglementation - Navigation' (S-57 objects, Licence Ouverte 2.0 Etalab; source: Shom). The tracks of port
     approaches and channels the charts show, French EEZ including overseas."""
     out = []
-    for layer, t in (('rectrc_line', 'RT'), ('navlne_line', 'NL')):
+    for layer, t in (('rectrc_line', 'RT'),):   # not NAVLNE: leading lines run on to their lights ashore
         i = 0
         while True:
             d = json.loads(get(FR_WFS % (layer, i))); F = d.get('features') or []

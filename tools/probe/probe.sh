@@ -1,6 +1,9 @@
 #!/bin/bash
 UA="TaskForceSupreme-data/1.0 (+https://github.com/Purpledevil75/Task-Force-Supreme-data)"
-R="https://geo.rijkswaterstaat.nl/arcgis/rest/services/GDR/fis_vnds/MapServer"
-for L in 61 67 209 28; do echo "=== NL layer $L"; curl -sL -m 60 -A "$UA" "$R/$L?f=json" | grep -oE '"(name|geometryType)":"[^"]+' | head -25 | tr '\n' ' '; echo
-  curl -sL -m 60 -A "$UA" "$R/$L/query?where=1%3D1&returnCountOnly=true&f=json"; echo
-  curl -sL -m 60 -A "$UA" "$R/$L/query?where=1%3D1&outFields=*&returnGeometry=false&resultRecordCount=60&f=json" | python3 -c "import json,sys;d=json.load(sys.stdin);[print(json.dumps(f['attributes'],ensure_ascii=False)[:300]) for f in d.get('features',[])[:60]]"; done
+echo "=== FI vaylatiedot layers"
+curl -sL -m 120 -A "$UA" "https://avoinapi.vaylapilvi.fi/vaylatiedot/ows?service=wfs&request=getCapabilities" | grep -oE "<Name>[^<]+</Name>" | sed 's/<[^>]*>//g' | grep -iE "vts|ilmoit|rdocal|luots|pilot|liikenne|sector|alue" | head -60
+echo "=== Traficom WFS?"
+for u in "https://julkinen.traficom.fi/inspirepalvelu/avoin/wfs?request=GetCapabilities&service=WFS" "https://julkinen.traficom.fi/inspirepalvelu/avoin/wms?request=GetCapabilities&service=WMS"; do echo "-- $u"; curl -sL -m 60 -A "$UA" "$u" | grep -oE "<(Name|wfs:Name)>[^<]+</(Name|wfs:Name)>" | sed 's/<[^>]*>//g' | grep -iE "vts|rdocal|pilot" | head; done
+echo "=== BSH Fahrtgebiete"
+curl -sL -m 60 -A "$UA" "https://gdi.bsh.de/en/feed/Fahrtgebiete-und-Navigationsregeln-in-deutschen-Gewaessern.xml" | head -c 1500; echo
+curl -sL -m 60 -A "$UA" "https://gdi.bsh.de/mapservice_gs/NAUTHIS_RulesInEEZ/wfs?service=WFS&request=GetCapabilities" | grep -oE "<Name>[^<]+</Name>" | head -40

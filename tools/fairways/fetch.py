@@ -153,13 +153,60 @@ def estonia():
     try: return json.load(open('fairways/ee/merchant.json'))['lines']
     except Exception: return []
 
+NL_FIS = 'https://geo.rijkswaterstaat.nl/arcgis/rest/services/GDR/fis_vnds/MapServer/54/query?where=1%%3D1&outFields=name,minimaldepthlowerlimit,referencelevel&outSR=4326&f=geojson&resultOffset=%d&resultRecordCount=1000'
+def netherlands():
+    """Netherlands: fairway depths of the Rijkswaterstaat Fairway Information Services network (FIS-VNDS, layer
+    'vaarwegdiepte', CC-0). Each line is a fairway section with its least maintained depth; the sections of 6 m and more
+    are the seagoing ones (Nieuwe Waterweg, Noordzeekanaal, Westerschelde, Eems...), the barge network stays out."""
+    out, off = [], 0
+    while True:
+        d = json.loads(get(NL_FIS % off)); F = d.get('features') or []
+        for f in F:
+            g, p = f.get('geometry'), f.get('properties') or {}
+            dep = p.get('minimaldepthlowerlimit')
+            if not g or dep is None or dep < 6: continue
+            L = g['coordinates'] if g['type'] == 'MultiLineString' else [g['coordinates']] if g['type'] == 'LineString' else []
+            for c in L:
+                sc = dp(c, 0.0009)
+                if len(sc) >= 2: out.append({'s': 'NL', 't': 'FIS', 'n': (p.get('name') or '')[:40], 'd': round(dep, 1), 'c': [[round(x, 5), round(y, 5)] for x, y in sc]})
+        if len(F) < 1000: break
+        off += 1000
+    print('netherlands lines', len(out))
+    return out
+
+FR_WFS = ('https://services.data.shom.fr/INSPIRE/wfs?service=WFS&version=2.0.0&request=GetFeature&srsName=EPSG:4326&outputFormat=application/json'
+          '&typeNames=REGLEMENTATION_NAVIGATION_BDD_WFS:%s&count=1000&startIndex=%d')
+def france():
+    """France: recommended tracks (RECTRC) and navigation / leading lines (NAVLNE) of the Shom product
+    'Reglementation - Navigation' (S-57 objects, Licence Ouverte 2.0 Etalab; source: Shom). The tracks of port
+    approaches and channels the charts show, French EEZ including overseas."""
+    out = []
+    for layer, t in (('rectrc_line', 'RT'), ('navlne_line', 'NL')):
+        i = 0
+        while True:
+            d = json.loads(get(FR_WFS % (layer, i))); F = d.get('features') or []
+            for f in F:
+                g, p = f.get('geometry'), f.get('properties') or {}
+                if not g: continue
+                L = g['coordinates'] if g['type'] == 'MultiLineString' else [g['coordinates']] if g['type'] == 'LineString' else []
+                for c in L:
+                    if len(c) >= 2:
+                        o = {'s': 'FR', 't': t, 'c': [[round(x, 5), round(y, 5)] for x, y in c]}
+                        if p.get('objnam'): o['n'] = p['objnam'][:40]
+                        if p.get('drval1'): o['d'] = p['drval1']
+                        out.append(o)
+            if len(F) < 1000: break
+            i += 1000
+    print('france lines', len(out))
+    return out
+
 if __name__ == '__main__':
     L = norway()
-    for f in (usa, helcom, finland, estonia):
+    for f in (usa, helcom, finland, estonia, netherlands, france):
         try: L += f()
         except Exception as e: print('FAILED', f.__name__, repr(e))
     os.makedirs('fairways', exist_ok=True)
-    json.dump({'source': 'NO: Kystverket, Hovedled og biled; US: USACE / BTS National Waterway Network (NTAD); HELCOM: deep water and recommended routes (Mariners Routeing Guide for the Baltic Sea); FI: Väylävirasto fairway register, merchant fairways VL1/VL2; EE: Transpordiamet aids-to-navigation register waterway links, merchant ones picked by GEBCO depth',
-               'license': 'NO: NLOD 2.0; US: public domain; HELCOM: free use with source cited; FI: CC BY 4.0 (Väylävirasto); EE: Transpordiamet / Maa- ja Ruumiamet open data, source cited', 'built': datetime.date.today().isoformat(), 'lines': L},
+    json.dump({'source': 'NO: Kystverket, Hovedled og biled; US: USACE / BTS National Waterway Network (NTAD); HELCOM: deep water and recommended routes (Mariners Routeing Guide for the Baltic Sea); FI: Väylävirasto fairway register, merchant fairways VL1/VL2; NL: Rijkswaterstaat FIS-VNDS fairway depths 6 m+; FR: Shom recommended tracks and leading lines; EE: Transpordiamet aids-to-navigation register waterway links, merchant ones picked by GEBCO depth',
+               'license': 'NO: NLOD 2.0; US: public domain; HELCOM: free use with source cited; FI: CC BY 4.0 (Väylävirasto); EE: Transpordiamet / Maa- ja Ruumiamet open data, source cited; NL: Rijkswaterstaat FIS-VNDS, CC-0; FR: Shom, Reglementation - Navigation, Licence Ouverte 2.0', 'built': datetime.date.today().isoformat(), 'lines': L},
               open('fairways/fairways.json', 'w'), separators=(',', ':'))
     print('size', os.path.getsize('fairways/fairways.json'))

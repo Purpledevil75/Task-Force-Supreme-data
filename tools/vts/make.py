@@ -188,6 +188,11 @@ V = [
     dict(id='es-barcelona', ports=['ESBCN'], name='Barcelona Traffic (port VTS)', country='ES', checked='2026-12-26', call='Barcelona Traffic', vhf=['Ch 10', 'Pilots Ch 14'],
          src='https://opendata.portdebarcelona.cat/dataset/755ff5ce-d893-43ad-9be9-761317c296ab/resource/c975b3df-641c-4c7b-b640-7ef770744ee1/download/approachesbcn.pdf', area=None, at=None,
          note='2 NM before the fairway buoy contact Barcelona Traffic on Ch 10 and Barcelona Pilots on Ch 14; listening watch on Ch 10 and 16 from 1 h before arrival to 2 NM from the fairway buoy and vice versa.'),
+    # Croatia: VTS Croatia, sectors and manoeuvring sectors (Croatian Hydrographic Institute, Notices to Mariners 6/2025, coupon 1 to Radio service for mariners)
+    dict(id='hr-croatia', ports=['HRRJK', 'HRBAK', 'HROMI', 'HRZAD', 'HRSIB', 'HRSPU', 'HRPLE', 'HRDBV', 'HRPUY'], name='VTS Croatia (sectors A and B, traffic sectors Rijeka - Dubrovnik)', country='HR', checked='2026-12-26',
+         call='VTS CROATIA / VTS <sector>', vhf=['Sectors A, B: Ch 10, 60 (VTS CROATIA)', 'Rijeka Ch 14, 62', 'Zadar Ch 12, 60', 'Sibenik Ch 14, 60', 'Split Ch 12, 62', 'Ploce Ch 14', 'Dubrovnik Ch 12', 'Port manoeuvring: <port> TRAFFIC Ch 9'],
+         src='https://www.hhi.hr/Portals/0/adam/HHI/Rcu-OjgrmEOiIdrVwnTj0Q/CouponFiles/ozp202506k1k2k3k4k5k6k7k8k9k10.pdf', area=None, at=None, sectors=[{'n': 'A', 'call': 'VTS CROATIA', 'vhf': 'Ch 10, 60'}, {'n': 'B', 'call': 'VTS CROATIA', 'vhf': 'Ch 10, 60'}, {'n': 'Rijeka', 'call': 'VTS RIJEKA', 'vhf': 'Ch 14, 62'}, {'n': 'Zadar', 'call': 'VTS ZADAR', 'vhf': 'Ch 12, 60'}, {'n': 'Sibenik', 'call': 'VTS SIBENIK', 'vhf': 'Ch 14, 60'}, {'n': 'Split', 'call': 'VTS SPLIT', 'vhf': 'Ch 12, 62'}, {'n': 'Ploce', 'call': 'VTS PLOCE', 'vhf': 'Ch 14'}, {'n': 'Dubrovnik', 'call': 'VTS DUBROVNIK', 'vhf': 'Ch 12'}],
+         note='Sector B = territorial sea outside the traffic sectors (reports required); sector A = voluntary watch. Manoeuvring sectors Pula, Rijeka, Zadar, Sibenik, Split, Ploce, Dubrovnik: "<port> TRAFFIC" Ch 9. Sector limits: Narodne novine regulation on VTS.'),
 ]
 for v in V: v.setdefault('checked', '2026-12-18')   # date the entries were checked against their sources; v.setdefault('note', '')
 # Finnish VTS areas with their reporting lines (fi_fetch.py, Traficom open WFS, CC BY 4.0): one entry per area/sector

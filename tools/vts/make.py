@@ -153,6 +153,14 @@ V = [
     dict(id='ua-odesa', ports=['UAODS', 'UAILK', 'UACHO', 'UAYUZ'], name='VTS Odesa (Delta-Lotsman, USPA) - approach corridor to Chornomorsk, Odesa, Pivdennyi', country='UA', checked='2026-12-26',
          call='VTCP Odesa', vhf=['Ch 6 working (reserve Ch 8, 67)', 'Ch 69 between ships in the caravan (reserve Ch 73)'], src='https://www.uspa.gov.ua/?p=780', area=None, at=None,
          note='Martial law: entry and exit by the approach corridor under the USPA memorandum; the call application goes to the Odesa branch of SE USPA (uspa.gov.ua). Check the current USPA notices before the voyage.'),
+    # Poland, Maritime Office Szczecin (port regulations / VTS guidance)
+    dict(id='pl-swinoujscie', ports=['PLSWI'], name='VTS Swinoujscie (outer roads to buoy pair II on the Szczecin Lagoon)', country='PL', checked='2026-12-26', call='Swinoujscie Traffic',
+         vhf=['Ch 12 main', 'Ch 70 DSC / working'], src='https://www.ums.gov.pl/nawigacyjne/poradnik/Port_regs_VTS_guidance_07082018.pdf', area=None, at=None, note='Tel +48 91 44 03 390, swinoujscietraffic@ums.gov.pl. Ferries Bieliki / Karsibor: call 1.5 km before on Ch 12.'),
+    dict(id='pl-szczecin', ports=['PLSZZ', 'PLPCE'], name='VTS Szczecin (buoy pair II to the port of Szczecin)', country='PL', checked='2026-12-26', call='Szczecin Traffic',
+         vhf=['Ch 69 main', 'Ch 20 working'], src='https://www.ums.gov.pl/nawigacyjne/poradnik/Port_regs_VTS_guidance_07082018.pdf', area=None, at=None, note='Tel +48 91 4403384, szczecintraffic@ums.gov.pl.'),
+    dict(id='lt-klaipeda', ports=['LTKLJ'], name='Klaipeda VTS (Port Authority vessel traffic service)', country='LT', checked='2026-12-26', call='Klaipeda Radio-5', vhf=['Ch 09'],
+         src='https://e-seimas.lrs.lt/rs/legalact/TAD/TAIS.327402/', area=None, at=None,
+         note='Klaipeda State Seaport Shipping Rules: 2 h before arrival the master reports to the VTS on Ch 9 (call Klaipeda Radio-5) the ship name and fresh-water draught.'),
 ]
 for v in V: v.setdefault('checked', '2026-12-18')   # date the entries were checked against their sources; v.setdefault('note', '')
 # Finnish VTS areas with their reporting lines (fi_fetch.py, Traficom open WFS, CC BY 4.0): one entry per area/sector

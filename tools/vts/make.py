@@ -110,6 +110,14 @@ V = [
       area=None, at=ll('36 43.00N 002 12.00W'), note='voluntary GATREP for ships using the Cabo de Gata TSS; report 3 NM before entering'),
 ]
 for v in V: v.setdefault('checked', '2026-12-18')   # date the entries were checked against their sources; v.setdefault('note', '')
+# Dutch VTS sectors (nl_fetch.py, Rijkswaterstaat FIS-VNDS, CC-0): one entry per sector with its area and channel
+NLS = os.path.join(H, '..', '..', 'vts', 'nl_sectors.json')
+if os.path.exists(NLS):
+    for s_ in json.load(open(NLS))['sectors']:
+        if not s_.get('vhf') or len(s_['poly']) < 4: continue
+        V.append(dict(id='nl-s-%s' % s_['id'], name=s_['name'] + ' (VTS sector)', country='NL', call=s_['name'], vhf=['Ch %s' % s_['vhf']],
+                      src='https://data.overheid.nl/dataset/fis-vnds (Rijkswaterstaat FIS-VNDS, vts-deelsector, CC-0)', area={'poly': s_['poly']}, at=None,
+                      note=s_.get('note') or None, checked=time.strftime('%Y-%m-%d')))
 json.dump({'version': time.strftime('%Y-%m-%d'), 'about': 'Vessel Traffic Services: call sign, VHF, area where the source states one. Not for navigation.', 'vts': V},
           open(OUT, 'w'), indent=1, ensure_ascii=False)
 print(len(V), 'VTS')

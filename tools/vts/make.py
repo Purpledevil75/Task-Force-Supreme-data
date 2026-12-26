@@ -129,6 +129,15 @@ if os.path.exists(FIA):
         if v['id'].startswith('fi-a-') and v['call'] in man_ and 'sector' not in v['name'].lower(): v['name'] = man_[v['call']]['name']
     cov_ = {v['call'] for v in V if v['id'].startswith('fi-a-')}
     V[:] = [v for v in V if not (v.get('country') == 'FI' and not v['id'].startswith('fi-a-') and v['call'] in cov_)]
+# Norwegian VTS service areas (no_fetch.py, Kystverket WFS, NLOD 2.0): the area of each hand-made NO entry, matched by name
+NOA = os.path.join(H, '..', '..', 'vts', 'no_areas.json')
+if os.path.exists(NOA):
+    fold_ = lambda t: t.lower().replace('ø', 'o').replace('å', 'a').replace('æ', 'ae')
+    for a_ in json.load(open(NOA))['areas']:
+        key_ = fold_(a_['name'].split()[0])
+        for v in V:
+            if v.get('country') == 'NO' and fold_(v['call']).startswith(key_) and len(a_['poly']) >= 4 and not v.get('area'):
+                v['area'] = {'poly': a_['poly']}; v['areaSrc'] = 'Kystverket, VTS tjenesteomraade (%s, from %s), NLOD 2.0' % (a_.get('ref') or '', a_.get('from') or '')
 # Dutch VTS sectors (nl_fetch.py, Rijkswaterstaat FIS-VNDS, CC-0): one entry per sector with its area and channel
 NLS = os.path.join(H, '..', '..', 'vts', 'nl_sectors.json')
 if os.path.exists(NLS):

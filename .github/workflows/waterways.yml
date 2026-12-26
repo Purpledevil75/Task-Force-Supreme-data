@@ -41,6 +41,9 @@ jobs:
           osmium extract -p boxes.geojson -s smart --overwrite -o water.pbf water_all.pbf
           rm -f water_all.pbf; ls -la water.pbf
           python $GITHUB_WORKSPACE/tools/approach/water.py dump water.pbf $GITHUB_WORKSPACE/tools/approach/harbour_ports.json harbour
+          aria2c -q -x 8 -s 8 --file-allocation=none -o land.zip https://osmdata.openstreetmap.de/download/land-polygons-split-4326.zip && pip install -q pyshp && \
+            python $GITHUB_WORKSPACE/tools/approach/coast.py land.zip $GITHUB_WORKSPACE/tools/approach/harbour_ports.json harbour || echo "detailed coastline skipped"
+          rm -f land.zip
           python $GITHUB_WORKSPACE/tools/approach/pack_harbour.py harbour harbour/harbour.bin
           du -sh harbour; echo "done in $(( $(date +%s) - t0 )) s"
       - name: Navigable waterways near candidate ports
@@ -59,6 +62,6 @@ jobs:
         run: |
           cd /home/runner/w/harbour
           git init -q -b harbour-data && git config user.name harbour-bot && git config user.email ci@users.noreply.github.com
-          printf 'Inner-harbour water near ports from OpenStreetMap (docks, basins, rivers, canals, locks). (c) OpenStreetMap contributors, ODbL 1.0. Rebuilt weekly.\n' > README.md
+          printf 'Inner-harbour water and detailed coastline near ports from OpenStreetMap (docks, basins, rivers, canals, locks; land polygons from osmdata.openstreetmap.de). (c) OpenStreetMap contributors, ODbL 1.0. Rebuilt weekly.\n' > README.md
           git add -A && git commit -qm "Inner-harbour water $(date -u +%F)"
           git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" harbour-data

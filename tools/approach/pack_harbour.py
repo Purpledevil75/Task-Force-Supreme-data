@@ -6,7 +6,7 @@ Layout (little-endian): b'TFSH', u32 version (1), u32 index length, index JSON (
 then the port blobs, offsets from the end of the index. A blob is a stream of unsigned LEB128 varints:
   polygon count; per polygon: kind (0 river/open water, 1 dock/basin/harbour/lock, 2 lake), ring count;
   per ring: point count, then lon/lat as zig-zag deltas of round(deg * 1e5), the first point relative to the box's
-  south-west corner; then lock count and the locks the same way. (c) OpenStreetMap contributors, ODbL 1.0."""
+  south-west corner; then lock count and the locks the same way; then land ring count and the rings (detailed OSM land near the port). (c) OpenStreetMap contributors, ODbL 1.0."""
 import sys, os, json, struct, datetime
 
 KIND = {'river': 0, 'canal': 0, 'water': 0, 'dock': 1, 'harbour': 1, 'basin': 1, 'lock': 1, 'lake': 2}
@@ -28,6 +28,12 @@ def blob(d):
     L = d.get('l') or []; uv(b, len(L)); px, py = x0, y0
     for x, y in L:
         x = round(x * 1e5); y = round(y * 1e5); zz(b, x - px); zz(b, y - py); px, py = x, y
+    # detailed land near the port (coast.py; rings, even-odd), after the locks: readers of the first layout stop before it
+    G = d.get('land') or []; uv(b, len(G))
+    for r in G:
+        n = len(r) // 2; uv(b, n); px, py = x0, y0
+        for i in range(n):
+            x = round(r[2 * i] * 1e5); y = round(r[2 * i + 1] * 1e5); zz(b, x - px); zz(b, y - py); px, py = x, y
     return bytes(b)
 
 def main(src, out):
@@ -36,6 +42,7 @@ def main(src, out):
         if not fn.endswith('.json') or fn == 'index.json': continue
         d = json.load(open(os.path.join(src, fn)))
         bl = blob(d); index[d['c']] = {'b': d['b'], 'o': len(body), 'n': len(bl)}; body += bl
+        if d.get('land'): index[d['c']]['g'] = d.get('landPad', 0.08)   # the land reaches this far beyond the box
     ix = json.dumps({'updated': datetime.date.today().isoformat(), 'ports': index}, separators=(',', ':')).encode()
     with open(out, 'wb') as f:
         f.write(b'TFSH'); f.write(struct.pack('<II', 1, len(ix))); f.write(ix); f.write(body)

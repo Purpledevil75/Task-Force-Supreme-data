@@ -1,0 +1,29 @@
+name: Detailed coastline near ports (OSM land polygons)
+# adds the land near each port to the inner-harbour pack (branch harbour-data) without the weekly planet run
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+concurrency: { group: waterways, cancel-in-progress: false }
+jobs:
+  coast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: harbour-data, path: hb }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Land near ports into the harbour pack
+        run: |
+          sudo apt-get install -y -q aria2 >/dev/null; pip install -q pyshp shapely
+          t0=$(date +%s)
+          aria2c -q -x 8 -s 8 --file-allocation=none -d /tmp -o land.zip https://osmdata.openstreetmap.de/download/land-polygons-split-4326.zip
+          ls -la /tmp/land.zip; echo "downloaded in $(( $(date +%s) - t0 )) s"
+          python tools/approach/coast.py /tmp/land.zip tools/approach/harbour_ports.json hb
+          python tools/approach/pack_harbour.py hb hb/harbour.bin
+          du -sh hb; echo "done in $(( $(date +%s) - t0 )) s"
+      - name: Publish
+        working-directory: hb
+        run: |
+          git config user.name harbour-bot && git config user.email ci@users.noreply.github.com
+          git add -A && git commit -qm "Detailed coastline near ports $(date -u +%F)" && git push -q origin HEAD:harbour-data

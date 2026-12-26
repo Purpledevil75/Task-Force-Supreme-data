@@ -1,10 +1,13 @@
 #!/bin/bash
 UA="TaskForceSupreme-data/1.0 (+https://github.com/Purpledevil75/Task-Force-Supreme-data)"
-B="https://julkinen.traficom.fi/inspirepalvelu/avoin/wfs?service=WFS&version=2.0.0&request=GetFeature&outputFormat=application/json&srsName=EPSG:4326&typeNames="
-curl -sL -m 60 -A "$UA" "https://julkinen.traficom.fi/inspirepalvelu/avoin/wfs?request=GetCapabilities&service=WFS" | grep -oiE "<(ows:)?(Fees|AccessConstraints|Abstract)>[^<]{0,400}" | head -5
-for L in VTSArea_A Rdocal_L Rdocal_P PilotBoardingPlace_P; do echo "=== $L"; curl -sL -m 120 -A "$UA" "${B}avoin:$L" > /tmp/$L.json; ls -la /tmp/$L.json | awk '{print $5}'
-python3 -c "
-import json,sys;d=json.load(open('/tmp/$L.json'));f=d.get('features',[]);print(len(f))
-for x in f[:40]:
-  g=x.get('geometry') or {}; print(json.dumps(x['properties'],ensure_ascii=False)[:330], g.get('type'))
-" 2>&1 | head -45; done
+for u in "https://services.kystverket.no/wfs.ashx?service=WFS&request=GetCapabilities" "https://a3cloudmap.kystverket.no/wfs.ashx?service=WFS&request=GetCapabilities"; do
+ echo "=== $u"; curl -sL -m 90 -A "$UA" "$u" > /tmp/cap.xml; ls -la /tmp/cap.xml | awk '{print $5}'
+ python3 - <<'P'
+import re
+s=open('/tmp/cap.xml',encoding='utf8',errors='ignore').read()
+for m in re.finditer(r'<(?:wfs:)?FeatureType>.*?<(?:wfs:)?Name>([^<]+)</(?:wfs:)?Name>.*?<(?:wfs:)?Title>([^<]*)</(?:wfs:)?Title>', s, re.S):
+    n,t=m.groups()
+    if re.search(r'(?i)vts|traf|sjøtraf|rute|route|led|meld|rapport|los', n+t): print(n,'|',t)
+print(re.findall(r'(?i)<(?:ows:)?AccessConstraints>([^<]{0,200})', s)[:2])
+P
+done

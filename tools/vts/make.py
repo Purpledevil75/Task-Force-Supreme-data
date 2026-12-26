@@ -161,6 +161,21 @@ V = [
     dict(id='lt-klaipeda', ports=['LTKLJ'], name='Klaipeda VTS (Port Authority vessel traffic service)', country='LT', checked='2026-12-26', call='Klaipeda Radio-5', vhf=['Ch 09'],
          src='https://e-seimas.lrs.lt/rs/legalact/TAD/TAIS.327402/', area=None, at=None,
          note='Klaipeda State Seaport Shipping Rules: 2 h before arrival the master reports to the VTS on Ch 9 (call Klaipeda Radio-5) the ship name and fresh-water draught.'),
+    # United Kingdom
+    dict(id='gb-london', ports=['GBLON', 'GBTIL', 'GBLGP', 'GBPUR', 'GBDAG'], name='London VTS (tidal Thames, Teddington to the seaward limit)', country='GB', checked='2026-12-26', call='London VTS',
+         vhf=['Ch 69 Sea Reach No 4 - seaward limit', 'Ch 68 Crayfordness - Sea Reach No 4', 'Ch 14 Teddington - Crayfordness'], src='https://pla.co.uk/vessel-traffic-services', area=None, at=None,
+         sectors=[{'n': 'Outer', 'call': 'London VTS', 'vhf': 'Ch 69'}, {'n': 'Lower river', 'call': 'London VTS', 'vhf': 'Ch 68'}, {'n': 'Upper river', 'call': 'London VTS', 'vhf': 'Ch 14'}],
+         note='Port Control Centre Gravesend (east of Crayfordness) +44 1474 562215; Thames Barrier Navigation Centre (west of it) +44 20 3260 7711. Pilotage and movement notices through PISCES 24 h ahead.'),
+    dict(id='gb-humber', ports=['GBHUL', 'GBIMM', 'GBGOO', 'GBGSY'], name='VTS Humber (approaches, estuary, Ouse to Goole, Trent to Keadby)', country='GB', checked='2026-12-26', call='VTS Humber',
+         vhf=['Ch 14 approaches to No 4A Clee Ness', 'Ch 12 Middle Humber to the Humber Bridge', 'Ch 15 Upper Humber, Ouse, Trent'], src='https://www.humber.com/Estuary_Information/Marine_Information/Vessel_Traffic_Services/VTS_Description', area=None, at=None,
+         sectors=[{'n': 'Approaches', 'call': 'VTS Humber', 'vhf': 'Ch 14'}, {'n': 'Middle Humber', 'call': 'VTS Humber', 'vhf': 'Ch 12'}, {'n': 'Upper Humber', 'call': 'VTS Humber', 'vhf': 'Ch 15'}],
+         note='Ships bound into the Humber give VTS Humber 2.5 h notice of arrival at the Papa Bravo One pilot station on Ch 14, then watch Ch 14 and 16. Broadcasts every 2 h from 0103 on Ch 12, 14, 15.'),
+    dict(id='gb-southampton', ports=['GBSOU', 'GBPME'], name='Southampton VTS (Southampton Water, Central and East Solent)', country='GB', checked='2026-12-26', call='Southampton VTS', vhf=['Ch 12'],
+         src='https://southamptonvts.co.uk/Port_Information/Navigation/VTS_Standard_Description', area=None, at=None,
+         note='All vessels over 20 m LOA entering the East Solent report to Southampton VTS on Ch 12 when 10 NM from the Nab Tower; eastern limit 7 NM radius of the Nab Tower. KHM Portsmouth Ch 11.'),
+    dict(id='gb-harwich', ports=['GBFXT', 'GBHRW', 'GBIPS'], name='Harwich VTS (Harwich Haven: Felixstowe, Harwich, Ipswich)', country='GB', checked='2026-12-26', call='Harwich VTS', vhf=['Ch 71', 'Ch 09, 11, 20'],
+         src='https://hha.co.uk/operations/information-for-masters/', area=None, at=None,
+         note='Report on Ch 71 passing N Shipwash Outer Approach 52 03.70N 001 42.00E, S Shipwash 51 52.00N 001 35.10E, HA Lt buoy 51 56.76N 001 30.65E, No 7 Lt buoy; permission to move from Harwich VTS (valid 15 min). Pilots board 2 NM ENE of HA buoy.'),
 ]
 for v in V: v.setdefault('checked', '2026-12-18')   # date the entries were checked against their sources; v.setdefault('note', '')
 # Finnish VTS areas with their reporting lines (fi_fetch.py, Traficom open WFS, CC BY 4.0): one entry per area/sector

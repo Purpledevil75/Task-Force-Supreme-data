@@ -121,7 +121,7 @@ if os.path.exists(FIA):
             V.append(dict(id='fi-a-%s-%d' % (re.sub(r'[^a-z0-9]+', '-', a_['name'].lower()).strip('-'), k_), name=a_['name'], country='FI', call=base_,
                           vhf=['Ch %s' % a_['vhf']] if a_['vhf'] else [], src='https://julkinen.traficom.fi/inspirepalvelu/avoin/wfs (Traficom VTSArea_A, CC BY 4.0)',
                           area={'poly': poly_}, at=None, note=a_['inform'], checked=time.strftime('%Y-%m-%d'),
-                          reportLines=[{'g': l_['g'], 'note': l_['inform']} for l_ in F_['lines'] if (l_['inform'] or '').startswith(base_)] if k_ == 0 else None))
+                          reportLines=[{'g': l_['g'], 'note': l_['inform']} for l_ in F_['lines'] if (l_['inform'] or '').startswith(base_) and (not a_['vhf'] or re.search(r'VHF\s*0*%s\b' % a_['vhf'].lstrip('0'), l_['inform'] or ''))] if k_ == 0 else None))
 # Dutch VTS sectors (nl_fetch.py, Rijkswaterstaat FIS-VNDS, CC-0): one entry per sector with its area and channel
 NLS = os.path.join(H, '..', '..', 'vts', 'nl_sectors.json')
 if os.path.exists(NLS):

@@ -120,7 +120,7 @@ V = [
     dict(id='si-koper', ports=['SIKOP'], name='Koper VTS (Slovenian inland and territorial waters)', country='SI', checked='2026-12-26', call='Koper VTS',
          vhf=['Ch 69 primary', 'Ch 72 backup', 'Ch 07 MSI broadcasts'], src='https://www.gov.si/en/registries/services/koper-vts/', area=None, at=[13.55, 45.6],
          note='Mandatory for GT 300+, and fishing vessels, traditional ships and recreational craft 45 m and over: call Koper VTS 1 h before entering the VTS area; listening watch on Ch 69 in the area and at anchor. Tel +386 5 66 32 106 / 107, kp.promet@gov.si.'),
-    dict(id='mt-malta', ports=['MTMAR', 'MTMLA'], name='Malta VTS (territorial waters, outside the Valletta and Marsaxlokk VTS areas)', country='MT', checked='2026-12-26', call='Malta VTS',
+    dict(id='mt-malta', ports=[], name='Malta VTS (territorial waters, outside the Valletta and Marsaxlokk VTS areas)', country='MT', checked='2026-12-26', call='Malta VTS',
          vhf=['Ch 69', 'Ch 16 distress'], src='https://www.transport.gov.mt/The-role-of-Malta-VTS.pdf-f8814', area=None, at=[14.45, 35.9],
          note='Operated by the Armed Forces of Malta; area = territorial waters (12 NM) excluding Valletta VTS, Marsaxlokk VTS and other VTS areas.'),
     dict(id='ro-constanta', ports=['ROCND', 'ROMID', 'ROAGI', 'ROMAG'], name='Constanta VTS (Romanian Naval Authority VTMIS)', country='RO', checked='2026-12-26', call='Constanta VTS', vhf=[],
@@ -193,6 +193,9 @@ V = [
          call='VTS CROATIA / VTS <sector>', vhf=['Sectors A, B: Ch 10, 60 (VTS CROATIA)', 'Rijeka Ch 14, 62', 'Zadar Ch 12, 60', 'Sibenik Ch 14, 60', 'Split Ch 12, 62', 'Ploce Ch 14', 'Dubrovnik Ch 12', 'Port manoeuvring: <port> TRAFFIC Ch 9'],
          src='https://www.hhi.hr/Portals/0/adam/HHI/Rcu-OjgrmEOiIdrVwnTj0Q/CouponFiles/ozp202506k1k2k3k4k5k6k7k8k9k10.pdf', area=None, at=None, sectors=[{'n': 'A', 'call': 'VTS CROATIA', 'vhf': 'Ch 10, 60'}, {'n': 'B', 'call': 'VTS CROATIA', 'vhf': 'Ch 10, 60'}, {'n': 'Rijeka', 'call': 'VTS RIJEKA', 'vhf': 'Ch 14, 62'}, {'n': 'Zadar', 'call': 'VTS ZADAR', 'vhf': 'Ch 12, 60'}, {'n': 'Sibenik', 'call': 'VTS SIBENIK', 'vhf': 'Ch 14, 60'}, {'n': 'Split', 'call': 'VTS SPLIT', 'vhf': 'Ch 12, 62'}, {'n': 'Ploce', 'call': 'VTS PLOCE', 'vhf': 'Ch 14'}, {'n': 'Dubrovnik', 'call': 'VTS DUBROVNIK', 'vhf': 'Ch 12'}],
          note='Sector B = territorial sea outside the traffic sectors (reports required); sector A = voluntary watch. Manoeuvring sectors Pula, Rijeka, Zadar, Sibenik, Split, Ploce, Dubrovnik: "<port> TRAFFIC" Ch 9. Sector limits: Narodne novine regulation on VTS.'),
+    dict(id='mt-marsaxlokk', ports=['MTMAR'], name='Marsaxlokk VTS (Malta Freeport)', country='MT', checked='2026-12-26', call='Marsaxlokk VTS', vhf=['Ch 14'],
+         src='https://www.transport.gov.mt/Legal-requirement-and-navigation-Guidance-Notes.pdf-f8776', area=None, at=None,
+         note='Arrival, shifting and departure reported to the VTS at least 2 h before (Transport Malta guidance notes). Ch 11 weather and navigation warnings; Ch 09 pilotage.'),
 ]
 for v in V: v.setdefault('checked', '2026-12-18')   # date the entries were checked against their sources; v.setdefault('note', '')
 # Finnish VTS areas with their reporting lines (fi_fetch.py, Traficom open WFS, CC BY 4.0): one entry per area/sector

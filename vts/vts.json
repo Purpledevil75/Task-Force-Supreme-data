@@ -34353,10 +34353,7 @@
   },
   {
    "id": "mt-malta",
-   "ports": [
-    "MTMAR",
-    "MTMLA"
-   ],
+   "ports": [],
    "name": "Malta VTS (territorial waters, outside the Valletta and Marsaxlokk VTS areas)",
    "country": "MT",
    "checked": "2026-12-26",
@@ -34953,6 +34950,23 @@
     }
    ],
    "note": "Sector B = territorial sea outside the traffic sectors (reports required); sector A = voluntary watch. Manoeuvring sectors Pula, Rijeka, Zadar, Sibenik, Split, Ploce, Dubrovnik: \"<port> TRAFFIC\" Ch 9. Sector limits: Narodne novine regulation on VTS."
+  },
+  {
+   "id": "mt-marsaxlokk",
+   "ports": [
+    "MTMAR"
+   ],
+   "name": "Marsaxlokk VTS (Malta Freeport)",
+   "country": "MT",
+   "checked": "2026-12-26",
+   "call": "Marsaxlokk VTS",
+   "vhf": [
+    "Ch 14"
+   ],
+   "src": "https://www.transport.gov.mt/Legal-requirement-and-navigation-Guidance-Notes.pdf-f8776",
+   "area": null,
+   "at": null,
+   "note": "Arrival, shifting and departure reported to the VTS at least 2 h before (Transport Malta guidance notes). Ch 11 weather and navigation warnings; Ch 09 pilotage."
   },
   {
    "id": "fi-a-kotka-vts-0",

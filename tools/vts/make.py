@@ -116,6 +116,35 @@ V = [
     dict(id='bg-varna', ports=['BGVAR','BGBAL','BGDVN'], name='VTS Varna', country='BG', checked='2026-12-26', call='Varna Traffic', vhf=['Ch 16 calling', 'Ch 11 working (or as the operator says)'],
          src='https://www.vtmis.bg/en/structure/management-and-information-provision-of-vessel-traffic-varna/fairways/information', area=None, at=None,
          note='NAVWARN 775/26: all ships planning to pass through the Bulgarian territorial sea report by e-mail to sp@vtmis.bg at least 2 h before entering it (name, IMO, flag, call sign; entry point and time UTC; last and next port; cargo incl. dangerous goods; persons on board; fuel and lube oil, deficiencies, ISM manager e-mail and GSM) - check the current warning (vtmis.bg/wx/wx_eng.htm).'),
+    # Mediterranean / Black Sea, from the national administrations' own pages (Dec 2026)
+    dict(id='si-koper', ports=['SIKOP'], name='Koper VTS (Slovenian inland and territorial waters)', country='SI', checked='2026-12-26', call='Koper VTS',
+         vhf=['Ch 69 primary', 'Ch 72 backup', 'Ch 07 MSI broadcasts'], src='https://www.gov.si/en/registries/services/koper-vts/', area=None, at=[13.55, 45.6],
+         note='Mandatory for GT 300+, and fishing vessels, traditional ships and recreational craft 45 m and over: call Koper VTS 1 h before entering the VTS area; listening watch on Ch 69 in the area and at anchor. Tel +386 5 66 32 106 / 107, kp.promet@gov.si.'),
+    dict(id='mt-malta', ports=['MTMAR', 'MTMLA'], name='Malta VTS (territorial waters, outside the Valletta and Marsaxlokk VTS areas)', country='MT', checked='2026-12-26', call='Malta VTS',
+         vhf=['Ch 69', 'Ch 16 distress'], src='https://www.transport.gov.mt/The-role-of-Malta-VTS.pdf-f8814', area=None, at=[14.45, 35.9],
+         note='Operated by the Armed Forces of Malta; area = territorial waters (12 NM) excluding Valletta VTS, Marsaxlokk VTS and other VTS areas.'),
+    dict(id='ro-constanta', ports=['ROCND', 'ROMID', 'ROAGI', 'ROMAG'], name='Constanta VTS (Romanian Naval Authority VTMIS)', country='RO', checked='2026-12-26', call='Constanta VTS', vhf=[],
+         src='https://portal.rna.ro/english/Pagini/Maritime%20Coordination%20Centre.aspx', area={'circle': [[28.66, 44.17], 12]}, at=None,
+         note='VTS area: 12 NM radius from the VTS centre 44 10.20N 028 39.60E (Constanta port approach, port and roadstead). Working channel not given on the RNA page - check ALRS Vol 6.'),
+    # German Bight: VTS centres of the German Bight reporting system (Netherlands Hydrographic Office, BaZ 46/2020, 7.3.4)
+    dict(id='de-germanbight', ports=[], name='VTS German Bight (TSS and approaches)', country='DE', checked='2026-12-26', call='German Bight Traffic', vhf=['Ch 80 / Ch 79'],
+         src='https://english.defensie.nl/binaries/defensie/verzamelingen/berichten-aan-zeevarenden/2020/4/blck_c1970_y2020_baz46.pdf', area=None, at=[7.4587, 54.1797], note='Point = light vessel German Bight (GB) 54 10.78N 007 27.52E. Sailing plan for ships to the Ems, Jade, Weser and Elbe if not given to the river VTS.'),
+    dict(id='de-elbe', ports=['DECUX', 'DEBRB', 'DESTA', 'DEHAM'], name='VTS Cuxhaven (Elbe approach)', country='DE', checked='2026-12-26', call='Cuxhaven Elbe Traffic', vhf=['Ch 71 (Elbe approach)'],
+         src='https://english.defensie.nl/binaries/defensie/verzamelingen/berichten-aan-zeevarenden/2020/4/blck_c1970_y2020_baz46.pdf', area=None, at=None, note='Further up the Elbe and in the Kiel Canal other VTS sectors and channels apply (Brunsbuettel, Hamburg) - check the VTS Guide Germany.'),
+    dict(id='de-weser', ports=['DEBRV', 'DEBRE', 'DENHA'], name='VTS Bremerhaven (Weser)', country='DE', checked='2026-12-26', call='Bremerhaven Weser Traffic', vhf=['Ch 22 (approach)'],
+         src='https://english.defensie.nl/binaries/defensie/verzamelingen/berichten-aan-zeevarenden/2020/4/blck_c1970_y2020_baz46.pdf', area=None, at=None, note='Sailing plan for ships 50 m and over and laden or uncleaned tankers before entering the VTS area; information broadcast every hour at :20 (VTS Guide Germany, BSH).'),
+    dict(id='de-jade', ports=['DEWVN', 'DEBUT'], name='VTS Wilhelmshaven (Jade)', country='DE', checked='2026-12-26', call='Jade Traffic', vhf=['Ch 63'], src='https://english.defensie.nl/binaries/defensie/verzamelingen/berichten-aan-zeevarenden/2020/4/blck_c1970_y2020_baz46.pdf', area=None, at=None),
+    dict(id='de-ems', ports=['DEEME'], name='VTS Ems', country='DE', checked='2026-12-26', call='Ems Traffic', vhf=['Ch 74'], src='https://english.defensie.nl/binaries/defensie/verzamelingen/berichten-aan-zeevarenden/2020/4/blck_c1970_y2020_baz46.pdf', area=None, at=None),
+    # Straits of Malacca and Singapore: STRAITREP sectors and their VTS (MPA Singapore)
+    dict(id='sg-vtis', srs='straitrep', ports=['SGSIN'], name='Singapore VTS (VTIS, STRAITREP sectors 7-9)', country='SG', checked='2026-12-26', call='VTIS West / Central / East',
+         vhf=['Ch 73 VTIS West (sector 7)', 'Ch 14 VTIS Central (sector 8)', 'Ch 10 VTIS East (sector 9)'],
+         src='https://www.mpa.gov.sg/port-marine-ops/operations/vessel-traffic-information-system/operational-areas', area=None, at=None,
+         sectors=[{'n': '7', 'call': 'VTIS West', 'vhf': 'Ch 73'}, {'n': '8', 'call': 'VTIS Central', 'vhf': 'Ch 14'}, {'n': '9', 'call': 'VTIS East', 'vhf': 'Ch 10'}],
+         note='From the east report to VTIS East (Ch 10) when Horsburgh Lt (01 19.814N 104 24.337E) is abeam; ships joining the TSS between 103 44.6E and 104 02.1E from the port or anchorages report to VTIS Central (Ch 14) (MPA, Vessels arriving in Singapore).'),
+    dict(id='my-klang', srs='straitrep', ports=['MYPKG'], name='Klang VTS (STRAITREP sectors 1-5) and Johor VTS (sector 6)', country='MY', checked='2026-12-26', call='Klang VTS / Johor VTS',
+         vhf=['Ch 66 sector 1', 'Ch 88 sector 2', 'Ch 84 sector 3', 'Ch 61 sector 4', 'Ch 88 sector 5', 'Ch 88 sector 6 (Johor VTS)'],
+         src='https://www.mpa.gov.sg/port-marine-ops/operations/vessel-traffic-information-system/operational-areas', area=None, at=None,
+         sectors=[{'n': '1', 'call': 'Klang VTS', 'vhf': 'Ch 66'}, {'n': '2', 'call': 'Klang VTS', 'vhf': 'Ch 88'}, {'n': '3', 'call': 'Klang VTS', 'vhf': 'Ch 84'}, {'n': '4', 'call': 'Klang VTS', 'vhf': 'Ch 61'}, {'n': '5', 'call': 'Klang VTS', 'vhf': 'Ch 88'}, {'n': '6', 'call': 'Johor VTS', 'vhf': 'Ch 88'}]),
 ]
 for v in V: v.setdefault('checked', '2026-12-18')   # date the entries were checked against their sources; v.setdefault('note', '')
 # Finnish VTS areas with their reporting lines (fi_fetch.py, Traficom open WFS, CC BY 4.0): one entry per area/sector

@@ -1,8 +1,6 @@
 #!/bin/bash
 UA="TaskForceSupreme-data/1.0 (+https://github.com/Purpledevil75/Task-Force-Supreme-data)"
-sudo apt-get install -y -q poppler-utils >/dev/null 2>&1
-curl -sL -m 120 -A "$UA" -o /tmp/t.pdf "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf"; ls -la /tmp/t.pdf; file /tmp/t.pdf
-pdftotext -layout /tmp/t.pdf /tmp/t.txt; wc -l /tmp/t.txt
-sed -n '1,60p' /tmp/t.txt
-grep -n "Bilaga\|VHF\|kanal" /tmp/t.txt | head -60
-awk '/Bilaga 3/{f++} f>=2' /tmp/t.txt | head -120
+for s in NAUTHIS_AidsAndServices NAUTHIS_SkinOfTheEarth NAUTHIS_Hydrography NAUTHIS_RoutingMeasures NAUTHIS_RulesInEEZ Fahrtgebiete Befahrensregeln; do for t in wfs wms; do
+ u="https://gdi.bsh.de/mapservice_gs/$s/$t?service=${t^^}&request=GetCapabilities"; c=$(curl -sL -m 60 -A "$UA" "$u"); echo "=== $s $t $(echo -n "$c" | wc -c)"
+ echo "$c" | grep -oE "<(wfs:)?Name>[^<]+</(wfs:)?Name>" | sed 's/<[^>]*>//g' | grep -iE "vts|rdocal|radio|traffic|call|report|sector|melde" | head -10
+done; done

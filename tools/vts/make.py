@@ -196,6 +196,13 @@ V = [
     dict(id='mt-marsaxlokk', ports=['MTMAR'], name='Marsaxlokk VTS (Malta Freeport)', country='MT', checked='2026-12-26', call='Marsaxlokk VTS', vhf=['Ch 14'],
          src='https://www.transport.gov.mt/Legal-requirement-and-navigation-Guidance-Notes.pdf-f8776', area=None, at=None,
          note='Arrival, shifting and departure reported to the VTS at least 2 h before (Transport Malta guidance notes). Ch 11 weather and navigation warnings; Ch 09 pilotage.'),
+    # Ireland
+    dict(id='ie-dublin', ports=['IEDUB', 'IEDLG'], name='VTS Dublin (Dublin Port limits)', country='IE', checked='2026-12-26', call='VTS Dublin', vhf=['Ch 12 working', 'Ch 13 secondary', 'Ch 09 towage'],
+         src='https://www.dublinport.ie/wp-content/uploads/2025/12/03-2026-VTS.pdf', area=None, at=None,
+         note='All vessels in the port limits establish early contact with VTS and keep a listening watch on Ch 12 (Dublin Port Notice to Mariners 3/2026); arrivals and departures routed by North or South Burford.'),
+    dict(id='ie-cork', ports=['IEORK'], name='Cork Harbour Radio (Port of Cork port operations)', country='IE', checked='2026-12-26', call='Cork Harbour Radio', vhf=['Ch 12 primary', 'Ch 14'],
+         src='https://www.portofcork.ie/wp-content/uploads/2025/12/Notice-1-of-2026-REPORTING-PROCEDURES-PILOTAGE-INFORMATION-AND-PORT-INFORMATION-FOR-ALL-VESSELS.pdf', area=None, at=None,
+         note='Watch on Ch 12 always kept in Cork Harbour; ETA re-confirmed with Cork Harbour Radio on Ch 12 or 14 when within VHF range (about 30 NM). Port operations +353 21 4811380.'),
 ]
 for v in V: v.setdefault('checked', '2026-12-18')   # date the entries were checked against their sources; v.setdefault('note', '')
 # Finnish VTS areas with their reporting lines (fi_fetch.py, Traficom open WFS, CC BY 4.0): one entry per area/sector

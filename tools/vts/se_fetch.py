@@ -42,5 +42,6 @@ for i, (pos, n, name) in enumerate(heads):
     for m in re.finditer(r'(Rapporterings(?:linje|punkt)\s+\w+)[^\n]*?' + C.pattern, body[cut:]):
         rep.append({'n': m.group(1), 'at': ll(m.groups()[1:])})
     areas.append({'annex': n, 'name': name, 'call': call and call.group(1).strip(), 'vhf': vhf and vhf.group(1).strip(), 'poly': hull(pts) if len(pts) >= 3 else None, 'npts': len(pts), 'reports': rep})
+areas = [a for a in areas if a['npts'] or a['reports']]
 json.dump({'source': 'Transportstyrelsen TSFS 2026:60, bilaga 1-9', 'url': SRC, 'areas': areas}, open(OUT, 'w'), ensure_ascii=False, indent=0)
 for a in areas: print(a['annex'], a['name'], a['call'], a['vhf'], 'boundary pts', a['npts'], 'reports', len(a['reports']))

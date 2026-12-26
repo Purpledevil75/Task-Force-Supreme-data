@@ -110,6 +110,18 @@ V = [
       area=None, at=ll('36 43.00N 002 12.00W'), note='voluntary GATREP for ships using the Cabo de Gata TSS; report 3 NM before entering'),
 ]
 for v in V: v.setdefault('checked', '2026-12-18')   # date the entries were checked against their sources; v.setdefault('note', '')
+# Finnish VTS areas with their reporting lines (fi_fetch.py, Traficom open WFS, CC BY 4.0): one entry per area/sector
+FIA = os.path.join(H, '..', '..', 'vts', 'fi_areas.json')
+if os.path.exists(FIA):
+    F_ = json.load(open(FIA))
+    for a_ in F_['areas']:
+        for k_, poly_ in enumerate(a_['polys']):
+            if len(poly_) < 4: continue
+            base_ = re.sub(r'\s*sector\s*\d+$', '', a_['name'], flags=re.I)
+            V.append(dict(id='fi-%s-%d' % (re.sub(r'[^a-z0-9]+', '-', a_['name'].lower()).strip('-'), k_), name=a_['name'], country='FI', call=base_,
+                          vhf=['Ch %s' % a_['vhf']] if a_['vhf'] else [], src='https://julkinen.traficom.fi/inspirepalvelu/avoin/wfs (Traficom VTSArea_A, CC BY 4.0)',
+                          area={'poly': poly_}, at=None, note=a_['inform'], checked=time.strftime('%Y-%m-%d'),
+                          reportLines=[{'g': l_['g'], 'note': l_['inform']} for l_ in F_['lines'] if (l_['inform'] or '').startswith(base_)] if k_ == 0 else None))
 # Dutch VTS sectors (nl_fetch.py, Rijkswaterstaat FIS-VNDS, CC-0): one entry per sector with its area and channel
 NLS = os.path.join(H, '..', '..', 'vts', 'nl_sectors.json')
 if os.path.exists(NLS):

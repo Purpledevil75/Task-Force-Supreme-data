@@ -145,6 +145,11 @@ V = [
          vhf=['Ch 66 sector 1', 'Ch 88 sector 2', 'Ch 84 sector 3', 'Ch 61 sector 4', 'Ch 88 sector 5', 'Ch 88 sector 6 (Johor VTS)'],
          src='https://www.mpa.gov.sg/port-marine-ops/operations/vessel-traffic-information-system/operational-areas', area=None, at=None,
          sectors=[{'n': '1', 'call': 'Klang VTS', 'vhf': 'Ch 66'}, {'n': '2', 'call': 'Klang VTS', 'vhf': 'Ch 88'}, {'n': '3', 'call': 'Klang VTS', 'vhf': 'Ch 84'}, {'n': '4', 'call': 'Klang VTS', 'vhf': 'Ch 61'}, {'n': '5', 'call': 'Klang VTS', 'vhf': 'Ch 88'}, {'n': '6', 'call': 'Johor VTS', 'vhf': 'Ch 88'}]),
+    dict(id='lv-riga', ports=['LVRIX'], name='VTS Riga (Freeport of Riga)', country='LV', checked='2026-12-26', call='Riga Traffic', vhf=['Ch 09', 'Ch 16'],
+         src='https://rop.lv/en/vessel-traffic-0', area=None, at=None, note='All vessels in the port of Riga keep a constant watch on VHF Ch 9 or 16. Tel +371 67082032 / 67082035.'),
+    dict(id='mt-valletta', ports=['MTMLA'], name='Valletta VTS (Grand Harbour)', country='MT', checked='2026-12-26', call='Valletta VTS', vhf=['Ch 12'],
+         src='https://www.transport.gov.mt/Communications-Valletta-VTS.pdf-f8825', area=None, at=None,
+         note='All vessels within or bound for Valletta Grand Harbour, navigating or at anchor within territorial waters, keep a listening watch on Ch 12. Arrival, shifting and departure reported to VTS at least 2 h before (Transport Malta guidance notes). vts.tm@transport.gov.mt, +356 2555 4491.'),
 ]
 for v in V: v.setdefault('checked', '2026-12-18')   # date the entries were checked against their sources; v.setdefault('note', '')
 # Finnish VTS areas with their reporting lines (fi_fetch.py, Traficom open WFS, CC BY 4.0): one entry per area/sector

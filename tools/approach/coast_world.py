@@ -13,6 +13,7 @@ import json, math, os, struct, sys, time, zipfile
 import shapefile
 from shapely.geometry import shape, box
 from shapely.validation import make_valid
+from shapely.ops import unary_union
 
 TOL = 0.00004   # ~4 m
 
@@ -47,16 +48,24 @@ def main(zp, out):
                 part = g if (len(xs) == 1 and len(ys) == 1) else g.intersection(box(x, y, x + 1, y + 1))
                 for p in polys_of(part):
                     p = p.simplify(TOL, preserve_topology=True)
-                    for q in polys_of(p):
-                        for ring in [q.exterior] + list(q.interiors):
-                            c = list(ring.coords)
-                            if len(c) < 4: continue
-                            T = tiles.get((x, y))
-                            if T is None: T = tiles[(x, y)] = [0, bytearray()]
-                            T[0] += 1; b = T[1]; uv(len(c), b); px, py = x * 100000, y * 100000
-                            for cx, cy in c:
-                                X, Y = round(cx * 1e5), round(cy * 1e5); zz(X - px, b); zz(Y - py, b); px, py = X, Y
+                    if not p.is_empty: tiles.setdefault((x, y), []).append(p)
         if i % 100000 == 0: print('shapes', i, 'tiles', len(tiles), '%.0f s' % (time.time() - t0), flush=True)
+    # the split land polygons overlap a little along their cuts: union per tile, so the even-odd rule holds
+    enc = {}
+    for (x, y), parts in tiles.items():
+        u = unary_union(parts) if len(parts) > 1 else parts[0]
+        if not u.is_valid: u = make_valid(u)
+        nr = 0; b = bytearray()
+        for q in polys_of(u):
+            for ring in [q.exterior] + list(q.interiors):
+                c = list(ring.coords)
+                if len(c) < 4: continue
+                nr += 1; uv(len(c), b); px, py = x * 100000, y * 100000
+                for cx, cy in c:
+                    X, Y = round(cx * 1e5), round(cy * 1e5); zz(X - px, b); zz(Y - py, b); px, py = X, Y
+        if nr: enc[(x, y)] = [nr, b]
+    tiles = enc
+    print('unioned', len(tiles), 'tiles %.0f s' % (time.time() - t0), flush=True)
     upd = time.strftime('%Y-%m-%d')
     for band in range(4):
         lo = -180 + band * 90; idx = {}; blob = bytearray()

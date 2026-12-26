@@ -29,7 +29,7 @@ def blob(d):
     for x, y in L:
         x = round(x * 1e5); y = round(y * 1e5); zz(b, x - px); zz(b, y - py); px, py = x, y
     # detailed land near the port (coast.py; rings, even-odd), after the locks: readers of the first layout stop before it
-    G = d.get('land') or []; uv(b, len(G))
+    G = (d.get('land') or []) if os.environ.get('HB_LAND') == '1' else []; uv(b, len(G))   # the world coastline (coast_world.py) replaced it
     for r in G:
         n = len(r) // 2; uv(b, n); px, py = x0, y0
         for i in range(n):
@@ -42,7 +42,7 @@ def main(src, out):
         if not fn.endswith('.json') or fn == 'index.json': continue
         d = json.load(open(os.path.join(src, fn)))
         bl = blob(d); index[d['c']] = {'b': d['b'], 'o': len(body), 'n': len(bl)}; body += bl
-        if d.get('land'): index[d['c']]['g'] = d.get('landPad', 0.08)   # the land reaches this far beyond the box
+        if d.get('land') and os.environ.get('HB_LAND') == '1': index[d['c']]['g'] = d.get('landPad', 0.08)   # the land reaches this far beyond the box
     ix = json.dumps({'updated': datetime.date.today().isoformat(), 'ports': index}, separators=(',', ':')).encode()
     with open(out, 'wb') as f:
         f.write(b'TFSH'); f.write(struct.pack('<II', 1, len(ix))); f.write(ix); f.write(body)

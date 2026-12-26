@@ -1,5 +1,7 @@
 name: World detailed coastline (OSM land polygons, 1-degree tiles)
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch: {}
+  schedule: [ { cron: '17 3 3 * *' } ]   # monthly
 permissions: { contents: write }
 concurrency: { group: coast-world, cancel-in-progress: false }
 jobs:

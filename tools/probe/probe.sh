@@ -1,4 +1,6 @@
 #!/bin/bash
 UA="TaskForceSupreme-data/1.0 (+https://github.com/Purpledevil75/Task-Force-Supreme-data)"
-for N in Shipping-areas-and-navigational-rules-in-german-waters-WFS Transport-Networks-Water-Transport-Network-WFS Water-Transport-Network-WFS Navigation-marks-according-to-S-57-WFS Maritime-Spatial-Plan-in-the-German-Maritime-Area-WFS; do
-  echo "=== $N"; curl -sL -m 60 -A "$UA" -w " HTTP%{http_code}\n" "https://gdi.bsh.de/en/mapservice/$N?SERVICE=WFS&REQUEST=GetCapabilities&VERSION=2.0.0" -o /tmp/c.xml | tail -1; grep -oE "<(wfs:)?Name>[^<]+<" /tmp/c.xml | head -30; done
+R="https://geo.rijkswaterstaat.nl/arcgis/rest/services/GDR/fis_vnds/MapServer"
+for L in 61 67 209 28; do echo "=== NL layer $L"; curl -sL -m 60 -A "$UA" "$R/$L?f=json" | grep -oE '"(name|geometryType)":"[^"]+' | head -25 | tr '\n' ' '; echo
+  curl -sL -m 60 -A "$UA" "$R/$L/query?where=1%3D1&returnCountOnly=true&f=json"; echo
+  curl -sL -m 60 -A "$UA" "$R/$L/query?where=1%3D1&outFields=*&returnGeometry=false&resultRecordCount=60&f=json" | python3 -c "import json,sys;d=json.load(sys.stdin);[print(json.dumps(f['attributes'],ensure_ascii=False)[:300]) for f in d.get('features',[])[:60]]"; done

@@ -675,46 +675,6 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "fi-helsinki",
-   "ports": [
-    "FIHEL",
-    "FIINK",
-    "FIKNT",
-    "FISKV"
-   ],
-   "name": "Helsinki VTS",
-   "country": "FI",
-   "call": "Helsinki VTS",
-   "vhf": [
-    "Ch 71 sector 1 (Helsinki)",
-    "Ch 9 sector 2 (Porkkala, Inkoo, Kantvik)"
-   ],
-   "src": "https://mastersguide.fintraffic.fi/en/print/pdf/node/62",
-   "area": null,
-   "at": null,
-   "note": "Helsinki Traffic = GOFREP (international waters), see reporting systems",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "fi-archipelago",
-   "ports": [
-    "FITKU",
-    "FINLI",
-    "FIMHQ",
-    "FIUKI"
-   ],
-   "name": "Archipelago VTS (Turku, Naantali, Aland approaches)",
-   "country": "FI",
-   "call": "Archipelago VTS",
-   "vhf": [
-    "Ch 71"
-   ],
-   "src": "https://mastersguide.fintraffic.fi/en/print/pdf/node/65",
-   "area": null,
-   "at": null,
-   "checked": "2026-12-18"
-  },
-  {
    "id": "se-lulea",
    "ports": [
     "SELLA"
@@ -856,113 +816,6 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "fi-bothnia",
-   "ports": [
-    "FITOR",
-    "FIKEM",
-    "FIOUL",
-    "FIRAA",
-    "FIKOK",
-    "FIPRS",
-    "FIKJO"
-   ],
-   "name": "Bothnia VTS (Bay of Bothnia, Ritgrund - Tornio)",
-   "country": "FI",
-   "call": "Bothnia VTS",
-   "vhf": [
-    "Ch 67"
-   ],
-   "src": "https://mastersguide.fintraffic.fi/en/print/pdf/node/55",
-   "area": null,
-   "at": null,
-   "note": "coast from Ritgrund lighthouse to Tornio incl. the merchant shipping lanes",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "fi-westcoast",
-   "ports": [
-    "FIKAS",
-    "FIOLK",
-    "FIPOR",
-    "FIRAU",
-    "FIVAA"
-   ],
-   "name": "West Coast VTS (Sea of Bothnia, Hylkkari - Vaasa)",
-   "country": "FI",
-   "call": "West Coast VTS",
-   "vhf": [
-    "Ch 9"
-   ],
-   "src": "https://mastersguide.fintraffic.fi/en/print/pdf/node/59",
-   "area": null,
-   "at": null,
-   "note": "northbound ships report 20 min before Hylkkari to West Coast VTS Ch 9",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "fi-hanko",
-   "ports": [
-    "FIHKO"
-   ],
-   "name": "Hanko VTS (Flackgrund - Jussaro)",
-   "country": "FI",
-   "call": "Hanko VTS",
-   "vhf": [
-    "Ch 67"
-   ],
-   "src": "https://mastersguide.fintraffic.fi/en/print/pdf/node/64",
-   "area": {
-    "poly": [
-     [
-      22.88333,
-      59.91667
-     ],
-     [
-      22.83667,
-      59.87333
-     ],
-     [
-      22.83667,
-      59.675
-     ],
-     [
-      23.37167,
-      59.675
-     ],
-     [
-      23.55,
-      59.7
-     ],
-     [
-      23.55,
-      59.86833
-     ]
-    ]
-   },
-   "at": null,
-   "note": "area = corner points 1-6 of the source, closed along the coast; eastbound ships report 20 min before Flackgrund to Hanko VTS Ch 67",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "fi-kotka",
-   "ports": [
-    "FIKTK",
-    "FIHMN",
-    "FILOV",
-    "FIVKO"
-   ],
-   "name": "Kotka VTS (Emasalo - Santio)",
-   "country": "FI",
-   "call": "Kotka VTS",
-   "vhf": [
-    "Ch 67"
-   ],
-   "src": "https://mastersguide.fintraffic.fi/en/print/pdf/node/61",
-   "area": null,
-   "at": null,
-   "checked": "2026-12-18"
-  },
-  {
    "id": "es-gata",
    "srs": "gatrep",
    "name": "VTS Cabo de Gata (SASEMAR Almeria)",
@@ -983,7 +836,7 @@
   },
   {
    "id": "fi-a-kotka-vts-0",
-   "name": "Kotka VTS",
+   "name": "Kotka VTS (Emasalo - Santio)",
    "country": "FI",
    "call": "Kotka VTS",
    "vhf": [
@@ -1181,7 +1034,7 @@
   },
   {
    "id": "fi-a-west-coast-vts-0",
-   "name": "West Coast VTS",
+   "name": "West Coast VTS (Sea of Bothnia, Hylkkari - Vaasa)",
    "country": "FI",
    "call": "West Coast VTS",
    "vhf": [
@@ -1596,7 +1449,7 @@
   },
   {
    "id": "fi-a-bothnia-vts-0",
-   "name": "Bothnia VTS",
+   "name": "Bothnia VTS (Bay of Bothnia, Ritgrund - Tornio)",
    "country": "FI",
    "call": "Bothnia VTS",
    "vhf": [
@@ -2298,7 +2151,7 @@
   },
   {
    "id": "fi-a-archipelago-vts-0",
-   "name": "Archipelago VTS",
+   "name": "Archipelago VTS (Turku, Naantali, Aland approaches)",
    "country": "FI",
    "call": "Archipelago VTS",
    "vhf": [
@@ -3766,7 +3619,7 @@
   },
   {
    "id": "fi-a-hanko-vts-0",
-   "name": "Hanko VTS",
+   "name": "Hanko VTS (Flackgrund - Jussaro)",
    "country": "FI",
    "call": "Hanko VTS",
    "vhf": [

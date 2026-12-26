@@ -122,6 +122,13 @@ if os.path.exists(FIA):
                           vhf=['Ch %s' % a_['vhf']] if a_['vhf'] else [], src='https://julkinen.traficom.fi/inspirepalvelu/avoin/wfs (Traficom VTSArea_A, CC BY 4.0)',
                           area={'poly': poly_}, at=None, note=a_['inform'], checked=time.strftime('%Y-%m-%d'),
                           reportLines=[{'g': l_['g'], 'note': l_['inform']} for l_ in F_['lines'] if (l_['inform'] or '').startswith(base_) and (not a_['vhf'] or re.search(r'VHF\s*0*%s\b' % a_['vhf'].lstrip('0'), l_['inform'] or ''))] if k_ == 0 else None))
+    # the hand-made FI entries (call, channels from the national pages) give way to the official areas with the same call;
+    # their descriptive name goes over to the area entry
+    man_ = {v['call']: v for v in V if v.get('country') == 'FI' and not v['id'].startswith('fi-a-')}
+    for v in V:
+        if v['id'].startswith('fi-a-') and v['call'] in man_ and 'sector' not in v['name'].lower(): v['name'] = man_[v['call']]['name']
+    cov_ = {v['call'] for v in V if v['id'].startswith('fi-a-')}
+    V[:] = [v for v in V if not (v.get('country') == 'FI' and not v['id'].startswith('fi-a-') and v['call'] in cov_)]
 # Dutch VTS sectors (nl_fetch.py, Rijkswaterstaat FIS-VNDS, CC-0): one entry per sector with its area and channel
 NLS = os.path.join(H, '..', '..', 'vts', 'nl_sectors.json')
 if os.path.exists(NLS):

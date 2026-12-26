@@ -185,6 +185,11 @@ if os.path.exists(SEA):
         if a_.get('poly') and len(a_['poly']) >= 4 and not v.get('area'):
             v['area'] = {'poly': a_['poly']}; v['areaSrc'] = 'TSFS 2026:60 bilaga %d: outline through the boundary positions (approximate; the limits partly follow the shore)' % a_['annex']
         if a_.get('reports'): v['reportPoints'] = a_['reports']
+# entries kept by hand in vts/extra.json (Turkish Straits VTS: sectors and their limits as lines, TSVTS User's Guide)
+EXA = os.path.join(H, '..', '..', 'vts', 'extra.json')
+if os.path.exists(EXA):
+    have_ = {v['id'] for v in V}
+    V.extend(v for v in json.load(open(EXA))['vts'] if v['id'] not in have_)
 # Dutch VTS sectors (nl_fetch.py, Rijkswaterstaat FIS-VNDS, CC-0): one entry per sector with its area and channel
 NLS = os.path.join(H, '..', '..', 'vts', 'nl_sectors.json')
 if os.path.exists(NLS):

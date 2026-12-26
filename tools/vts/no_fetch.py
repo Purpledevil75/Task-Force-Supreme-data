@@ -28,7 +28,7 @@ for m in re.finditer(r'<gml:featureMember>(.*?)</gml:featureMember>', s, re.S):
         v = [float(t) for t in ext.split()]; ring = [utm_to_ll(v[i], v[i + 1]) for i in range(0, len(v) - 1, 2)]
         out = [ring[0]]
         for p in ring[1:]:
-            if abs(p[0] - out[-1][0]) + abs(p[1] - out[-1][1]) > 0.0005: out.append(p)
+            if abs(p[0] - out[-1][0]) + abs(p[1] - out[-1][1]) > 0.003: out.append(p)
         areas.append({'name': nm.group(1).strip() if nm else '', 'ref': ref and ref.group(1), 'from': fra and fra.group(1), 'poly': out})
 json.dump({'source': 'Kystverket WFS layer_696 (VTS tjenesteomraade), NLOD 2.0', 'areas': areas}, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
 print('no areas', len(areas), [(a['name'], len(a['poly'])) for a in areas])

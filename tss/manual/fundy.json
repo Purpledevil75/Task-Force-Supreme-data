@@ -1,0 +1,293 @@
+{
+ "note": "Bay of Fundy and approaches TSS from Canada's IMO proposal (annex 1, positions as published, NAD 83 = WGS 84 within metres); lanes drawn as their middles in the direction of traffic. Merged into tss.json by tools/tss/merge_manual.py.",
+ "f": [
+  {
+   "id": "m-fundy-z1",
+   "k": "z",
+   "g": [
+    [
+     -66.23983,
+     44.77333
+    ],
+    [
+     -66.32667,
+     44.53083
+    ],
+    [
+     -66.87833,
+     44.24917
+    ],
+    [
+     -66.82583,
+     44.19717
+    ],
+    [
+     -66.28667,
+     44.51167
+    ],
+    [
+     -66.19467,
+     44.765
+    ],
+    [
+     -66.23983,
+     44.77333
+    ]
+   ],
+   "src": "Canada's proposal to IMO to amend the TSS 'In the Bay of Fundy and approaches' (annex 1; implemented 1 July 2003), chart CHS L/C-4011, NAD 83: files.pca-cpa.org/pcadocs/bi-c/1.%20Investors/4.%20Legal%20Authorities/CA292.pdf",
+   "n": "In the Bay of Fundy and approaches"
+  },
+  {
+   "id": "m-fundy-z2",
+   "k": "z",
+   "g": [
+    [
+     -66.2275,
+     44.80533
+    ],
+    [
+     -66.23333,
+     44.78883
+    ],
+    [
+     -66.18833,
+     44.78133
+    ],
+    [
+     -66.1825,
+     44.79767
+    ],
+    [
+     -66.2275,
+     44.80533
+    ]
+   ],
+   "src": "Canada's proposal to IMO to amend the TSS 'In the Bay of Fundy and approaches' (annex 1; implemented 1 July 2003), chart CHS L/C-4011, NAD 83: files.pca-cpa.org/pcadocs/bi-c/1.%20Investors/4.%20Legal%20Authorities/CA292.pdf",
+   "n": "In the Bay of Fundy and approaches"
+  },
+  {
+   "id": "m-fundy-z3",
+   "k": "z",
+   "g": [
+    [
+     -66.1375,
+     45.04167
+    ],
+    [
+     -66.22167,
+     44.82167
+    ],
+    [
+     -66.17633,
+     44.81333
+    ],
+    [
+     -66.0925,
+     45.03333
+    ],
+    [
+     -66.1375,
+     45.04167
+    ]
+   ],
+   "src": "Canada's proposal to IMO to amend the TSS 'In the Bay of Fundy and approaches' (annex 1; implemented 1 July 2003), chart CHS L/C-4011, NAD 83: files.pca-cpa.org/pcadocs/bi-c/1.%20Investors/4.%20Legal%20Authorities/CA292.pdf",
+   "n": "In the Bay of Fundy and approaches"
+  },
+  {
+   "id": "m-fundy-z4",
+   "k": "z",
+   "g": [
+    [
+     -66.34533,
+     44.81
+    ],
+    [
+     -66.27833,
+     44.79833
+    ],
+    [
+     -66.2725,
+     44.81467
+    ],
+    [
+     -66.34,
+     44.82633
+    ],
+    [
+     -66.34533,
+     44.81
+    ]
+   ],
+   "src": "Canada's proposal to IMO to amend the TSS 'In the Bay of Fundy and approaches' (annex 1; implemented 1 July 2003), chart CHS L/C-4011, NAD 83: files.pca-cpa.org/pcadocs/bi-c/1.%20Investors/4.%20Legal%20Authorities/CA292.pdf",
+   "n": "In the Bay of Fundy and approaches"
+  },
+  {
+   "id": "m-fundy-n1",
+   "k": "n",
+   "g": [
+    [
+     -66.805,
+     44.17775
+    ],
+    [
+     -66.26625,
+     44.5025
+    ],
+    [
+     -66.06959,
+     45.02916
+    ]
+   ],
+   "n": "North-eastbound lane (middle)",
+   "src": "Canada's proposal to IMO to amend the TSS 'In the Bay of Fundy and approaches' (annex 1; implemented 1 July 2003), chart CHS L/C-4011, NAD 83: files.pca-cpa.org/pcadocs/bi-c/1.%20Investors/4.%20Legal%20Authorities/CA292.pdf"
+  },
+  {
+   "id": "m-fundy-n2",
+   "k": "n",
+   "g": [
+    [
+     -66.16042,
+     45.04583
+    ],
+    [
+     -66.244,
+     44.82583
+    ],
+    [
+     -66.26158,
+     44.7775
+    ],
+    [
+     -66.34667,
+     44.54041
+    ],
+    [
+     -66.89892,
+     44.26917
+    ]
+   ],
+   "n": "South-westbound lane (middle)",
+   "src": "Canada's proposal to IMO to amend the TSS 'In the Bay of Fundy and approaches' (annex 1; implemented 1 July 2003), chart CHS L/C-4011, NAD 83: files.pca-cpa.org/pcadocs/bi-c/1.%20Investors/4.%20Legal%20Authorities/CA292.pdf"
+  },
+  {
+   "id": "m-fundy-n3",
+   "k": "n",
+   "g": [
+    [
+     -66.26941,
+     44.82233
+    ],
+    [
+     -66.33709,
+     44.83467
+    ]
+   ],
+   "n": "North-westbound lane (middle)",
+   "src": "Canada's proposal to IMO to amend the TSS 'In the Bay of Fundy and approaches' (annex 1; implemented 1 July 2003), chart CHS L/C-4011, NAD 83: files.pca-cpa.org/pcadocs/bi-c/1.%20Investors/4.%20Legal%20Authorities/CA292.pdf"
+  },
+  {
+   "id": "m-fundy-n4",
+   "k": "n",
+   "g": [
+    [
+     -66.3485,
+     44.80209
+    ],
+    [
+     -66.28083,
+     44.79
+    ]
+   ],
+   "n": "South-eastbound lane (middle)",
+   "src": "Canada's proposal to IMO to amend the TSS 'In the Bay of Fundy and approaches' (annex 1; implemented 1 July 2003), chart CHS L/C-4011, NAD 83: files.pca-cpa.org/pcadocs/bi-c/1.%20Investors/4.%20Legal%20Authorities/CA292.pdf"
+  },
+  {
+   "id": "m-fundy-b1",
+   "k": "b",
+   "g": [
+    [
+     -66.78417,
+     44.15833
+    ],
+    [
+     -66.24583,
+     44.49333
+    ],
+    [
+     -66.04667,
+     45.025
+    ]
+   ],
+   "n": "Lane outer limit",
+   "src": "Canada's proposal to IMO to amend the TSS 'In the Bay of Fundy and approaches' (annex 1; implemented 1 July 2003), chart CHS L/C-4011, NAD 83: files.pca-cpa.org/pcadocs/bi-c/1.%20Investors/4.%20Legal%20Authorities/CA292.pdf"
+  },
+  {
+   "id": "m-fundy-b2",
+   "k": "b",
+   "g": [
+    [
+     -66.18333,
+     45.05
+    ],
+    [
+     -66.26633,
+     44.83
+    ]
+   ],
+   "n": "Lane outer limit",
+   "src": "Canada's proposal to IMO to amend the TSS 'In the Bay of Fundy and approaches' (annex 1; implemented 1 July 2003), chart CHS L/C-4011, NAD 83: files.pca-cpa.org/pcadocs/bi-c/1.%20Investors/4.%20Legal%20Authorities/CA292.pdf"
+  },
+  {
+   "id": "m-fundy-b3",
+   "k": "b",
+   "g": [
+    [
+     -66.28333,
+     44.78167
+    ],
+    [
+     -66.36667,
+     44.55
+    ],
+    [
+     -66.9195,
+     44.28917
+    ]
+   ],
+   "n": "Lane outer limit",
+   "src": "Canada's proposal to IMO to amend the TSS 'In the Bay of Fundy and approaches' (annex 1; implemented 1 July 2003), chart CHS L/C-4011, NAD 83: files.pca-cpa.org/pcadocs/bi-c/1.%20Investors/4.%20Legal%20Authorities/CA292.pdf"
+  },
+  {
+   "id": "m-fundy-b4",
+   "k": "b",
+   "g": [
+    [
+     -66.26633,
+     44.83
+    ],
+    [
+     -66.33417,
+     44.843
+    ]
+   ],
+   "n": "Lane outer limit",
+   "src": "Canada's proposal to IMO to amend the TSS 'In the Bay of Fundy and approaches' (annex 1; implemented 1 July 2003), chart CHS L/C-4011, NAD 83: files.pca-cpa.org/pcadocs/bi-c/1.%20Investors/4.%20Legal%20Authorities/CA292.pdf"
+  },
+  {
+   "id": "m-fundy-b5",
+   "k": "b",
+   "g": [
+    [
+     -66.35167,
+     44.79417
+    ],
+    [
+     -66.28333,
+     44.78167
+    ]
+   ],
+   "n": "Lane outer limit",
+   "src": "Canada's proposal to IMO to amend the TSS 'In the Bay of Fundy and approaches' (annex 1; implemented 1 July 2003), chart CHS L/C-4011, NAD 83: files.pca-cpa.org/pcadocs/bi-c/1.%20Investors/4.%20Legal%20Authorities/CA292.pdf"
+  }
+ ]
+}

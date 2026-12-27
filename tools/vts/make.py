@@ -130,6 +130,9 @@ V = [
          vhf=['Ch 13 Tallinn VTS (Tallinn area)', 'Ch 61 Tallinn Traffic (West and East areas, GOFREP)', 'Ch 81 alternative'], src='https://www.riigiteataja.ee/akt/121102025010',
          area=None, at=None, sectors=[{'n': 'Tallinn', 'call': 'Tallinn VTS', 'vhf': 'Ch 13'}, {'n': 'West', 'call': 'Tallinn Traffic', 'vhf': 'Ch 61'}, {'n': 'East', 'call': 'Tallinn Traffic', 'vhf': 'Ch 61'}],
          note='The East area is the part of the VTS area east of the Tallinn area. Outside the VTS areas in the Gulf of Finland GOFREP applies (Tallinn Traffic Ch 61/81, gofrep@transpordiamet.ee).'),
+    dict(id='es-vigo', ports=['ESVGO'], name='Vigo Traffic (STM Vigo, Salvamento Maritimo CCS Vigo)', country='ES', checked='2026-12-27', call='Vigo Trafico',
+         vhf=['Ch 10'], src='https://www.apvigo.es/ficheros/anuncios/239.ca20200424..pto.14..ficha.20.suspension.stm.vigo..instruccion.explotacion.n..8.pdf', area=None, at=None,
+         note='Port of Vigo maritime traffic service (Vigo Trafico / CCS Vigo) on VHF Ch 10; when it is suspended, reports go to the Port Control Centre (Centro de Control Puerto Vigo) on the same channel.'),
     # Mediterranean / Black Sea, from the national administrations' own pages (Dec 2026)
     dict(id='si-koper', ports=['SIKOP'], name='Koper VTS (Slovenian inland and territorial waters)', country='SI', checked='2026-12-26', call='Koper VTS',
          vhf=['Ch 69 primary', 'Ch 72 backup', 'Ch 07 MSI broadcasts'], src='https://www.gov.si/en/registries/services/koper-vts/', area=None, at=None,

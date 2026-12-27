@@ -34330,6 +34330,147 @@
    "note": "NAVWARN 775/26: all ships planning to pass through the Bulgarian territorial sea report by e-mail to sp@vtmis.bg at least 2 h before entering it (name, IMO, flag, call sign; entry point and time UTC; last and next port; cargo incl. dangerous goods; persons on board; fuel and lube oil, deficiencies, ISM manager e-mail and GSM) - check the current warning (vtmis.bg/wx/wx_eng.htm)."
   },
   {
+   "id": "dk-greatbelt",
+   "ports": [
+    "DKNBG",
+    "DKKRR",
+    "DKKAL",
+    "DKSIT",
+    "DKGFH",
+    "DKSSK",
+    "DKSVE"
+   ],
+   "name": "Great Belt VTS (BELTREP)",
+   "country": "DK",
+   "checked": "2026-12-27",
+   "call": "Belt Traffic",
+   "vhf": [
+    "Ch 74 sector 1 North",
+    "Ch 11 sector 2 South",
+    "Ch 10 spare / broadcasts",
+    "Ch 16 watch"
+   ],
+   "src": "https://www.retsinformation.dk/eli/lta/2013/1171/pdf",
+   "area": {
+    "poly": [
+     [
+      10.63333,
+      55.6
+     ],
+     [
+      10.63333,
+      55.78333
+     ],
+     [
+      10.93333,
+      56.0
+     ],
+     [
+      11.28333,
+      56.0
+     ],
+     [
+      11.25667,
+      55.2
+     ],
+     [
+      11.15,
+      55.14
+     ],
+     [
+      11.15,
+      55.08333
+     ],
+     [
+      10.935,
+      55.08333
+     ],
+     [
+      10.81167,
+      55.0
+     ],
+     [
+      10.73333,
+      55.02
+     ]
+    ]
+   },
+   "areaSrc": "BELTREP limits (Annex 1 points 1-10); the polygon joins them straight across Zealand, Langeland and Fyn, where the real limit is the coast",
+   "sectors": [
+    {
+     "n": "1 North (N of 55 35N)",
+     "call": "Belt Traffic",
+     "vhf": "Ch 74"
+    },
+    {
+     "n": "2 South (S of 55 35N)",
+     "call": "Belt Traffic",
+     "vhf": "Ch 11"
+    }
+   ],
+   "lines": [
+    {
+     "g": [
+      [
+       10.62,
+       55.5833
+      ],
+      [
+       11.18,
+       55.5833
+      ]
+     ],
+     "l": "1 North (N of 55 35N)",
+     "r": "2 South (S of 55 35N)"
+    }
+   ],
+   "at": null,
+   "note": "Mandatory BELTREP reports to Great Belt VTS on VHF when entering the area (ships of 50 m and over, all ships with dangerous or polluting cargo and ships needing the bridges' clearance; check the order for the full list). Tel +45 5837 6868, vts@beltrep.org."
+  },
+  {
+   "id": "ee-tallinn",
+   "ports": [
+    "EETLL",
+    "EEMUG",
+    "EEVAN",
+    "EEPAS",
+    "EEPLN",
+    "EEPLS",
+    "EEKND",
+    "EESLM"
+   ],
+   "name": "Estonian VTS (Tallinn, West and East areas)",
+   "country": "EE",
+   "checked": "2026-12-27",
+   "call": "Tallinn VTS",
+   "vhf": [
+    "Ch 13 Tallinn VTS (Tallinn area)",
+    "Ch 61 Tallinn Traffic (West and East areas, GOFREP)",
+    "Ch 81 alternative"
+   ],
+   "src": "https://www.riigiteataja.ee/akt/121102025010",
+   "area": null,
+   "at": null,
+   "sectors": [
+    {
+     "n": "Tallinn",
+     "call": "Tallinn VTS",
+     "vhf": "Ch 13"
+    },
+    {
+     "n": "West",
+     "call": "Tallinn Traffic",
+     "vhf": "Ch 61"
+    },
+    {
+     "n": "East",
+     "call": "Tallinn Traffic",
+     "vhf": "Ch 61"
+    }
+   ],
+   "note": "The East area is the part of the VTS area east of the Tallinn area. Outside the VTS areas in the Gulf of Finland GOFREP applies (Tallinn Traffic Ch 61/81, gofrep@transpordiamet.ee)."
+  },
+  {
    "id": "si-koper",
    "ports": [
     "SIKOP"

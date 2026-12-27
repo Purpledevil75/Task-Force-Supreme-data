@@ -34331,6 +34331,7 @@
   },
   {
    "id": "dk-greatbelt",
+   "srs": "beltrep",
    "ports": [
     "DKNBG",
     "DKKRR",
@@ -34429,6 +34430,7 @@
   },
   {
    "id": "ee-tallinn",
+   "srs": "gofrep",
    "ports": [
     "EETLL",
     "EEMUG",

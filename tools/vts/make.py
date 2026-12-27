@@ -117,7 +117,7 @@ V = [
          src='https://www.vtmis.bg/en/structure/management-and-information-provision-of-vessel-traffic-varna/fairways/information', area=None, at=None,
          note='NAVWARN 775/26: all ships planning to pass through the Bulgarian territorial sea report by e-mail to sp@vtmis.bg at least 2 h before entering it (name, IMO, flag, call sign; entry point and time UTC; last and next port; cargo incl. dangerous goods; persons on board; fuel and lube oil, deficiencies, ISM manager e-mail and GSM) - check the current warning (vtmis.bg/wx/wx_eng.htm).'),
     # Denmark: Great Belt VTS / BELTREP, Executive Order no. 1171 of 3 Oct 2013 (retsinformation.dk), Annex 1 limits and Annex 3 channels
-    dict(id='dk-greatbelt', ports=['DKNBG', 'DKKRR', 'DKKAL', 'DKSIT', 'DKGFH', 'DKSSK', 'DKSVE'], name='Great Belt VTS (BELTREP)', country='DK', checked='2026-12-27', call='Belt Traffic',
+    dict(id='dk-greatbelt', srs='beltrep', ports=['DKNBG', 'DKKRR', 'DKKAL', 'DKSIT', 'DKGFH', 'DKSSK', 'DKSVE'], name='Great Belt VTS (BELTREP)', country='DK', checked='2026-12-27', call='Belt Traffic',
          vhf=['Ch 74 sector 1 North', 'Ch 11 sector 2 South', 'Ch 10 spare / broadcasts', 'Ch 16 watch'], src='https://www.retsinformation.dk/eli/lta/2013/1171/pdf',
          area={'poly': [ll(x) for x in ['55 36.00N 010 38.00E', '55 47.00N 010 38.00E', '56 00.00N 010 56.00E', '56 00.00N 011 17.00E', '55 12.00N 011 15.40E',
                                         '55 08.40N 011 09.00E', '55 05.00N 011 09.00E', '55 05.00N 010 56.10E', '55 00.00N 010 48.70E', '55 01.20N 010 44.00E']]},
@@ -126,7 +126,7 @@ V = [
          lines=[{'g': [[10.62, 55.5833], [11.18, 55.5833]], 'l': '1 North (N of 55 35N)', 'r': '2 South (S of 55 35N)'}], at=None,
          note='Mandatory BELTREP reports to Great Belt VTS on VHF when entering the area (ships of 50 m and over, all ships with dangerous or polluting cargo and ships needing the bridges\' clearance; check the order for the full list). Tel +45 5837 6868, vts@beltrep.org.'),
     # Estonia: Regulation on VTS / GOFREP radio call signs and channels (Riigi Teataja I, 21.10.2025, 10); the area limits are in the act (not machine-readable here)
-    dict(id='ee-tallinn', ports=['EETLL', 'EEMUG', 'EEVAN', 'EEPAS', 'EEPLN', 'EEPLS', 'EEKND', 'EESLM'], name='Estonian VTS (Tallinn, West and East areas)', country='EE', checked='2026-12-27', call='Tallinn VTS',
+    dict(id='ee-tallinn', srs='gofrep', ports=['EETLL', 'EEMUG', 'EEVAN', 'EEPAS', 'EEPLN', 'EEPLS', 'EEKND', 'EESLM'], name='Estonian VTS (Tallinn, West and East areas)', country='EE', checked='2026-12-27', call='Tallinn VTS',
          vhf=['Ch 13 Tallinn VTS (Tallinn area)', 'Ch 61 Tallinn Traffic (West and East areas, GOFREP)', 'Ch 81 alternative'], src='https://www.riigiteataja.ee/akt/121102025010',
          area=None, at=None, sectors=[{'n': 'Tallinn', 'call': 'Tallinn VTS', 'vhf': 'Ch 13'}, {'n': 'West', 'call': 'Tallinn Traffic', 'vhf': 'Ch 61'}, {'n': 'East', 'call': 'Tallinn Traffic', 'vhf': 'Ch 61'}],
          note='The East area is the part of the VTS area east of the Tallinn area. Outside the VTS areas in the Gulf of Finland GOFREP applies (Tallinn Traffic Ch 61/81, gofrep@transpordiamet.ee).'),

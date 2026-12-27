@@ -158,6 +158,18 @@ V = [
          vhf=['Ch 71 reporting', 'Ch 20 primary working', 'Ch 12 secondary working', 'Ch 14 Grangemouth Harbour', 'Ch 12 Leith Harbour', 'Ch 72 Forth Pilots'],
          src='https://www.forthports.co.uk/wp-content/uploads/2026/01/General-Directions-2026.pdf.pdf', area=None, at=None,
          note='Ships of 50 GT and over keep a listening watch on Ch 71 when navigating or at anchor in the port; inbound ships call Forth Navigation on Ch 71 with ETA at the pilot boarding position or anchorage. Reporting at Buoy No. 19, Dhu Craig Buoy, Oxcars Lighthouse and Crombie Pier (passage plan).'),
+    # Japan: Tokyo Wan Vessel Traffic Service Center user manual (Japan Coast Guard)
+    dict(id='jp-tokyomartis', ports=['JPTYO', 'JPYOK', 'JPKWS', 'JPCHB', 'JPYOS', 'JPKZU', 'JPFNB', 'JPICH', 'JPSDU', 'JPKMT', 'JPHNN', 'JPURG', 'JPOPA', 'JPKRH', 'JPFTS', 'JPANE', 'JPSHG', 'JPOMA', 'JPARI', 'JPSBU', 'JPHIO'],
+         name='Tokyo Wan Vessel Traffic Service Center (Tokyo MARTIS)', country='JP', checked='2026-12-28', call='Tokyo MARTIS',
+         vhf=['Ch 16 / 13 calling', 'Ch 12, 13, 14, 66, 69 working', '1665 kHz (Japanese) / 2019 kHz (English) broadcasts'], src='https://www6.kaiho.mlit.go.jp/tokyowan/info/tab/Tokyowantebiki_e.pdf', area=None, at=None,
+         note='Ships of 50 m and over in Tokyo Bay (Maritime Traffic Safety Act) and 500 GT and over in Chiba and Keihin ports must listen to Tokyo MARTIS; inbound entry notification at the line Tsurugizaki lighthouse - Sunosaki lighthouse. Calls: "Tokyo MARTIS" (add Chiba / Tokyo / Kawasaki / Yokohama for port information).'),
+    # Panama Canal: ACP OP Notice to Shipping N-2 Harbor Operations
+    dict(id='pa-flamenco', ports=['PABLB', 'PAPSA', 'PAROD', 'PATBG', 'PAVAC', 'PAPTY'], name='Panama Canal Pacific entrance (Flamenco Signal Station)', country='PA', checked='2026-12-28', call='Flamenco Signal Station',
+         vhf=['Ch 12', 'Ch 16', 'Ch 13 in the Canal (transits)'], src='https://pancanal.com/wp-content/uploads/2021/08/N02-2025-Harbor-Operations.pdf', area=None, at=None,
+         note='Notify Flamenco Signal Station on Ch 12 at 12 NM from the Pacific Sea Buoy (11 NM from Flamenco Island); keep watch on Ch 12 and 16 at anchor. Port Entry Coordinator for anchorage moves.'),
+    dict(id='pa-cristobal', ports=['PACTB', 'PAONX', 'PACFZ', 'PACSO', 'PAMNP', 'PAPBM'], name='Panama Canal Atlantic entrance (Cristobal Signal Station)', country='PA', checked='2026-12-28', call='Cristobal Signal Station',
+         vhf=['Ch 12', 'Ch 16', 'Ch 13 in the Canal (transits)'], src='https://pancanal.com/wp-content/uploads/2022/03/N02-2022.pdf', area=None, at=None,
+         note='Notify Cristobal Signal Station on Ch 12 at 8 NM from the Atlantic breakwater; Cristobal arranges the order of entry and exit at the breakwater (one-way traffic).'),
     # Mediterranean / Black Sea, from the national administrations' own pages (Dec 2026)
     dict(id='si-koper', ports=['SIKOP'], name='Koper VTS (Slovenian inland and territorial waters)', country='SI', checked='2026-12-26', call='Koper VTS',
          vhf=['Ch 69 primary', 'Ch 72 backup', 'Ch 07 MSI broadcasts'], src='https://www.gov.si/en/registries/services/koper-vts/', area=None, at=None,
@@ -290,6 +302,14 @@ EXA = os.path.join(H, '..', '..', 'vts', 'extra.json')
 if os.path.exists(EXA):
     have_ = {v['id'] for v in V}
     V.extend(v for v in json.load(open(EXA))['vts'] if v['id'] not in have_)
+# Korean VTS areas (vts/kr_areas.json: boundary points from the annexed table on VTS areas and channels, law.go.kr)
+KRA = os.path.join(H, '..', '..', 'vts', 'kr_areas.json')
+if os.path.exists(KRA):
+    K_ = json.load(open(KRA))
+    for a_ in K_['areas']:
+        V.append(dict(id=a_['id'], name=a_['name'], country='KR', call=a_['call'], vhf=[a_['vhf'], 'Ch 16 watch'], ports=a_['ports'], src=K_['src'],
+                      area={'poly': a_['poly']}, at=None, checked='2026-12-28',
+                      note='Area from the annexed table of the Korean VTS rules (WGS 84 points). Korea Coast Guard VTS: report on entering the area on the channel given.'))
 # Dutch VTS sectors (nl_fetch.py, Rijkswaterstaat FIS-VNDS, CC-0): one entry per sector with its area and channel
 NLS = os.path.join(H, '..', '..', 'vts', 'nl_sectors.json')
 if os.path.exists(NLS):

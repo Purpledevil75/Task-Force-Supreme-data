@@ -34674,6 +34674,93 @@
    "note": "Ships of 50 GT and over keep a listening watch on Ch 71 when navigating or at anchor in the port; inbound ships call Forth Navigation on Ch 71 with ETA at the pilot boarding position or anchorage. Reporting at Buoy No. 19, Dhu Craig Buoy, Oxcars Lighthouse and Crombie Pier (passage plan)."
   },
   {
+   "id": "jp-tokyomartis",
+   "ports": [
+    "JPTYO",
+    "JPYOK",
+    "JPKWS",
+    "JPCHB",
+    "JPYOS",
+    "JPKZU",
+    "JPFNB",
+    "JPICH",
+    "JPSDU",
+    "JPKMT",
+    "JPHNN",
+    "JPURG",
+    "JPOPA",
+    "JPKRH",
+    "JPFTS",
+    "JPANE",
+    "JPSHG",
+    "JPOMA",
+    "JPARI",
+    "JPSBU",
+    "JPHIO"
+   ],
+   "name": "Tokyo Wan Vessel Traffic Service Center (Tokyo MARTIS)",
+   "country": "JP",
+   "checked": "2026-12-28",
+   "call": "Tokyo MARTIS",
+   "vhf": [
+    "Ch 16 / 13 calling",
+    "Ch 12, 13, 14, 66, 69 working",
+    "1665 kHz (Japanese) / 2019 kHz (English) broadcasts"
+   ],
+   "src": "https://www6.kaiho.mlit.go.jp/tokyowan/info/tab/Tokyowantebiki_e.pdf",
+   "area": null,
+   "at": null,
+   "note": "Ships of 50 m and over in Tokyo Bay (Maritime Traffic Safety Act) and 500 GT and over in Chiba and Keihin ports must listen to Tokyo MARTIS; inbound entry notification at the line Tsurugizaki lighthouse - Sunosaki lighthouse. Calls: \"Tokyo MARTIS\" (add Chiba / Tokyo / Kawasaki / Yokohama for port information)."
+  },
+  {
+   "id": "pa-flamenco",
+   "ports": [
+    "PABLB",
+    "PAPSA",
+    "PAROD",
+    "PATBG",
+    "PAVAC",
+    "PAPTY"
+   ],
+   "name": "Panama Canal Pacific entrance (Flamenco Signal Station)",
+   "country": "PA",
+   "checked": "2026-12-28",
+   "call": "Flamenco Signal Station",
+   "vhf": [
+    "Ch 12",
+    "Ch 16",
+    "Ch 13 in the Canal (transits)"
+   ],
+   "src": "https://pancanal.com/wp-content/uploads/2021/08/N02-2025-Harbor-Operations.pdf",
+   "area": null,
+   "at": null,
+   "note": "Notify Flamenco Signal Station on Ch 12 at 12 NM from the Pacific Sea Buoy (11 NM from Flamenco Island); keep watch on Ch 12 and 16 at anchor. Port Entry Coordinator for anchorage moves."
+  },
+  {
+   "id": "pa-cristobal",
+   "ports": [
+    "PACTB",
+    "PAONX",
+    "PACFZ",
+    "PACSO",
+    "PAMNP",
+    "PAPBM"
+   ],
+   "name": "Panama Canal Atlantic entrance (Cristobal Signal Station)",
+   "country": "PA",
+   "checked": "2026-12-28",
+   "call": "Cristobal Signal Station",
+   "vhf": [
+    "Ch 12",
+    "Ch 16",
+    "Ch 13 in the Canal (transits)"
+   ],
+   "src": "https://pancanal.com/wp-content/uploads/2022/03/N02-2022.pdf",
+   "area": null,
+   "at": null,
+   "note": "Notify Cristobal Signal Station on Ch 12 at 8 NM from the Atlantic breakwater; Cristobal arranges the order of entry and exit at the breakwater (one-way traffic)."
+  },
+  {
    "id": "si-koper",
    "ports": [
     "SIKOP"
@@ -38462,6 +38549,1195 @@
      "d": "Южная граница Nara"
     }
    ]
+  },
+  {
+   "id": "kr-busan-gamcheon",
+   "name": "Busan VTS - Gamcheon, South Outer Harbour anchorages",
+   "country": "KR",
+   "call": "Busan VTS",
+   "vhf": [
+    "Ch 09 or 12",
+    "Ch 16 watch"
+   ],
+   "ports": [
+    "KRPUS"
+   ],
+   "src": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169768433",
+   "area": {
+    "poly": [
+     [
+      129.092194,
+      35.053583
+     ],
+     [
+      129.089278,
+      35.049889
+     ],
+     [
+      129.075222,
+      35.062278
+     ],
+     [
+      129.042611,
+      35.081333
+     ],
+     [
+      129.026639,
+      35.076611
+     ],
+     [
+      129.024889,
+      35.074139
+     ],
+     [
+      129.024889,
+      35.061472
+     ],
+     [
+      129.017278,
+      35.052944
+     ],
+     [
+      129.015889,
+      35.048056
+     ],
+     [
+      129.013944,
+      35.048083
+     ],
+     [
+      129.004861,
+      35.083611
+     ],
+     [
+      128.992944,
+      35.083
+     ],
+     [
+      128.992611,
+      35.080139
+     ],
+     [
+      128.995333,
+      35.063389
+     ],
+     [
+      129.001778,
+      35.048056
+     ],
+     [
+      128.999389,
+      35.042778
+     ],
+     [
+      128.989889,
+      35.041278
+     ],
+     [
+      128.965722,
+      35.032417
+     ],
+     [
+      128.9895,
+      34.979556
+     ],
+     [
+      129.093,
+      34.991528
+     ],
+     [
+      129.093,
+      35.037333
+     ]
+    ]
+   },
+   "at": null,
+   "checked": "2026-12-28",
+   "note": "Area from the annexed table of the Korean VTS rules (WGS 84 points). Korea Coast Guard VTS: report on entering the area on the channel given."
+  },
+  {
+   "id": "kr-busan-north",
+   "name": "Busan VTS - North Port and adjacent waters",
+   "country": "KR",
+   "call": "Busan VTS",
+   "vhf": [
+    "Ch 09 or 12",
+    "Ch 16 watch"
+   ],
+   "ports": [
+    "KRPUS"
+   ],
+   "src": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169768433",
+   "area": {
+    "poly": [
+     [
+      129.291028,
+      35.12975
+     ],
+     [
+      129.232611,
+      35.192944
+     ],
+     [
+      129.217667,
+      35.169111
+     ],
+     [
+      129.19575,
+      35.151306
+     ],
+     [
+      129.1665,
+      35.160028
+     ],
+     [
+      129.141667,
+      35.155556
+     ],
+     [
+      129.120944,
+      35.137056
+     ],
+     [
+      129.114722,
+      35.135778
+     ],
+     [
+      129.113694,
+      35.134472
+     ],
+     [
+      129.117806,
+      35.132111
+     ],
+     [
+      129.118583,
+      35.131778
+     ],
+     [
+      129.121417,
+      35.134889
+     ],
+     [
+      129.129417,
+      35.1185
+     ],
+     [
+      129.125639,
+      35.0985
+     ],
+     [
+      129.124278,
+      35.097
+     ],
+     [
+      129.118611,
+      35.096917
+     ],
+     [
+      129.114028,
+      35.097861
+     ],
+     [
+      129.110556,
+      35.100694
+     ],
+     [
+      129.064583,
+      35.128806
+     ],
+     [
+      129.055333,
+      35.122917
+     ],
+     [
+      129.052361,
+      35.1205
+     ],
+     [
+      129.050472,
+      35.119556
+     ],
+     [
+      129.048222,
+      35.115639
+     ],
+     [
+      129.0525,
+      35.112944
+     ],
+     [
+      129.042222,
+      35.101972
+     ],
+     [
+      129.044167,
+      35.096944
+     ],
+     [
+      129.057444,
+      35.100778
+     ],
+     [
+      129.078361,
+      35.083306
+     ],
+     [
+      129.086917,
+      35.072806
+     ],
+     [
+      129.097222,
+      35.059972
+     ],
+     [
+      129.092194,
+      35.053583
+     ],
+     [
+      129.093,
+      35.037333
+     ],
+     [
+      129.093,
+      34.991528
+     ],
+     [
+      129.167,
+      35.000278
+     ],
+     [
+      129.291028,
+      35.12975
+     ]
+    ]
+   },
+   "at": null,
+   "checked": "2026-12-28",
+   "note": "Area from the annexed table of the Korean VTS rules (WGS 84 points). Korea Coast Guard VTS: report on entering the area on the channel given."
+  },
+  {
+   "id": "kr-busan-outer",
+   "name": "Busan VTS - outer waters of Busan port",
+   "country": "KR",
+   "call": "Busan VTS",
+   "vhf": [
+    "Ch 09 or 12",
+    "Ch 16 watch"
+   ],
+   "ports": [
+    "KRPUS"
+   ],
+   "src": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169768433",
+   "area": {
+    "poly": [
+     [
+      128.9895,
+      34.979556
+     ],
+     [
+      129.041667,
+      34.841667
+     ],
+     [
+      129.25,
+      34.933333
+     ],
+     [
+      129.333333,
+      35.083333
+     ],
+     [
+      129.291028,
+      35.12975
+     ],
+     [
+      129.167,
+      35.000278
+     ],
+     [
+      129.093,
+      34.991528
+     ],
+     [
+      128.9895,
+      34.979556
+     ]
+    ]
+   },
+   "at": null,
+   "checked": "2026-12-28",
+   "note": "Area from the annexed table of the Korean VTS rules (WGS 84 points). Korea Coast Guard VTS: report on entering the area on the channel given."
+  },
+  {
+   "id": "kr-busannewport",
+   "name": "Busan New Port VTS",
+   "country": "KR",
+   "call": "Busan New Port VTS",
+   "vhf": [
+    "Ch 10",
+    "Ch 16 watch"
+   ],
+   "ports": [
+    "KRBNP",
+    "KRPUS"
+   ],
+   "src": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169768433",
+   "area": {
+    "poly": [
+     [
+      128.965833,
+      35.032222
+     ],
+     [
+      128.841111,
+      35.010833
+     ],
+     [
+      128.840556,
+      34.996944
+     ],
+     [
+      128.828333,
+      34.988611
+     ],
+     [
+      128.803889,
+      35.0225
+     ],
+     [
+      128.804444,
+      35.024167
+     ],
+     [
+      128.809167,
+      35.030556
+     ],
+     [
+      128.790833,
+      35.053333
+     ],
+     [
+      128.790833,
+      35.064167
+     ],
+     [
+      128.832444,
+      35.07125
+     ],
+     [
+      128.832444,
+      35.077639
+     ],
+     [
+      128.784722,
+      35.077639
+     ],
+     [
+      128.784722,
+      35.082778
+     ],
+     [
+      128.7725,
+      35.082778
+     ],
+     [
+      128.7725,
+      35.065
+     ],
+     [
+      128.7625,
+      35.06
+     ],
+     [
+      128.756111,
+      34.974167
+     ],
+     [
+      128.833333,
+      34.916667
+     ],
+     [
+      128.833333,
+      34.75
+     ],
+     [
+      129.041667,
+      34.841667
+     ],
+     [
+      128.9895,
+      34.979556
+     ],
+     [
+      128.965833,
+      35.032222
+     ]
+    ]
+   },
+   "at": null,
+   "checked": "2026-12-28",
+   "note": "Area from the annexed table of the Korean VTS rules (WGS 84 points). Korea Coast Guard VTS: report on entering the area on the channel given."
+  },
+  {
+   "id": "kr-ulsan",
+   "name": "Ulsan VTS",
+   "country": "KR",
+   "call": "Ulsan VTS",
+   "vhf": [
+    "Ch 14",
+    "Ch 16 watch"
+   ],
+   "ports": [
+    "KRUSN",
+    "KRONS"
+   ],
+   "src": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169768433",
+   "area": {
+    "poly": [
+     [
+      129.457889,
+      35.564417
+     ],
+     [
+      129.459722,
+      35.553056
+     ],
+     [
+      129.451111,
+      35.536389
+     ],
+     [
+      129.454028,
+      35.526111
+     ],
+     [
+      129.450278,
+      35.524722
+     ],
+     [
+      129.446389,
+      35.490972
+     ],
+     [
+      129.431806,
+      35.477778
+     ],
+     [
+      129.415833,
+      35.475972
+     ],
+     [
+      129.409306,
+      35.471667
+     ],
+     [
+      129.405,
+      35.47625
+     ],
+     [
+      129.405833,
+      35.487222
+     ],
+     [
+      129.408472,
+      35.493194
+     ],
+     [
+      129.393333,
+      35.518889
+     ],
+     [
+      129.38875,
+      35.525556
+     ],
+     [
+      129.374861,
+      35.528611
+     ],
+     [
+      129.372361,
+      35.523611
+     ],
+     [
+      129.374861,
+      35.5175
+     ],
+     [
+      129.385694,
+      35.516389
+     ],
+     [
+      129.386389,
+      35.501528
+     ],
+     [
+      129.380139,
+      35.503056
+     ],
+     [
+      129.370139,
+      35.500833
+     ],
+     [
+      129.365139,
+      35.500694
+     ],
+     [
+      129.368194,
+      35.496944
+     ],
+     [
+      129.373472,
+      35.497361
+     ],
+     [
+      129.379167,
+      35.499583
+     ],
+     [
+      129.388611,
+      35.4875
+     ],
+     [
+      129.384722,
+      35.484306
+     ],
+     [
+      129.378194,
+      35.471389
+     ],
+     [
+      129.368611,
+      35.454306
+     ],
+     [
+      129.354306,
+      35.459306
+     ],
+     [
+      129.3525,
+      35.460556
+     ],
+     [
+      129.35125,
+      35.463611
+     ],
+     [
+      129.346528,
+      35.464167
+     ],
+     [
+      129.349583,
+      35.448056
+     ],
+     [
+      129.353611,
+      35.440972
+     ],
+     [
+      129.355139,
+      35.438056
+     ],
+     [
+      129.3625,
+      35.428611
+     ],
+     [
+      129.3625,
+      35.401944
+     ],
+     [
+      129.363333,
+      35.356944
+     ],
+     [
+      129.311528,
+      35.329556
+     ],
+     [
+      129.520222,
+      35.256667
+     ],
+     [
+      129.605444,
+      35.352667
+     ],
+     [
+      129.634361,
+      35.546417
+     ],
+     [
+      129.473333,
+      35.566667
+     ],
+     [
+      129.457889,
+      35.564417
+     ]
+    ]
+   },
+   "at": null,
+   "checked": "2026-12-28",
+   "note": "Area from the annexed table of the Korean VTS rules (WGS 84 points). Korea Coast Guard VTS: report on entering the area on the channel given."
+  },
+  {
+   "id": "kr-incheon-outer",
+   "name": "Incheon VTS - Incheon traffic safety specified sea area",
+   "country": "KR",
+   "call": "Incheon VTS",
+   "vhf": [
+    "Ch 14",
+    "Ch 16 watch"
+   ],
+   "ports": [
+    "KRINC"
+   ],
+   "src": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169768433",
+   "area": {
+    "poly": [
+     [
+      126.07,
+      37.083333
+     ],
+     [
+      126.183333,
+      37.193333
+     ],
+     [
+      126.207278,
+      37.231139
+     ],
+     [
+      126.092972,
+      37.294806
+     ],
+     [
+      126.356667,
+      37.340833
+     ],
+     [
+      126.44,
+      37.361667
+     ],
+     [
+      126.48,
+      37.315
+     ],
+     [
+      126.444153,
+      37.286667
+     ],
+     [
+      126.428333,
+      37.2625
+     ],
+     [
+      126.4275,
+      37.235
+     ],
+     [
+      126.446667,
+      37.21
+     ],
+     [
+      126.448333,
+      37.171667
+     ],
+     [
+      126.415,
+      37.166667
+     ],
+     [
+      126.41,
+      37.176667
+     ],
+     [
+      126.39,
+      37.176667
+     ],
+     [
+      126.273333,
+      37.056667
+     ],
+     [
+      126.208333,
+      37.111667
+     ],
+     [
+      126.073333,
+      37.003333
+     ],
+     [
+      126.07,
+      37.083333
+     ]
+    ]
+   },
+   "at": null,
+   "checked": "2026-12-28",
+   "note": "Area from the annexed table of the Korean VTS rules (WGS 84 points). Korea Coast Guard VTS: report on entering the area on the channel given."
+  },
+  {
+   "id": "kr-yeosu",
+   "name": "Yeosu VTS",
+   "country": "KR",
+   "call": "Yeosu VTS",
+   "vhf": [
+    "Ch 12",
+    "Ch 16 watch"
+   ],
+   "ports": [
+    "KRYOS",
+    "KRKAN"
+   ],
+   "src": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169768433",
+   "area": {
+    "poly": [
+     [
+      127.841667,
+      34.408333
+     ],
+     [
+      127.841667,
+      34.5
+     ],
+     [
+      127.816667,
+      34.583333
+     ],
+     [
+      127.816667,
+      34.678333
+     ],
+     [
+      127.786111,
+      34.719444
+     ],
+     [
+      127.748056,
+      34.7475
+     ],
+     [
+      127.755278,
+      34.761111
+     ],
+     [
+      127.758889,
+      34.786111
+     ],
+     [
+      127.771667,
+      34.807222
+     ],
+     [
+      127.823333,
+      34.807222
+     ],
+     [
+      127.858333,
+      34.725
+     ],
+     [
+      128.0,
+      34.7
+     ],
+     [
+      128.0,
+      34.408333
+     ],
+     [
+      127.841667,
+      34.408333
+     ]
+    ]
+   },
+   "at": null,
+   "checked": "2026-12-28",
+   "note": "Area from the annexed table of the Korean VTS rules (WGS 84 points). Korea Coast Guard VTS: report on entering the area on the channel given."
+  },
+  {
+   "id": "kr-pyeongtaek",
+   "name": "Pyeongtaek VTS",
+   "country": "KR",
+   "call": "Pyeongtaek VTS",
+   "vhf": [
+    "Ch 10",
+    "Ch 16 watch"
+   ],
+   "ports": [
+    "KRPTK"
+   ],
+   "src": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169768433",
+   "area": {
+    "poly": [
+     [
+      126.536111,
+      37.195833
+     ],
+     [
+      126.446667,
+      37.21
+     ],
+     [
+      126.448333,
+      37.171667
+     ],
+     [
+      126.415,
+      37.166667
+     ],
+     [
+      126.41,
+      37.176667
+     ],
+     [
+      126.39,
+      37.176667
+     ],
+     [
+      126.273333,
+      37.056667
+     ],
+     [
+      126.288333,
+      37.042778
+     ],
+     [
+      126.311389,
+      37.058889
+     ],
+     [
+      126.393056,
+      37.099167
+     ],
+     [
+      126.444722,
+      37.1275
+     ],
+     [
+      126.4535,
+      37.131167
+     ],
+     [
+      126.4585,
+      37.123944
+     ],
+     [
+      126.468222,
+      37.108111
+     ],
+     [
+      126.488,
+      37.087361
+     ],
+     [
+      126.499556,
+      37.078139
+     ],
+     [
+      126.525167,
+      37.078139
+     ],
+     [
+      126.525167,
+      37.052167
+     ],
+     [
+      126.562778,
+      37.035833
+     ],
+     [
+      126.688278,
+      36.999278
+     ],
+     [
+      126.783333,
+      36.973889
+     ],
+     [
+      126.831667,
+      36.941389
+     ],
+     [
+      126.845556,
+      36.94
+     ],
+     [
+      126.851944,
+      36.942778
+     ],
+     [
+      126.8235,
+      36.991389
+     ],
+     [
+      126.796667,
+      37.018333
+     ],
+     [
+      126.674444,
+      37.117222
+     ],
+     [
+      126.62,
+      37.158333
+     ],
+     [
+      126.536111,
+      37.195833
+     ]
+    ]
+   },
+   "at": null,
+   "checked": "2026-12-28",
+   "note": "Area from the annexed table of the Korean VTS rules (WGS 84 points). Korea Coast Guard VTS: report on entering the area on the channel given."
+  },
+  {
+   "id": "kr-gwangyang",
+   "name": "Yeosu VTS - Gwangyang port and adjacent waters",
+   "country": "KR",
+   "call": "Yeosu VTS",
+   "vhf": [
+    "Ch 67",
+    "Ch 16 watch"
+   ],
+   "ports": [
+    "KRKAN",
+    "KRYOS"
+   ],
+   "src": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169768433",
+   "area": {
+    "poly": [
+     [
+      127.771667,
+      34.807222
+     ],
+     [
+      127.779444,
+      34.82
+     ],
+     [
+      127.774444,
+      34.8375
+     ],
+     [
+      127.774444,
+      34.859444
+     ],
+     [
+      127.7625,
+      34.863333
+     ],
+     [
+      127.748889,
+      34.859722
+     ],
+     [
+      127.748889,
+      34.861389
+     ],
+     [
+      127.74,
+      34.861389
+     ],
+     [
+      127.74,
+      34.859444
+     ],
+     [
+      127.7425,
+      34.856667
+     ],
+     [
+      127.744167,
+      34.851389
+     ],
+     [
+      127.743056,
+      34.850833
+     ],
+     [
+      127.733611,
+      34.854722
+     ],
+     [
+      127.733056,
+      34.857778
+     ],
+     [
+      127.728056,
+      34.86
+     ],
+     [
+      127.729444,
+      34.861389
+     ],
+     [
+      127.725278,
+      34.861944
+     ],
+     [
+      127.722778,
+      34.858889
+     ],
+     [
+      127.720833,
+      34.858056
+     ],
+     [
+      127.719722,
+      34.858889
+     ],
+     [
+      127.698333,
+      34.858889
+     ],
+     [
+      127.696389,
+      34.861389
+     ],
+     [
+      127.696667,
+      34.863611
+     ],
+     [
+      127.695,
+      34.864444
+     ],
+     [
+      127.68,
+      34.844722
+     ],
+     [
+      127.670278,
+      34.836944
+     ],
+     [
+      127.661667,
+      34.844444
+     ],
+     [
+      127.658333,
+      34.844722
+     ],
+     [
+      127.588889,
+      34.918333
+     ],
+     [
+      127.603333,
+      34.924722
+     ],
+     [
+      127.641111,
+      34.885
+     ],
+     [
+      127.693056,
+      34.916667
+     ],
+     [
+      127.699444,
+      34.929444
+     ],
+     [
+      127.704722,
+      34.928611
+     ],
+     [
+      127.704722,
+      34.913889
+     ],
+     [
+      127.761944,
+      34.901944
+     ],
+     [
+      127.761944,
+      34.893056
+     ],
+     [
+      127.765556,
+      34.8925
+     ],
+     [
+      127.776111,
+      34.886667
+     ],
+     [
+      127.784167,
+      34.886667
+     ],
+     [
+      127.784444,
+      34.915278
+     ],
+     [
+      127.765,
+      34.931667
+     ],
+     [
+      127.765,
+      34.945556
+     ],
+     [
+      127.781667,
+      34.935278
+     ],
+     [
+      127.798333,
+      34.915278
+     ],
+     [
+      127.806111,
+      34.914444
+     ],
+     [
+      127.821111,
+      34.944722
+     ],
+     [
+      127.821944,
+      34.945833
+     ],
+     [
+      127.828889,
+      34.948056
+     ],
+     [
+      127.833056,
+      34.945833
+     ],
+     [
+      127.813056,
+      34.913889
+     ],
+     [
+      127.81,
+      34.869722
+     ],
+     [
+      127.805,
+      34.858056
+     ],
+     [
+      127.806111,
+      34.848056
+     ],
+     [
+      127.823333,
+      34.807222
+     ],
+     [
+      127.771667,
+      34.807222
+     ]
+    ]
+   },
+   "at": null,
+   "checked": "2026-12-28",
+   "note": "Area from the annexed table of the Korean VTS rules (WGS 84 points). Korea Coast Guard VTS: report on entering the area on the channel given."
   },
   {
    "id": "nl-s-16497566",

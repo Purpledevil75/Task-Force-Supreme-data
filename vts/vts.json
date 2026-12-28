@@ -34960,6 +34960,38 @@
    "note": "Kurushima Kaikyo: the current decides the route (Naka Suido / Nishi Suido, the switch with the tide). Pre-entry and position reports tel 0898-31-9000; weather 0898-31-8177."
   },
   {
+   "id": "jp-kanmon",
+   "ports": [
+    "JPMOJ",
+    "JPSHS",
+    "JPKOK",
+    "JPTBT",
+    "JPWAM",
+    "JPHIA",
+    "JPYWT",
+    "JPHIS",
+    "JPCHF",
+    "JPTNU",
+    "JPMTR",
+    "JPHBK",
+    "JPKSK",
+    "JPMAK"
+   ],
+   "name": "Kanmon Kaikyo Vessel Traffic Service Center (Kanmon MARTIS)",
+   "country": "JP",
+   "checked": "2026-12-28",
+   "call": "Kanmon MARTIS",
+   "vhf": [
+    "Ch 16 calling (advance reports: call \"Moji Hoan\" and ask for the Center)",
+    "Ch 12 working",
+    "1651 kHz (Japanese) / 2019 kHz (English) broadcasts"
+   ],
+   "src": "https://www.kaiho.mlit.go.jp/syoukai/soshiki/toudai/navigation-safety/en/shido_english/HTML/index34.html",
+   "area": null,
+   "at": null,
+   "note": "Advance report (\"Kanmon Kaikyo\" and the items) and position reports at the reporting lines (JCG Navigation Safety Guidance, 7th Regional Coast Guard HQ). Tel 093-372-0090 / 0099, fax 093-381-4499; information tel 093-381-3399."
+  },
+  {
    "id": "pa-flamenco",
    "ports": [
     "PABLB",

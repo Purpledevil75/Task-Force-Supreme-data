@@ -191,6 +191,11 @@ V = [
          name='Kurushima Kaikyo Vessel Traffic Service Center (Kurushima MARTIS)', country='JP', checked='2026-12-28', call='KURUSHIMA MARTIS',
          vhf=['Ch 16 calling', 'Ch 13 calling / working', 'Ch 14, 66 working'], src='https://www6.kaiho.mlit.go.jp/kurushima/info/tab/riyou/eng1.pdf', area=None, at=None,
          note='Kurushima Kaikyo: the current decides the route (Naka Suido / Nishi Suido, the switch with the tide). Pre-entry and position reports tel 0898-31-9000; weather 0898-31-8177.'),
+    dict(id='jp-kanmon', ports=['JPMOJ', 'JPSHS', 'JPKOK', 'JPTBT', 'JPWAM', 'JPHIA', 'JPYWT', 'JPHIS', 'JPCHF', 'JPTNU', 'JPMTR', 'JPHBK', 'JPKSK', 'JPMAK'],
+         name='Kanmon Kaikyo Vessel Traffic Service Center (Kanmon MARTIS)', country='JP', checked='2026-12-28', call='Kanmon MARTIS',
+         vhf=['Ch 16 calling (advance reports: call "Moji Hoan" and ask for the Center)', 'Ch 12 working', '1651 kHz (Japanese) / 2019 kHz (English) broadcasts'],
+         src='https://www.kaiho.mlit.go.jp/syoukai/soshiki/toudai/navigation-safety/en/shido_english/HTML/index34.html', area=None, at=None,
+         note='Advance report ("Kanmon Kaikyo" and the items) and position reports at the reporting lines (JCG Navigation Safety Guidance, 7th Regional Coast Guard HQ). Tel 093-372-0090 / 0099, fax 093-381-4499; information tel 093-381-3399.'),
     # Panama Canal: ACP OP Notice to Shipping N-2 Harbor Operations
     dict(id='pa-flamenco', ports=['PABLB', 'PAPSA', 'PAROD', 'PATBG', 'PAVAC', 'PAPTY'], name='Panama Canal Pacific entrance (Flamenco Signal Station)', country='PA', checked='2026-12-28', call='Flamenco Signal Station',
          vhf=['Ch 12', 'Ch 16', 'Ch 13 in the Canal (transits)'], src='https://pancanal.com/wp-content/uploads/2021/08/N02-2025-Harbor-Operations.pdf', area=None, at=None,

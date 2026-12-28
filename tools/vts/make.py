@@ -10,6 +10,11 @@ def ll(s):   # "29 45.00N 091 10.00W" -> [lon, lat]
     d, m = la.split(); lat = (int(d) + float(m) / 60) * (1 if lah == 'N' else -1)
     d, m = lo.split(); lon = (int(d) + float(m) / 60) * (1 if loh == 'E' else -1)
     return [round(lon, 5), round(lat, 5)]
+def dms(s):   # "34 37 17.7N 135 03 54.7E" -> [lon, lat]
+    a = re.match(r'\s*(\d+) (\d+) ([\d.]+)([NS]) (\d+) (\d+) ([\d.]+)([EW])', s).groups()
+    lat = (int(a[0]) + int(a[1]) / 60 + float(a[2]) / 3600) * (1 if a[3] == 'N' else -1)
+    lon = (int(a[4]) + int(a[5]) / 60 + float(a[6]) / 3600) * (1 if a[7] == 'E' else -1)
+    return [round(lon, 5), round(lat, 5)]
 def box(s, n, w, e): return {'box': [ll('%s %s' % (s, w))[0], ll('%s %s' % (s, w))[1], ll('%s %s' % (n, e))[0], ll('%s %s' % (n, e))[1]]}
 CFR = 'https://www.ecfr.gov/current/title-33/chapter-I/subchapter-P/part-161/subpart-A/section-161.12'
 V = [
@@ -163,6 +168,29 @@ V = [
          name='Tokyo Wan Vessel Traffic Service Center (Tokyo MARTIS)', country='JP', checked='2026-12-28', call='Tokyo MARTIS',
          vhf=['Ch 16 / 13 calling', 'Ch 12, 13, 14, 66, 69 working', '1665 kHz (Japanese) / 2019 kHz (English) broadcasts'], src='https://www6.kaiho.mlit.go.jp/tokyowan/info/tab/Tokyowantebiki_e.pdf', area=None, at=None,
          note='Ships of 50 m and over in Tokyo Bay (Maritime Traffic Safety Act) and 500 GT and over in Chiba and Keihin ports must listen to Tokyo MARTIS; inbound entry notification at the line Tsurugizaki lighthouse - Sunosaki lighthouse. Calls: "Tokyo MARTIS" (add Chiba / Tokyo / Kawasaki / Yokohama for port information).'),
+    # Japan Coast Guard vessel traffic service centres (MARTIS user manuals, English)
+    dict(id='jp-isewan', ports=['JPNGO', 'JPYKK', 'JPKNU', 'JPMKW', 'JPGAM', 'JPTXN', 'JPHDA', 'JPTKT', 'JPHKN', 'JPCTA', 'JPTSU', 'JPIRK', 'JPKNA', 'JPTKA'],
+         name='Ise Wan Vessel Traffic Service Center (Ise Wan MARTIS, Irago Suido)', country='JP', checked='2026-12-28', call='Ise-Wan MARTIS',
+         vhf=['Ch 16 calling', 'Ch 13 calling / working', 'Ch 14, 66 working'], src='https://www6.kaiho.mlit.go.jp/isewan/info/tab/Ise_Wan_Martis_User_Manual(EN)_2.pdf', area=None, at=None,
+         note='Keep watch on Ch 16 and 13 in the service area (Irago Suido and approaches). Pre-entry and position reports tel 0531-34-2443 (spare 2445 / 2446). Irago Suido traffic signal station 34 34 50N 137 01 00E.'),
+    dict(id='jp-osakawan', ports=['JPOSA', 'JPUKB', 'JPSBK', 'JPAMA', 'JPNYA', 'JPNKO', 'JPRKO', 'JPAKA', 'JPKDA', 'JPHAN', 'JPIZS', 'JPCYZ', 'JPOJO'],
+         name='Osaka Wan Vessel Traffic Service Center (Osaka MARTIS, Akashi Kaikyo and Hanshin port passages)', country='JP', checked='2026-12-28', call='Osaka MARTIS',
+         vhf=['Ch 16 calling', 'Ch 13 calling / working', 'Ch 14, 66 working'], src='https://www6.kaiho.mlit.go.jp/osakawan/info/tab/08_users-manual(English).pdf', area=None, at=None,
+         reportLines=[{'g': [dms(a), dms(b)], 'note': 'Osaka MARTIS position reporting line ' + n} for n, a, b in [
+             ('ON', '34 37 17.7N 135 03 54.7E', '34 37 17.7N 135 20 31.9E'), ('AE', '34 38 53.8N 135 10 04.8E', '34 37 17.7N 135 10 04.8E'),
+             ('SN', '34 37 17.7N 135 20 31.9E', '34 33 49.3N 135 17 54.5E'), ('SS', '34 33 49.3N 135 17 54.5E', '34 31 13.4N 135 21 39.0E'),
+             ('KN', '34 31 13.4N 135 21 39.0E', '34 27 18.9N 135 14 29.8E'), ('KS', '34 25 41.2N 135 12 04.3E', '34 22 36.6N 135 15 04.9E'),
+             ('OS', '34 19 52.5N 135 09 12.8E', '34 27 33.1N 135 00 17.5E'), ('AS', '34 27 33.1N 135 00 17.5E', '34 27 33.1N 134 56 26.0E'),
+             ('AH', '34 40 23.6N 134 54 38.3E', '34 38 25.8N 134 49 03.1E'), ('AW', '34 31 31.4N 134 52 40.9E', '34 38 25.8N 134 49 03.1E')]],
+         note='Keep watch on Ch 16 and 13 in the service area (Akashi Kaikyo and the north of Osaka Bay). Pre-entry reports tel +81 78-302-7611 / 7612 (7612 position reports); Hanshin passages: Nanko 7613, Sakai and Hamadera 7614, Kobe-Chuo 7615.'),
+    dict(id='jp-bisanseto', ports=['JPMIZ', 'JPSKD', 'JPMAR', 'JPUNO', 'JPTAM', 'JPUTZ', 'JPTAD', 'JPSTI', 'JPKJN', 'JPTKM'],
+         name='Bisan Seto Vessel Traffic Service Center (Bisan MARTIS)', country='JP', checked='2026-12-28', call='BISAN MARTIS',
+         vhf=['Ch 16 calling', 'Ch 13 calling / working', 'Ch 14, 66 working', '1651 kHz (Japanese) / 2019 kHz (English) broadcasts'], src='https://www6.kaiho.mlit.go.jp/bisan/info/tab/tebik_pdf/u-manual_e202301_1-honbun.pdf', area=None, at=None,
+         note='Pre-entry reports tel 0877-49-2220 / 2221; centre 0877-49-3366. Mizushima seaway signal stations: Nishi-no-saki 34 26 09N 133 47 12E, Mitsuko-shima 34 22 19N 133 49 23E.'),
+    dict(id='jp-kurushima', ports=['JPIMB', 'JPKRS', 'JPHAS', 'JPNIT', 'JPOMS'],
+         name='Kurushima Kaikyo Vessel Traffic Service Center (Kurushima MARTIS)', country='JP', checked='2026-12-28', call='KURUSHIMA MARTIS',
+         vhf=['Ch 16 calling', 'Ch 13 calling / working', 'Ch 14, 66 working'], src='https://www6.kaiho.mlit.go.jp/kurushima/info/tab/riyou/eng1.pdf', area=None, at=None,
+         note='Kurushima Kaikyo: the current decides the route (Naka Suido / Nishi Suido, the switch with the tide). Pre-entry and position reports tel 0898-31-9000; weather 0898-31-8177.'),
     # Panama Canal: ACP OP Notice to Shipping N-2 Harbor Operations
     dict(id='pa-flamenco', ports=['PABLB', 'PAPSA', 'PAROD', 'PATBG', 'PAVAC', 'PAPTY'], name='Panama Canal Pacific entrance (Flamenco Signal Station)', country='PA', checked='2026-12-28', call='Flamenco Signal Station',
          vhf=['Ch 12', 'Ch 16', 'Ch 13 in the Canal (transits)'], src='https://pancanal.com/wp-content/uploads/2021/08/N02-2025-Harbor-Operations.pdf', area=None, at=None,

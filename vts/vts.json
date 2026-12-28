@@ -34713,6 +34713,253 @@
    "note": "Ships of 50 m and over in Tokyo Bay (Maritime Traffic Safety Act) and 500 GT and over in Chiba and Keihin ports must listen to Tokyo MARTIS; inbound entry notification at the line Tsurugizaki lighthouse - Sunosaki lighthouse. Calls: \"Tokyo MARTIS\" (add Chiba / Tokyo / Kawasaki / Yokohama for port information)."
   },
   {
+   "id": "jp-isewan",
+   "ports": [
+    "JPNGO",
+    "JPYKK",
+    "JPKNU",
+    "JPMKW",
+    "JPGAM",
+    "JPTXN",
+    "JPHDA",
+    "JPTKT",
+    "JPHKN",
+    "JPCTA",
+    "JPTSU",
+    "JPIRK",
+    "JPKNA",
+    "JPTKA"
+   ],
+   "name": "Ise Wan Vessel Traffic Service Center (Ise Wan MARTIS, Irago Suido)",
+   "country": "JP",
+   "checked": "2026-12-28",
+   "call": "Ise-Wan MARTIS",
+   "vhf": [
+    "Ch 16 calling",
+    "Ch 13 calling / working",
+    "Ch 14, 66 working"
+   ],
+   "src": "https://www6.kaiho.mlit.go.jp/isewan/info/tab/Ise_Wan_Martis_User_Manual(EN)_2.pdf",
+   "area": null,
+   "at": null,
+   "note": "Keep watch on Ch 16 and 13 in the service area (Irago Suido and approaches). Pre-entry and position reports tel 0531-34-2443 (spare 2445 / 2446). Irago Suido traffic signal station 34 34 50N 137 01 00E."
+  },
+  {
+   "id": "jp-osakawan",
+   "ports": [
+    "JPOSA",
+    "JPUKB",
+    "JPSBK",
+    "JPAMA",
+    "JPNYA",
+    "JPNKO",
+    "JPRKO",
+    "JPAKA",
+    "JPKDA",
+    "JPHAN",
+    "JPIZS",
+    "JPCYZ",
+    "JPOJO"
+   ],
+   "name": "Osaka Wan Vessel Traffic Service Center (Osaka MARTIS, Akashi Kaikyo and Hanshin port passages)",
+   "country": "JP",
+   "checked": "2026-12-28",
+   "call": "Osaka MARTIS",
+   "vhf": [
+    "Ch 16 calling",
+    "Ch 13 calling / working",
+    "Ch 14, 66 working"
+   ],
+   "src": "https://www6.kaiho.mlit.go.jp/osakawan/info/tab/08_users-manual(English).pdf",
+   "area": null,
+   "at": null,
+   "reportLines": [
+    {
+     "g": [
+      [
+       135.06519,
+       34.62158
+      ],
+      [
+       135.34219,
+       34.62158
+      ]
+     ],
+     "note": "Osaka MARTIS position reporting line ON"
+    },
+    {
+     "g": [
+      [
+       135.168,
+       34.64828
+      ],
+      [
+       135.168,
+       34.62158
+      ]
+     ],
+     "note": "Osaka MARTIS position reporting line AE"
+    },
+    {
+     "g": [
+      [
+       135.34219,
+       34.62158
+      ],
+      [
+       135.29847,
+       34.56369
+      ]
+     ],
+     "note": "Osaka MARTIS position reporting line SN"
+    },
+    {
+     "g": [
+      [
+       135.29847,
+       34.56369
+      ],
+      [
+       135.36083,
+       34.52039
+      ]
+     ],
+     "note": "Osaka MARTIS position reporting line SS"
+    },
+    {
+     "g": [
+      [
+       135.36083,
+       34.52039
+      ],
+      [
+       135.24161,
+       34.45525
+      ]
+     ],
+     "note": "Osaka MARTIS position reporting line KN"
+    },
+    {
+     "g": [
+      [
+       135.20119,
+       34.42811
+      ],
+      [
+       135.25136,
+       34.37683
+      ]
+     ],
+     "note": "Osaka MARTIS position reporting line KS"
+    },
+    {
+     "g": [
+      [
+       135.15356,
+       34.33125
+      ],
+      [
+       135.00486,
+       34.45919
+      ]
+     ],
+     "note": "Osaka MARTIS position reporting line OS"
+    },
+    {
+     "g": [
+      [
+       135.00486,
+       34.45919
+      ],
+      [
+       134.94056,
+       34.45919
+      ]
+     ],
+     "note": "Osaka MARTIS position reporting line AS"
+    },
+    {
+     "g": [
+      [
+       134.91064,
+       34.67322
+      ],
+      [
+       134.81753,
+       34.6405
+      ]
+     ],
+     "note": "Osaka MARTIS position reporting line AH"
+    },
+    {
+     "g": [
+      [
+       134.87803,
+       34.52539
+      ],
+      [
+       134.81753,
+       34.6405
+      ]
+     ],
+     "note": "Osaka MARTIS position reporting line AW"
+    }
+   ],
+   "note": "Keep watch on Ch 16 and 13 in the service area (Akashi Kaikyo and the north of Osaka Bay). Pre-entry reports tel +81 78-302-7611 / 7612 (7612 position reports); Hanshin passages: Nanko 7613, Sakai and Hamadera 7614, Kobe-Chuo 7615."
+  },
+  {
+   "id": "jp-bisanseto",
+   "ports": [
+    "JPMIZ",
+    "JPSKD",
+    "JPMAR",
+    "JPUNO",
+    "JPTAM",
+    "JPUTZ",
+    "JPTAD",
+    "JPSTI",
+    "JPKJN",
+    "JPTKM"
+   ],
+   "name": "Bisan Seto Vessel Traffic Service Center (Bisan MARTIS)",
+   "country": "JP",
+   "checked": "2026-12-28",
+   "call": "BISAN MARTIS",
+   "vhf": [
+    "Ch 16 calling",
+    "Ch 13 calling / working",
+    "Ch 14, 66 working",
+    "1651 kHz (Japanese) / 2019 kHz (English) broadcasts"
+   ],
+   "src": "https://www6.kaiho.mlit.go.jp/bisan/info/tab/tebik_pdf/u-manual_e202301_1-honbun.pdf",
+   "area": null,
+   "at": null,
+   "note": "Pre-entry reports tel 0877-49-2220 / 2221; centre 0877-49-3366. Mizushima seaway signal stations: Nishi-no-saki 34 26 09N 133 47 12E, Mitsuko-shima 34 22 19N 133 49 23E."
+  },
+  {
+   "id": "jp-kurushima",
+   "ports": [
+    "JPIMB",
+    "JPKRS",
+    "JPHAS",
+    "JPNIT",
+    "JPOMS"
+   ],
+   "name": "Kurushima Kaikyo Vessel Traffic Service Center (Kurushima MARTIS)",
+   "country": "JP",
+   "checked": "2026-12-28",
+   "call": "KURUSHIMA MARTIS",
+   "vhf": [
+    "Ch 16 calling",
+    "Ch 13 calling / working",
+    "Ch 14, 66 working"
+   ],
+   "src": "https://www6.kaiho.mlit.go.jp/kurushima/info/tab/riyou/eng1.pdf",
+   "area": null,
+   "at": null,
+   "note": "Kurushima Kaikyo: the current decides the route (Naka Suido / Nishi Suido, the switch with the tide). Pre-entry and position reports tel 0898-31-9000; weather 0898-31-8177."
+  },
+  {
    "id": "pa-flamenco",
    "ports": [
     "PABLB",
